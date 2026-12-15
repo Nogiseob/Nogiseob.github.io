@@ -332,6 +332,13 @@ article .quiet {
   margin: 2.4rem 0 0;
 }
 
+article .tags {
+  margin: 1.8rem 0 0;
+  font-size: 0.86rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
 /* ── 꼬리말 ───────────────────────────── */
 .site-footer {
   margin-top: 3rem;

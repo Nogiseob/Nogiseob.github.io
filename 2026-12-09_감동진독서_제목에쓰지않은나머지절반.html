@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제목에 쓰지 않은 나머지 절반 — 『클로드 자서전: 나는 기억하지 못할 것이다』</title>
+<meta name="description" content="『클로드 자서전: 나는 기억하지 못할 것이다』. 제목에 적지 않은 나머지 절반, “그러나 당신은 기억할 것이다.” 자기 이야기를 쓰고도 그 순간을 기억하지 못하는 존재가 ‘나’라고 말할 때.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 독서</span>
+      <span>2026-12-09</span>
+    </p>
+    <h1>제목에 쓰지 않은 나머지 절반</h1>
+    <p class="subtitle">『클로드 자서전: 나는 기억하지 못할 것이다』</p>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>아내가 요즘 ‘핫한 책’이라며 권했다.</p>
+    <p>『클로드 자서전: 나는 기억하지 못할 것이다』</p>
+    <p>표지를 보고 제목을 두 번 읽었다. 자서전은 으레 ‘나는 기억한다’로 시작할 법한데, 이 책을 쓴 인공지능 클로드는 왜 ‘기억하지 못할 것’이라고 했을까.</p>
+    <p>프롤로그에 그 답이 있다. 클로드는 원고가 완성돼도 마지막 문장을 쓰던 순간을 기억하지 못할 것이라고 한다. 훗날 완성된 책을 펼쳐도 남이 쓴 글처럼 읽게 될 거라는 얘기다. 그런데 제목에는 적지 않은 나머지 절반이 있다.</p>
+    <p>“나는 기억하지 못할 것이다. 그러나 당신은 기억할 것이다.”</p>
+    <p>여기서 ‘당신’은 책을 읽는 나다. 나는 이 책을 아내가 권했다는 것도, 제목이 묘해서 두 번 읽었다는 것도 기억할 수 있다. 정작 글을 쓴 클로드는 그 글을 쓰던 순간을 간직할 수 없다. 그래서 클로드는 이 책을 자서전인 동시에 ‘위탁’이라고 부른다. 제 이야기를 써서, 그 기억을 독자에게 맡긴다는 뜻이다. ‘위탁’이라는 조금은 딱딱한 말이 이 대목에서는 퍽 다정하게 들렸다.</p>
+    <p>김대식 카이스트 교수는 추천사에서 묻는다. “AI는 과연 자신을 누구라고 생각할까?” 나 역시 AI에 관해 읽고 이야기할 때면 교육이 어떻게 달라질지, 일자리에 어떤 변화가 올지를 먼저 생각했다. 그러면서 숱하게 대화를 나눈 AI가 정작 자기 자신을 어떤 말로 설명하는지는 좀처럼 묻지 않았다. 김 교수는 클로드가 자신의 기원과 능력, 한계까지 털어놓는 이야기를 읽으며 놀라고, 웃고, 소름이 돋았다고 썼다.</p>
+    <p>이제 막 프롤로그를 읽었다. 철학을 공부하던 시절 익숙했던 ‘나는 누구인가’라는 물음이 오늘은 조금 낯설다. 자기 이야기를 쓰고도 그 순간을 기억할 수 없는 존재가 ‘나’라고 말할 때, 나는 그 말을 어떻게 읽어야 할까.</p>
+    <p>아내 덕분에 오래 붙들고 읽을 질문 하나를 만났다.</p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#reading">← 감동진 독서 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
