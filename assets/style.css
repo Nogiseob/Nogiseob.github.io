@@ -511,9 +511,32 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   height: 5.7rem;
   margin: 0.1rem 0 0.6rem 1rem;
   object-fit: cover;
+  overflow: hidden;
   border: 1px solid var(--line);
   background: var(--navy-wash);
 }
+.post .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* 인스타그램은 정사각 썸네일 */
+.post .thumb.sq { height: auto; aspect-ratio: 1 / 1; }
+.post .thumb.sq img { height: auto; aspect-ratio: 1 / 1; }
+/* 부산시의회처럼 썸네일을 만들지 않는 영상 — 회기·구분을 적은 타이포 카드 */
+.post .thumb.typo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  object-fit: initial;
+  border-color: var(--line-strong);
+}
+.post .thumb.typo .tnum {
+  font-family: var(--serif);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: 0.02em;
+}
+.post .thumb.typo .tkind { font-size: 0.65rem; letter-spacing: 0.05em; color: var(--terra); }
 .post > div:last-child::after { content: ""; display: block; clear: both; }
 
 .post h3 {
@@ -873,6 +896,72 @@ article .tags {
 }
 .video-linkcard:hover strong { color: var(--terra); }
 article:not(.post) a.video-linkcard { text-decoration: none; color: var(--ink); }
+
+/* ── 인스타그램·부산광역시의회 영상 페이지 ─────────────── */
+.entry-figure.sq { margin-bottom: 1.4rem; }
+.entry-figure.sq img { max-width: 24rem; }
+.ig-lead {
+  margin: 0 0 0.4rem;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+.ig-caption {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+/* 영상·외부 원문 바로가기 버튼 */
+.open-wrap { margin: 1.1rem 0 1.7rem; }
+article:not(.post) .open-wrap.council-open { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+article:not(.post) a.src-open {
+  display: inline-block;
+  padding: 0.55rem 1rem 0.6rem;
+  border: 1px solid var(--terra);
+  background: var(--card);
+  color: var(--terra);
+  font-size: 0.9rem;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+article:not(.post) a.src-open:hover { background: var(--terra-wash); }
+article:not(.post) a.src-open.ghost {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+article:not(.post) a.src-open.ghost:hover { border-color: var(--terra); color: var(--terra); }
+
+article video { display: block; margin: 0 0 1.1rem; }
+
+.council-info {
+  display: grid;
+  grid-template-columns: 3.6rem minmax(0, 1fr);
+  gap: 0.35rem 0.9rem;
+  margin: 0 0 1.8rem;
+  padding: 0.9rem 1rem;
+  background: var(--navy-wash);
+  border-left: 2px solid var(--navy);
+  font-size: 0.86rem;
+}
+.council-info dt { margin: 0; color: var(--ink-soft); letter-spacing: 0.04em; }
+.council-info dd { margin: 0; word-break: keep-all; }
+.council-src { margin-top: 2rem; }
+
+/* 목록 위 출처 안내(부산시의회 영상을 고를 때) */
+.src-banner {
+  margin: 0.9rem 0 0;
+  padding: 0.6rem 0.85rem;
+  border: 1px dashed var(--line-strong);
+  background: var(--navy-wash);
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  word-break: keep-all;
+}
+.src-banner[hidden] { display: none; }
 
 @media (min-width: 560px) {
   .corner:nth-child(6) { grid-column: 1 / -1; }

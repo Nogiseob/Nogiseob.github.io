@@ -1,6 +1,6 @@
 # 노기섭의 감동진 서재
 
-> 전 부산광역시의원 노기섭이 2018년 3월부터 2026년 12월까지 쓴 글 160편과 유튜브 영상 7편을 여섯 코너로 모은 아카이브. 부산의 행정·재정을 자료와 법령으로 따지는 「감동진 칼럼」, 도시를 향한 소신을 밝히는 「부산에게 쓰는 편지」, 책과 시대를 읽는 「감동진 독서」, 히말라야·몽블랑·제주 올레길을 걸은 「노기섭의 트레킹」, 우표 한 장에 담긴 시대를 꺼내는 「노기섭의 우표첩」, 부산시의회 의정활동과 방송·인사 영상을 모으고 감동진 칼럼도 함께 읽는 「노기섭TV」.
+> 전 부산광역시의원 노기섭이 2015년 8월부터 2026년 12월까지 쓴 글 160편과 영상 65편(유튜브 7 · 인스타그램 27 · 부산광역시의회 인터넷방송 31)을 여섯 코너로 모은 아카이브. 부산의 행정·재정을 자료와 법령으로 따지는 「감동진 칼럼」, 도시를 향한 소신을 밝히는 「부산에게 쓰는 편지」, 책과 시대를 읽는 「감동진 독서」, 히말라야·몽블랑·제주 올레길을 걸은 「노기섭의 트레킹」, 우표 한 장에 담긴 시대를 꺼내는 「노기섭의 우표첩」, 유튜브·인스타그램·부산시의회 영상을 모으고 감동진 칼럼도 함께 읽는 「노기섭TV」.
 
 필자는 노기섭(전 부산광역시의원, 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장, 2026년 9월~)이다. 정당 소속 인사나 정당 간 사안을 다룬 글에는 본문 앞머리에 그 사실을 밝힌다. 모든 글은 노기섭이 직접 쓴 것이며, 트레킹 코너의 글은 페이스북에 먼저 올린 글을 다듬어 실었다.
 
@@ -9,6 +9,8 @@
 - 사이트맵: https://nogiseob.github.io/sitemap.xml
 - 페이스북: https://www.facebook.com/nohgiseob
 - 유튜브(노기섭TV): https://www.youtube.com/@%EB%85%B8%EA%B8%B0%EC%84%AD-h4t
+- 인스타그램: https://www.instagram.com/nogiseob/
+- 부산광역시의회 인터넷방송(노기섭TV 영상 출처): https://council.busan.go.kr/broadcast
 - 문의: 노기섭 페이스북 메시지
 
 ## 코너
@@ -18,7 +20,7 @@
 - **감동진 독서** (20편): 책을 읽고 그 생각을 부산과 우리 사회에 비추어 보는 글
 - **노기섭의 트레킹** (60편): 길 위의 나의 기록 — 히말라야와 몽블랑, 제주 올레길을 걷다
 - **노기섭의 우표첩** (1편): 우표 한 장에 담긴 시대의 이야기
-- **노기섭TV** (7편): 부산시의회 의정활동과 방송·인사 영상 모음 — 감동진 칼럼도 이 코너에서 함께 읽습니다
+- **노기섭TV** (65편): 유튜브·인스타그램·부산시의회 영상과 감동진 칼럼을 한곳에서 봅니다
 
 ## 대표 글
 
@@ -201,15 +203,79 @@
 
 - [우표번호 404, 비밀의 정원](https://nogiseob.github.io/2026-11-14_%EB%85%B8%EA%B8%B0%EC%84%AD%EC%9D%98%EC%9A%B0%ED%91%9C%EC%B2%A9_%EC%9A%B0%ED%91%9C%EB%B2%88%ED%98%B8404%EB%B9%84%EB%B0%80%EC%9D%98%EC%A0%95%EC%9B%90.html): 인터넷에서 ‘404’가 뜨면 찾던 페이지가 없다는 뜻이지요. 그런데 제 우표첩에서 404를 찾으면, 정원 하나가 나옵니다.
 
-## 노기섭TV (7편)
+## 노기섭TV (65편)
 
+- [박형준부산시장님!](https://nogiseob.github.io/2026-03-12_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DVxr8EuEX-K.html): 박형준부산시장님! 오태원북구청장님! 만덕동 주민들은 환장하겠습니다. 무슨 일을 이 따위로 하십니까? · 인스타그램: https://www.instagram.com/reel/DVxr8EuEX-K/
+- [#윤석열사우나 #오태원쑥뜸방](https://nogiseob.github.io/2026-03-06_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DViqystEWwP.html): #윤석열사우나 #오태원쑥뜸방 · 인스타그램: https://www.instagram.com/reel/DViqystEWwP/
+- [더불어민주당 부산시당위원장 후보 노기섭을 지지하는 당원님께서 직접 만들어 보내주신 영상입니다.](https://nogiseob.github.io/2025-10-23_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DQI-jGzAAAs.html): 더불어민주당 부산시당위원장 후보 노기섭을 지지하는 당원님께서 직접 만들어 보내주신 영상입니다. 힘이 납니다. 더욱 열심히 하겠습니다. 고맙습니다! ^^ · 인스타그램: https://www.instagram.com/reel/DQI-jGzAAAs/
+- [더불어민주당 부산시당 위원장으로 노기섭을 지지하는 당원님께서 보내 주신 칸쵸.](https://nogiseob.github.io/2025-10-20_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DQAyHQREr9a.html): 더불어민주당 부산시당 위원장으로 노기섭을 지지하는 당원님께서 보내 주신 칸쵸. 이름을 못 찾아서 쪼개 조합으로라도 노기섭을 만들고 싶었던 수진당원님! 결국은 노기섭을 새겼네요. ㅋㅋㅋ 진심으로 고맙습니다. · 인스타그램: https://www.instagram.com/reel/DQAyHQREr9a/
+- [선호투표제 들어보셨나요?](https://nogiseob.github.io/2025-10-16_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DP3yogekaVr.html): 선호투표제 들어보셨나요? 동지의 틀에서 따뜻한 경쟁을 할 수 있음. · 인스타그램: https://www.instagram.com/reel/DP3yogekaVr/
+- [아빠와 딸의 대화](https://nogiseob.github.io/2025-10-14_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DPxBKI3EoJd.html): 아빠와 딸의 대화 Episode3 판을 바꾼다. 내년 지방선거에서 부산시장 탈환도 있지만, 부산시의회 과반을 획득하여야만 부산민주당이 승리하는 것입니다. 그래야 부산을 바꿀 수 있습니다. 먼저, 유능한 청년당원을 시의원후보로 발굴하겠습니다. 다음으로 유능한 청년… · 인스타그램: https://www.instagram.com/reel/DPxBKI3EoJd/
+- [아빠와 딸의 대화 Episode2](https://nogiseob.github.io/2025-10-12_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DPr49h9EoUp.html): 아빠와 딸의 대화 Episode2 내년 지방선거 어떻게 이기냐고? '5+3+2 전략'으로 · 인스타그램: https://www.instagram.com/reel/DPr49h9EoUp/
+- [Episode1.](https://nogiseob.github.io/2025-10-10_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DPnKOG7Ef1b.html): Episode1. 아빠와 딸의 대화 아빠의 관심사는 '환승연애'도 아니고 차차와 깜지도 아님. 아빠의 관심사는 내년 지방선거에서 부산에서 부산민주당이 승리하는 것. 그러기 위해 부산시당위원장에 출마. · 인스타그램: https://www.instagram.com/reel/DPnKOG7Ef1b/
+- [아빠와 딸 Prologue](https://nogiseob.github.io/2025-10-08_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DPhxO5OEtbK.html): 아빠와 딸 Prologue 아빠와 딸의 세대차이 · 인스타그램: https://www.instagram.com/reel/DPhxO5OEtbK/
+- [2014년 전재수장관의 영입인사 1호](https://nogiseob.github.io/2025-09-30_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_DPNNXaVEtrB.html): 2014년 전재수장관의 영입인사 1호 노기섭 이기는 부산민주당을 꼭 만들겠습니다. 출마기자회견 2025년 10월 2일 오전 11시 부산시의회 브리핑룸 · 인스타그램: https://www.instagram.com/reel/DPNNXaVEtrB/
+- [임랑해수욕장](https://nogiseob.github.io/2022-10-10_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_CjiSVNWA7EM.html): 임랑해수욕장 달돋이 · 인스타그램: https://www.instagram.com/reel/CjiSVNWA7EM/
+- [제주 서귀포 외돌개](https://nogiseob.github.io/2022-08-05_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_Cg20Teags0q.html): 제주 서귀포 외돌개 · 인스타그램: https://www.instagram.com/reel/Cg20Teags0q/
+- [제주올레길 8코스](https://nogiseob.github.io/2022-08-02_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_CgvfNN6gyXD.html): 제주올레길 8코스 대왕수천 예래생태공원 · 인스타그램: https://www.instagram.com/reel/CgvfNN6gyXD/
+- [제주 엉또폭포.](https://nogiseob.github.io/2022-08-02_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_CgvBBZghUFP.html): 제주 엉또폭포. 비가 쏟아지면 위용을 드러내는 폭포. 제주 올레7-1코스를 걷다 우연히 만났습니다. · 인스타그램: https://www.instagram.com/reel/CgvBBZghUFP/
+- [동·서·원도심 지역간 불균형발전을 완화하라](https://nogiseob.github.io/2022-06-21_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-23.html): 노기섭 의원이 제305회 정례회 제2차 본회의(2022-06-21)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10887&nums=52890
+- [학급당 학생수 20명 상한 법제화 촉구, 시의회 적극 나서야](https://nogiseob.github.io/2022-01-26_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-22.html): 노기섭 의원이 제301회 임시회 제2차 본회의(2022-01-26)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10735&nums=52369
+- [겉으론 시정협치, 속으론 의회기능 무력화! 박형준시장님! 말장난 그만하시죠](https://nogiseob.github.io/2021-12-09_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-21.html): 노기섭 의원이 제300회 정례회 제3차 본회의(2021-12-09)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10520&nums=51626
+- [권역별 맞춤정책 시행으로 도시균형발전 추진하라!](https://nogiseob.github.io/2021-11-02_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-20.html): 노기섭 의원이 제300회 정례회 제1차 본회의(2021-11-02)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10266&nums=49770
+- [민간위탁, 진짜 사용자가 나서야 할 때!](https://nogiseob.github.io/2021-09-15_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-19.html): 노기섭 의원이 제299회 임시회 제4차 본회의(2021-09-15)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10254&nums=49727
+- [박형준 부산시장 공약과 관련하여](https://nogiseob.github.io/2021-07-23_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-18.html): 노기섭 의원이 제298회 임시회 제4차 본회의(2021-07-23)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10175&nums=49213
+- [공약과 요즈마 그룹 관련](https://nogiseob.github.io/2021-07-22_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-08.html): 노기섭 의원이 제298회 임시회 제3차 본회의(2021-07-22)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2873&key=10173&nums=49180
+- ['15분 도시'와 '어반루프' 관련 문제점](https://nogiseob.github.io/2021-06-30_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-17.html): 노기섭 의원이 제297회 정례회 제2차 본회의(2021-06-30)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=10055&nums=48548
+- [부산시 펀드 조성 현황에 대해서 — 보충질문](https://nogiseob.github.io/2021-05-03_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-07.html): 노기섭 의원이 제296회 임시회 제2차 본회의(2021-05-03)에서 한 보충질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 보충질문: https://council.busan.go.kr/broadcast/question/view?num=2810&key=9965&nums=47766
+- [부산시 펀드 조성 현황에 대해서](https://nogiseob.github.io/2021-05-03_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-06.html): 노기섭 의원이 제296회 임시회 제2차 본회의(2021-05-03)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2806&key=9965&nums=47759
+- [한진중공업은 정상화되고, 해고노동자 김진숙은 복직되어야 합니다. 산업은행의 결단을 촉구합니다!](https://nogiseob.github.io/2021-01-28_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-16.html): 노기섭 의원이 제293회 임시회 제2차 본회의(2021-01-28)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9858&nums=47227
+- [북항재개발, 2030등록엑스포와 경제자유구역의 실익 모두 필요하다!](https://nogiseob.github.io/2020-12-16_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-15.html): 노기섭 의원이 제292회 정례회 제2차 본회의(2020-12-16)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9678&nums=46316
+- [코로나19 시대, 대중교통 패러다임을 전환하자](https://nogiseob.github.io/2020-11-12_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-14.html): 노기섭 의원이 제292회 정례회 제1차 본회의(2020-11-12)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9480&nums=44211
+- [만덕동, 코로나19 집합 제한구역 설정에 관하여](https://nogiseob.github.io/2020-10-23_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-13.html): 노기섭 의원이 제291회 임시회 제4차 본회의(2020-10-23)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9472&nums=44194
+- [지속가능발전과 한국판 뉴딜정책을 융합해 부산판 지속가능 뉴딜정책으로 도약을](https://nogiseob.github.io/2020-07-23_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-12.html): 노기섭 의원이 제289회 임시회 제3차 본회의(2020-07-23)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9357&nums=43474
+- [북항재개발 1단계사업(D1, D2) 관련 — 두 번째 질문(정회·속개 후)](https://nogiseob.github.io/2020-07-13_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-05.html): 노기섭 의원이 제289회 임시회 제2차 본회의(2020-07-13)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2657&key=9227&nums=42649
+- [북항재개발 1단계사업(D1, D2) 관련 — 첫 번째 질문](https://nogiseob.github.io/2020-07-13_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-04.html): 노기섭 의원이 제289회 임시회 제2차 본회의(2020-07-13)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2653&key=9227&nums=42642
+- [북항 재개발사업.. 누구를 위한 공공개발인가? 제2의 엘시티로 전락하나?](https://nogiseob.github.io/2020-06-16_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-11.html): 노기섭 의원이 제287회 정례회 제1차 본회의(2020-06-16)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9146&nums=42076
+- [시장부재라는 비상상황이지만, 노동공약 등 차질없이 추진되도록!](https://nogiseob.github.io/2020-05-11_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-10.html): 노기섭 의원이 제285회 임시회 제5차 본회의(2020-05-11)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=9136&nums=42038
+- [부산교통공사 청소용역노동자 직고용을 바란다.](https://nogiseob.github.io/2020-01-10_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-09.html): 노기섭 의원이 제283회 임시회 제1차 본회의(2020-01-10)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8882&nums=40727
+- ['조례의 역습'을 통해 자치입법권을 적극 행사하자!](https://nogiseob.github.io/2019-11-12_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-08.html): 노기섭 의원이 제282회 정례회 제1차 본회의(2019-11-12)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8627&nums=38483
+- [버스 준공영제의 추진현황](https://nogiseob.github.io/2019-10-24_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-03.html): 노기섭 의원이 제281회 임시회 제3차 본회의(2019-10-24)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2539&key=8623&nums=38424
+- [공공기관 화장실, 비상생리대 무료자판기 설치 촉구](https://nogiseob.github.io/2019-08-27_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-07.html): 노기섭 의원이 제280회 임시회 제1차 본회의(2019-08-27)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8481&nums=37544
+- [부산교통공사를 비롯한 공공기관 혁신](https://nogiseob.github.io/2019-07-22_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-02.html): 노기섭 의원이 제279회 임시회 제2차 본회의(2019-07-22)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2469&key=8471&nums=37483
+- [대리운전셔틀버스 운행업체의 불법적 횡포를 고발하다.](https://nogiseob.github.io/2019-06-17_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-06.html): 노기섭 의원이 제278회 정례회 제1차 본회의(2019-06-17)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8299&nums=36444
+- [20년 동안 대비하지 못한 '도로 일몰제'를 아시나요?](https://nogiseob.github.io/2019-05-10_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-05.html): 노기섭 의원이 제277회 임시회 제4차 본회의(2019-05-10)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8284&nums=36354
 - [부산시의회 운영위원장 노기섭 의원 5분 자유발언 ("불합리한 행정區 명칭 변경 + 행정구역 정비, 공론화 제안..")](https://nogiseob.github.io/2019-02-01_%EB%85%B8%EA%B8%B0%EC%84%ADTV_%EB%B6%80%EC%82%B0%EC%8B%9C%EC%9D%98%ED%9A%8C%EC%9A%B4%EC%98%81%EC%9C%84%EC%9B%90%EC%9E%A5%EB%85%B8%EA%B8%B0%EC%84%AD%EC%9D%98%EC%9B%905%EB%B6%84%EC%9E%90%EC%9C%A0%EB%B0%9C%EC%96%B8.html): 부산시의회 운영위원장으로서 한 5분 자유발언입니다. 불합리한 행정구 명칭 변경과 행정구역 정비를 공론화하자고 제안했습니다. · 유튜브: https://www.youtube.com/watch?v=I1YWoFob1j8
+- [획일화된 행정구 명칭 변경, 부산시·의회·시민이 삼위일체로!](https://nogiseob.github.io/2019-01-28_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-04.html): 노기섭 의원이 제275회 임시회 제2차 본회의(2019-01-28)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8126&nums=35341
+- [노동의 인권을 존중하는 부산으로 거듭나기!](https://nogiseob.github.io/2019-01-15_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-03.html): 노기섭 의원이 제275회 임시회 제1차 본회의(2019-01-15)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=8004&nums=34607
 - [Knn방송 부산시의회 노기섭 운영위원장 관련영상](https://nogiseob.github.io/2018-11-30_%EB%85%B8%EA%B8%B0%EC%84%ADTV_Knn%EB%B0%A9%EC%86%A1%EB%B6%80%EC%82%B0%EC%8B%9C%EC%9D%98%ED%9A%8C%EB%85%B8%EA%B8%B0%EC%84%AD%EC%9A%B4%EC%98%81%EC%9C%84%EC%9B%90%EC%9E%A5%EA%B4%80%EB%A0%A8%EC%98%81%EC%83%81.html): KNN방송이 전한 부산시의회 노기섭 운영위원장 관련 방송 영상입니다. · 유튜브: https://www.youtube.com/watch?v=Y0HQP9FPzz8
+- [부산오페라하우스 비용편익분석의 허와 실](https://nogiseob.github.io/2018-10-26_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-02.html): 노기섭 의원이 제273회 임시회 제4차 본회의(2018-10-26)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=7708&nums=32538
+- [도로함몰(싱크홀)로 인해 도시 전체가 문제가 되고 있습니다. 부산시의 입장을 말씀해 주십시오.](https://nogiseob.github.io/2018-10-17_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_sijung-01.html): 노기섭 의원이 제273회 임시회 제2차 본회의(2018-10-17)에서 한 시정질문 영상입니다. 출처: 부산광역시의회 인터넷방송. · 시정질문: https://council.busan.go.kr/broadcast/question/view?num=2309&key=7660&nums=32222
 - [Knn방송 노기섭 부산시의원 운영위원장](https://nogiseob.github.io/2018-10-07_%EB%85%B8%EA%B8%B0%EC%84%ADTV_Knn%EB%B0%A9%EC%86%A1%EB%85%B8%EA%B8%B0%EC%84%AD%EB%B6%80%EC%82%B0%EC%8B%9C%EC%9D%98%EC%9B%90%EC%9A%B4%EC%98%81%EC%9C%84%EC%9B%90%EC%9E%A5.html): KNN방송에 나온 노기섭 부산시의원(운영위원장) 영상입니다. 7분 32초 분량입니다. · 유튜브: https://www.youtube.com/watch?v=FduyPFXJxaE
+- [의회를 의회답게!!](https://nogiseob.github.io/2018-07-24_%EB%85%B8%EA%B8%B0%EC%84%ADTV_council_5min-01.html): 노기섭 의원이 제271회 임시회 제4차 본회의(2018-07-24)에서 한 5분자유발언 영상입니다. 출처: 부산광역시의회 인터넷방송. · 5분자유발언: https://council.busan.go.kr/broadcast/5minutes/view?num=7509&nums=31665
 - [만덕,덕천 시의원예비 후보 노기섭 아내 인터뷰](https://nogiseob.github.io/2018-04-26_%EB%85%B8%EA%B8%B0%EC%84%ADTV_%EB%A7%8C%EB%8D%95%EB%8D%95%EC%B2%9C%EC%8B%9C%EC%9D%98%EC%9B%90%EC%98%88%EB%B9%84%ED%9B%84%EB%B3%B4%EB%85%B8%EA%B8%B0%EC%84%AD%EC%95%84%EB%82%B4%EC%9D%B8%ED%84%B0%EB%B7%B0.html): 만덕·덕천에서의 12년 지역 활동을 돌아보고 아내가 응원의 말을 전한 인터뷰 영상입니다. · 유튜브: https://www.youtube.com/watch?v=1BufRF7N7CU
 - [노기섭 인사드립니다.](https://nogiseob.github.io/2018-03-25_%EB%85%B8%EA%B8%B0%EC%84%ADTV_%EB%85%B8%EA%B8%B0%EC%84%AD%EC%9D%B8%EC%82%AC%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.html): 노기섭이 짧게 인사를 드리는 세 번째 홍보영상입니다. 45초 분량입니다. · 유튜브: https://www.youtube.com/watch?v=p5bd3im_IyE
 - [뚝심있는 네번째 도전 노기섭](https://nogiseob.github.io/2018-03-25_%EB%85%B8%EA%B8%B0%EC%84%ADTV_%EB%9A%9D%EC%8B%AC%EC%9E%88%EB%8A%94%EB%84%A4%EB%B2%88%EC%A7%B8%EB%8F%84%EC%A0%84%EB%85%B8%EA%B8%B0%EC%84%AD.html): 영상 설명에 적힌 대로 더불어민주당 디지털소통위원장 노기섭의 홍보영상입니다. 31초 분량입니다. · 유튜브: https://www.youtube.com/watch?v=sxkMnFJZU9g
 - [네번째 도전! 노기섭입니다.](https://nogiseob.github.io/2018-03-25_%EB%85%B8%EA%B8%B0%EC%84%ADTV_%EB%84%A4%EB%B2%88%EC%A7%B8%EB%8F%84%EC%A0%84%EB%85%B8%EA%B8%B0%EC%84%AD%EC%9E%85%EB%8B%88%EB%8B%A4.html): 네 번째 도전을 알리는 노기섭 홍보영상입니다. 2분 38초 분량입니다. · 유튜브: https://www.youtube.com/watch?v=E53tQMT9oo0
+- [와이프가 촬영해서 직접 만들어 준 동영상 제2탄입니다.](https://nogiseob.github.io/2018-03-19_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_Bggjmfwh5XL.html): 와이프가 촬영해서 직접 만들어 준 동영상 제2탄입니다. 고.맙.습.니.다. #3전4기 #뚝심있는 네번째 도전 · 인스타그램: https://www.instagram.com/reel/Bggjmfwh5XL/
+- [와이프가 만들어 준 영상입니다.](https://nogiseob.github.io/2018-03-08_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BgCvJG9hpZg.html): 와이프가 만들어 준 영상입니다. #지방선거 #더불어민주당 #부산시의원 #만덕동 #덕천동 #네번째 도전 #부산을 바꾸자. · 인스타그램: https://www.instagram.com/reel/BgCvJG9hpZg/
+- [더불어민주당 부산시당 디지털소통위원장 노기섭입니다.](https://nogiseob.github.io/2018-02-15_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BfM9YTNgb7e.html): 더불어민주당 부산시당 디지털소통위원장 노기섭입니다. 부산시의원에 만덕,덕천동에서 네번째 도전합니다. 벌써 10년의 세월이 지났습니다. 즐거운 설 명절 보내세요. · 인스타그램: https://www.instagram.com/reel/BfM9YTNgb7e/
+- [2017년 7월6일 만덕터널 위 '숨카페'에서 바라 본 만덕야경. 금정산과 백양산을 병풍삼고 낙동강을 앞 개울 삼아 사는 곳. 부산의 관문 만덕입니다.](https://nogiseob.github.io/2017-07-06_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BWNLCVdA2e2.html): 2017년 7월6일 만덕터널 위 '숨카페'에서 바라 본 만덕야경. 금정산과 백양산을 병풍삼고 낙동강을 앞 개울 삼아 사는 곳. 부산의 관문 만덕입니다. · 인스타그램: https://www.instagram.com/reel/BWNLCVdA2e2/
+- [떡이 아닙니다. 돼지고기입니다.](https://nogiseob.github.io/2017-06-06_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BU-rkFpgNF8.html): 떡이 아닙니다. 돼지고기입니다. · 인스타그램: https://www.instagram.com/reel/BU-rkFpgNF8/
+- [#문재인후보 22일 #서면 태화쥬디스 옆에 6시에 온답니다. 부산에서의 첫 유세입니다. 부산이 디비진다. 부산을 바꾸자.](https://nogiseob.github.io/2017-04-21_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BTIGpdZg4rS.html): #문재인후보 22일 #서면 태화쥬디스 옆에 6시에 온답니다. 부산에서의 첫 유세입니다. 부산이 디비진다. 부산을 바꾸자. · 인스타그램: https://www.instagram.com/reel/BTIGpdZg4rS/
+- [롯데 최동원 VS 해태 선동렬](https://nogiseob.github.io/2017-04-04_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BSd4MZLgtuk.html): 롯데 최동원 VS 해태 선동렬 · 인스타그램: https://www.instagram.com/reel/BSd4MZLgtuk/
+- [#문재인 #공약](https://nogiseob.github.io/2017-04-03_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BSZ6KWOgzG9.html): 부산더문캠 콘덴츠제작단에서 카드뉴스를 다시 영상으로 만들었습니다. 많은 #맞팔 #선팔 부탁드립니다. · 인스타그램: https://www.instagram.com/reel/BSZ6KWOgzG9/
+- [오늘(29일)부터 #더민주당 #영남권경선 #문재인 #부산 디비지면 대한민국이 디비진다. 압도적 경선승리로 압도적 정권교체!](https://nogiseob.github.io/2017-03-29_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BSMe960Am9t.html): 오늘(29일)부터 #더민주당 #영남권경선 #문재인 #부산 디비지면 대한민국이 디비진다. 압도적 경선승리로 압도적 정권교체! · 인스타그램: https://www.instagram.com/reel/BSMe960Am9t/
+- [2016.01.28 캄보디아 씨엠립근처 똔레샵호수에 일몰 구경갔다. 도시락을 주문해서 배 위해서 일몰을 바라보며 저녁식사. 잔잔한 바다와 같은 호수에서 일몰을 바라보며 선상에서 먹는 도시락. 좋다.](https://nogiseob.github.io/2016-01-31_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_BBMg4U4JNOx.html): 2016.01.28 캄보디아 씨엠립근처 똔레샵호수에 일몰 구경갔다. 도시락을 주문해서 배 위해서 일몰을 바라보며 저녁식사. 잔잔한 바다와 같은 호수에서 일몰을 바라보며 선상에서 먹는 도시락. 좋다. · 인스타그램: https://www.instagram.com/reel/BBMg4U4JNOx/
+- [2015.11.27 부산 서구 산만디에서 바라 본 남항대교, 북항대교, 자갈치시장 그리고 영도다리.](https://nogiseob.github.io/2015-11-28_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_-m8z0bpNKe.html): 2015.11.27 부산 서구 산만디에서 바라 본 남항대교, 북항대교, 자갈치시장 그리고 영도다리. · 인스타그램: https://www.instagram.com/reel/-m8z0bpNKe/
+- [2015.10.10 H산악회 전라도 고흥 거금도 적대봉 어머니와 함께 온 두번째 산행. 72살인데도 젊은 사람 못지 않게 산행을 하신다.](https://nogiseob.github.io/2015-10-10_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_8pneXipNNk.html): 2015.10.10 H산악회 전라도 고흥 거금도 적대봉 어머니와 함께 온 두번째 산행. 72살인데도 젊은 사람 못지 않게 산행을 하신다. · 인스타그램: https://www.instagram.com/reel/8pneXipNNk/
+- [중국 태산](https://nogiseob.github.io/2015-08-26_%EB%85%B8%EA%B8%B0%EC%84%ADTV_ig_61usmVJNC2.html): 중국 태산 · 인스타그램: https://www.instagram.com/reel/61usmVJNC2/
+
+## 영상 출처
+
+- 유튜브: 노기섭 채널 https://www.youtube.com/@%EB%85%B8%EA%B8%B0%EC%84%AD-h4t
+- 인스타그램: @nogiseob https://www.instagram.com/nogiseob/
+- 부산광역시의회: 부산광역시의회 인터넷방송 https://council.busan.go.kr/broadcast — 노기섭TV의 부산시의회 영상은 이곳이 공개한 것으로, 공공누리 제4유형(출처표시 + 상업적 이용금지 + 변경금지) 조건에 따라 출처와 회기를 밝혀 소개하며 재생은 시의회 영상 서버에서 직접 불러온다.
 
 ## 사이트 구조
 
