@@ -916,6 +916,7 @@ article:not(.post) a.video-linkcard { text-decoration: none; color: var(--ink); 
 /* 영상·외부 원문 바로가기 버튼 */
 .open-wrap { margin: 1.1rem 0 1.7rem; }
 article:not(.post) .open-wrap.council-open { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+article:not(.post) .open-wrap.ig-open { text-align: center; }
 article:not(.post) a.src-open {
   display: inline-block;
   padding: 0.55rem 1rem 0.6rem;
