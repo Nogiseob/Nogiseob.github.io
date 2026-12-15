@@ -63,18 +63,18 @@
         <p>책을 읽고 그 생각을 부산과 우리 사회에 비추어 보는 글</p>
         <span class="go">글 보기 →</span>
       </a>
-      <a class="corner" href="#stamps" data-corner="stamps">
-        <span class="num" aria-hidden="true">1</span>
-        <span class="cnt">1편</span>
-        <h3>노기섭의 우표첩</h3>
-        <p>우표 한 장에 담긴 시대의 이야기</p>
-        <span class="go">글 보기 →</span>
-      </a>
       <a class="corner" href="#trekking" data-corner="trekking">
         <span class="num" aria-hidden="true">60</span>
         <span class="cnt">60편</span>
         <h3>노기섭의 트레킹</h3>
         <p>길 위의 나의 기록 — 히말라야와 몽블랑, 제주 올레길을 걷다</p>
+        <span class="go">글 보기 →</span>
+      </a>
+      <a class="corner" href="#stamps" data-corner="stamps">
+        <span class="num" aria-hidden="true">1</span>
+        <span class="cnt">1편</span>
+        <h3>노기섭의 우표첩</h3>
+        <p>우표 한 장에 담긴 시대의 이야기</p>
         <span class="go">글 보기 →</span>
       </a>
     </div>
@@ -131,8 +131,8 @@
       <button class="tab" type="button" data-filter="column" aria-selected="false">감동진 칼럼 <span class="n">78</span></button>
       <button class="tab" type="button" data-filter="letter" aria-selected="false">부산에게 쓰는 편지 <span class="n">1</span></button>
       <button class="tab" type="button" data-filter="reading" aria-selected="false">감동진 독서 <span class="n">20</span></button>
-      <button class="tab" type="button" data-filter="stamps" aria-selected="false">노기섭의 우표첩 <span class="n">1</span></button>
       <button class="tab" type="button" data-filter="trekking" aria-selected="false">노기섭의 트레킹 <span class="n">60</span></button>
+      <button class="tab" type="button" data-filter="stamps" aria-selected="false">노기섭의 우표첩 <span class="n">1</span></button>
     </nav>
 
     <p class="corner-note" id="corner-note">모두 160편이 실려 있습니다. 코너를 고르거나 낱말로 찾아보세요.</p>
@@ -370,8 +370,8 @@
   "use strict";
 
   var POSTS = JSON.parse(document.getElementById("posts").textContent);
-  var NAMES = { column: "감동진 칼럼", letter: "부산에게 쓰는 편지", reading: "감동진 독서", stamps: "노기섭의 우표첩", trekking: "노기섭의 트레킹" };
-  var CATS = ["all", "column", "letter", "reading", "stamps", "trekking"];
+  var NAMES = { column: "감동진 칼럼", letter: "부산에게 쓰는 편지", reading: "감동진 독서", trekking: "노기섭의 트레킹", stamps: "노기섭의 우표첩" };
+  var CATS = ["all", "column", "letter", "reading", "trekking", "stamps"];
   var state = { cat: "all", q: "" };
 
   var groupsEl = document.getElementById("groups");
