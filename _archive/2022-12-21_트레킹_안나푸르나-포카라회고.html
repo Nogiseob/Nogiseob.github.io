@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나] 페와호 앞에서 — 8일 트래킹을 마치고 — 노기섭의 글 모음</title>
+<meta name="description" content="안나푸르나 트래킹은 돈의 문제도, 시간의 문제도 아니다. 막연한 두려움을 이기는 용기가 필요하지 않을까?">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-21</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나] 페와호 앞에서 — 8일 트래킹을 마치고</h1>
+    <p class="entry-sub">포카라에서의 휴식</p>
+  </header>
+
+  <article>
+    <figure class="entry-figure"><img src="images/annapurna_2022-12-21.jpg" alt="페와호 앞에서" loading="lazy"></figure>
+    <p>8일간의 네팔 히말라야 안나푸르나 트래킹을 마쳤다.</p>
+    <p>푼힐 전망대에서 바라본 안나푸르나, 마차푸차레와 ABC에서 바라본 안나푸르나와 마차푸차레는 잊을 수 없다. 사진과 영상 그리고 글로 표현하기에는 한계가 있다. 특히 마차푸차레의 석양과 안나푸르나의 일출은 흥분되고 가슴이 떨렸다.</p>
+    <p>의정활동을 정리할 겸 새로운 길을 찾고자 시작한 트래킹. 금정산, 백양산 등 부산의 산 트래킹을 하고 부산의 둘레길과 제주도 올레길을 걷다 대학친구의 권유로 안나푸르나 트래킹의 꿈을 가지게 되었다. 도근! 고맙다.</p>
+    <p>안나푸르나 트래킹은 돈의 문제는 아니다. 비행기표를 포함 보름 동안 전체 경비가 200만 원도 들지 않았다. 시간의 문제도 아니다. 8일 동안 트래킹을 하였지만 5일도 가능하다. 푼힐 코스를 빼고 나야풀에서 곧장 시누와로 가면 2, 3일은 줄일 수 있기 때문이다.</p>
+    <p>용기. 막연한 두려움을 이기는 용기가 필요하지 않을까?</p>
+    <p>또 새로운 도전을 꿈꾼다. 제주도 올레길 남은 코스를 걷고 스페인 순례자의 길을 도전해 보고자 한다. 걸으면 수천의 잡생각이 들지만 걷고 또 걷다 보면 생각이 정리가 된다. 뚜렷해진다. 마치 내 앞에 펼쳐진 페와호의 물결처럼 잔잔해진다.</p>
+    <p>안나푸르나 트래킹을 지지해 준 아내에게 고맙고 같이 트래킹을 한 경도, 철회에게도 고맙다. 그리고 응원해 준 페친분들에게도 고마움을 꼭 전하고 싶다.</p>
+    <p>페와호 앞에서 햇살을 맞으며.</p>
+    <p class="src-note">2022년 12월 21일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0SSfJYXginPSYuATLGSaSeNtvci8whnTzpSssHnaphiuGsW3e7M2q7pa9U6YB15vil" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #회고 #포카라 #페와호 #용기</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

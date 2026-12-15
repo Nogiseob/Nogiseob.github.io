@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[난다데비 5일차] 눈싸라기 속 텐트와 모닥불의 시간 — 노기섭의 글 모음</title>
+<meta name="description" content="모닥불 주위로 트래커들이 모여든다. 따뜻하다. 불멍의 시간.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-10-18</span>
+      <span class="badge sub">인도 난다데비 · 산닥푸</span>
+    </p>
+    <h1>[난다데비 5일차] 눈싸라기 속 텐트와 모닥불의 시간</h1>
+    <p class="entry-sub">파츄계곡 · 고도 700m 상승</p>
+  </header>
+
+  <article>
+    <p>오늘 트래킹 거리가 7km밖에 되지 않아 늦게 9시쯤 출발을 했다. 오늘은 파츄계곡을 끼고 오른다. 고도를 700m 더 올린다. 기온도 많이 떨어졌고 경사가 가파르기 시작한다. 위험한 곳도 두서너 군데나 있다. 가파른 곳에 네팔 국화인 랄리부라스가 지천에 피어 있다. 눈싸라기가 조금씩 날리기 시작한다.</p>
+    <p>점심으로는 양고기 볶음밥을 먹었다. 양고기 특유의 냄새를 싫어하는 사람은 어쩔 수 없이 사과랑 주스 그리고 초코바로 대신한다. 나는 냄새를 맡지 못한다. 음식에서 나는 비릿한 맛이나 향신료를 싫어할 이유가 없다. 맛있게 다른 트래커에 비해 양고기를 더 많이 먹었다. 두툼하면서도 소고기보다 더 부드럽다.</p>
+    <p>오후 되자 눈싸라기가 많이 내린다. 점점 굵어지더니 더 이상 트래킹을 할 수 없게 되었다. 어차피 난다데비 베이스캠프에는 물도 없으니 물이 있는 이름 없는 이곳이 야영지로 더 좋을 수 있다. 급히 베이스캠프에 못 미치는 장소를 야영지로 정하고 눈싸라기 같은 비를 맞으며 텐트를 쳤다. 판초우의가 요긴하다.</p>
+    <p>텐트 안에서 잠시 쉬고 있는데 마부들이 자기네 텐트 앞에 모닥불을 피운다. 모닥불 주위로 트래커들이 모여든다. 따뜻하다. 불멍의 시간. 저녁을 먹고도 불멍을 계속 하다가 마부들이 잠잘 시간이 되어 각자 텐트로 들어가 하루를 마무리한다.</p>
+    <p>내일은 난다데비이스트, 난다데비메인, 토푸듀라를 볼 수 있다.</p>
+    <p class="src-note">2023년 10월 18일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0qGqLV7VB7AufpWcd9oCNxDGzKQqVmKXJDTdN2yvaGZxPPWv8TdNXFNqufVas8btal" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#난다데비 #5일차 #눈싸라기 #모닥불 #베이스캠프</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

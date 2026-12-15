@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나] 새벽 4시, 롯지 전체가 코골이로 떠들썩하다 — 노기섭의 글 모음</title>
+<meta name="description" content="어쩌면 ABC는 목적지가 아니고 그냥 터닝 포인트, 즉 전환점이 아닐까?">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-16</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나] 새벽 4시, 롯지 전체가 코골이로 떠들썩하다</h1>
+    <p class="entry-sub">타다파니의 새벽</p>
+  </header>
+
+  <article>
+    <p>새벽 4시. 자다 깨다 반복하다 완전히 깨어났다. 내 코골이에 내가 놀라고, 깨어나 보니 일행의 코골이로 롯지 전체가 떠들썩하다. 이제는 배에서도 고프다고 소리를 낸다.</p>
+    <p>오늘은 타다파니를 출발해 추힐레, 구중, 촘롱을 거쳐 시누와까지.</p>
+    <p>애초에는 40분 더 걷다 추힐레의 롯지에서 3일차 트래킹을 마무리하려고 하였으나 타다파니의 경치가 너무 좋아 가이드 푸르나의 제안을 받아들여 마무리하였다.</p>
+    <p>트래킹의 목표지는 안나푸르나베이스캠프(ABC)이다. 하지만 다시 촘롱으로 되돌아 와 지누단다, 큐미, 포카라로 간다. 다시 포카라에서 카트만두, 델리를 거쳐 부산으로 간다.</p>
+    <p>어쩌면 ABC는 목적지가 아니고 그냥 터닝 포인트, 즉 전환점이 아닐까? 지나가는 길 여럿 중 하나. 스스로 너무 과도한 의미를 부여하고 있지는 않은지 자문해 본다.</p>
+    <p>오늘도 히말라야 안나푸르나에 태양은 빛나고 나는 그곳을 향해 한걸음 한걸음을 옮긴다.</p>
+    <p class="src-note">2022년 12월 16일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0dsZpAivhzCo9PYQAbWYQM1TkP6DZ21nwwY1quUGTFBLt7U2tbcd5QRR34amTUwbsl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #타다파니 #새벽 #전환점</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

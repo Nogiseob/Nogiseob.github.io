@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 4일차] 합판 벽 롯지에서 히말라야 겨울밤을 이기다 — 노기섭의 글 모음</title>
+<meta name="description" content="롯지의 방과 방 사이는 합판이고 바닥도 나무이고 난방은 전혀 안 된다. 침낭과 핫팩, 뜨거운 물로 겨울밤을 이겨낸다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-16</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 4일차] 합판 벽 롯지에서 히말라야 겨울밤을 이기다</h1>
+    <p class="entry-sub">촘롱 → 시누와</p>
+  </header>
+
+  <article>
+    <p>촘롱에서 출발하여 2시간 30분 트레킹 후 드디어 시누와에 도착.</p>
+    <p>롯지의 방과 방 사이는 합판이고 바닥도 나무로 되어 있고 난방은 전혀 안 된다. 침낭과 핫팩 그리고 날진물통의 뜨거운 물로 히말라야 겨울밤을 이겨내야 한다.</p>
+    <p>나는 부산에서 꾸준히 트래킹을 하고 출발 전 약을 먹어 컨디션이 괜찮은데 일행들이 조금씩 힘들어한다.</p>
+    <p>트래킹하는 동안 자연산 귤 1kg 500루피를 0.5kg에 귤 6개 250루피. 맛있어서 그냥 샀다. 그리고 산양인지 젖소인지 몰라도 요거트라 하여 1kg에 400루피. 변은 시원하게 본다.</p>
+    <p>저녁은 짬뽕라면과 밥 그리고 볶음김치. 할 일이 없다. 푹 자야겠다.</p>
+    <p>※ 시누와 롯지의 와이파이는 300루피. 다른 롯지는 100루피. 안나푸르나와 가까워질수록 모든 물품의 가격은 올라간다. '당연하다'고 생각.</p>
+    <p class="src-note">2022년 12월 16일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0YpLYmo6w9vtHeEVAq6ECGWUuCZ9utw9h2HwBmByQBbfnwmXuaLarPjr42vTxRYWcl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #4일차 #시누와 #롯지 #짬뽕라면</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

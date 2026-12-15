@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[제주 올레 4·5코스] 42,000보, 4만 보 이상은 역시 무리다 — 노기섭의 글 모음</title>
+<meta name="description" content="4만 보 이상은 역시 무리다. 계획은 저녁마다 올레길 후기를 상세히 기록하는 것이었는데 매일 그냥 쓰러져 잔다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-07-29</span>
+      <span class="badge sub">제주 올레길 · 한라산</span>
+    </p>
+    <h1>[제주 올레 4·5코스] 42,000보, 4만 보 이상은 역시 무리다</h1>
+    <p class="entry-sub">올레 4코스 완주 뒤 5코스 중간 스탬프까지</p>
+  </header>
+
+  <article>
+    <p>무리했다. 올레4코스가 생각보다 일찍 완주하여 5코스 중간 스탬프 찍는 곳까지 갔다. 42,000보. 4만 보 이상은 역시 무리다.</p>
+    <p>계획은 저녁마다 올레길 트레킹 후기를 상세히 기록하려고 했는데 매일 그냥 쓰러져 잔다. 아주 푹 잔다.</p>
+    <p>내일은 일찍 '거문오름 용암길'을 갈 생각. 1년에 단 5일만 개방된다. 거문오름을 걷고 난 뒤 5코스를 마무리할 생각. 제발 6코스에 진입하지 말자. 욕심은 화를 부른다. 정치도 마찬가지.</p>
+    <p class="src-note">2022년 7월 29일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/permalink.php?story_fbid=5426779230698813&amp;id=100001003702063" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#제주올레길 #올레4코스 #올레5코스 #거문오름 #2022올레</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

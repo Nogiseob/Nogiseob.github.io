@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 준비] 네팔 안나푸르나 트레킹 코스 — 노기섭의 글 모음</title>
+<meta name="description" content="카트만두 → 포카라 → 나야풀 → 우레리 → 고래파니 → 푼힐 일출 → ABC. 걷는 시간까지 적어 둔 코스 메모.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-11-15</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 준비] 네팔 안나푸르나 트레킹 코스</h1>
+    <p class="entry-sub">카트만두에서 ABC까지, 8일 일정</p>
+  </header>
+
+  <article>
+    <p>□ 네팔 안나푸르나 트레킹 코스 □</p>
+    <p>카트만두 → 포카라 → 나야풀(nayapool), 5h → 우레리(ulleri), 4h → 고래파니(ghorepani), 5h → 아침에 푼힐(poon hill) 일출 → 추울리(chuile), 5h30 → 시누와(sinuwa), 6h → 데우라리(deurali), 6h → 안나푸르나베이스캠프(ABC), 4h → 밤보(bamboo), 6h → 지누 단다(jhinu hot spring) → 포카라 → 카트만두</p>
+    <p class="src-note">2022년 11월 15일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02z3kZT61g35cjcCtZo6AgMExUGV3BsXPgEceJdKnEDziLWSjV8x6rvsbeEScifk3Pl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #준비 #트레킹코스 #ABC</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

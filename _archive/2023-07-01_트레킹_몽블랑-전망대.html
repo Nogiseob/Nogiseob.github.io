@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑] 브래망은 탁월한 선택, 에귀디미디는 완전 실패 — 노기섭의 글 모음</title>
+<meta name="description" content="구름 많은 하늘이 맑아지고 있어서 일정을 바꾸기로 하였다. 브래망은 굿, 에귀디미디는 반팔 반바지가 화근이었다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-07-01</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑] 브래망은 탁월한 선택, 에귀디미디는 완전 실패</h1>
+    <p class="entry-sub">샤모니 케이블카 1일 패스</p>
+  </header>
+
+  <article>
+    <p>오늘은 트레킹을 하려고 반팔, 반바지 그리고 등산화에 가벼운 배낭을 메고 2번 버스를 탔습니다. 그런데 구름 많은 하늘이 맑아지고 있어서 일정을 바꾸기로 하였습니다. '오늘이 에귀디미디전망대와 브래망전망대를 볼 기회다' 생각하고 버스에서 내려 바로 브래망전망대로 올랐습니다.</p>
+    <p>굿. 역시 탁월한 선택. 브래망전망대에서 1시간 정도 있다가 내려와 5분 정도 걸어 에귀디미디전망대로 갔습니다. 1일 패스권으로 오늘 하루는 모든 케이블카를 탈 수 있습니다.</p>
+    <p>※ 팁이 있지만 대한민국 국민으로서 너무 없어 보여 생략합니다. 몽블랑 트레킹을 가시는 분들은 팁을 알려드리겠습니다. 10만 원 이상을 아껴드립니다. ㅋ</p>
+    <p>에귀디미디전망대는 완전 실패. 반팔 반바지가 화근이었습니다. 전망대가 해발이 너무 높다 보니 얼어 죽을 것 같아 1시간 만에 내려왔습니다. 춥기도 하였지만 구름에 가려 아무것도 보이지 않았습니다.</p>
+    <p>에귀디미디전망대에서 내려와 돼지고기 삼겹살 부위도 구매하고 몽블랑 티도 구입하고 사과 2개, 버섯, 와인 등으로 늦은 점심 이른 저녁을 먹습니다. 밥 하나만큼은 끝내주게 합니다. 스스로 감탄. 돼지고기에 버섯을 같이 구워 소주 반병에 오늘 하루를 마감합니다.</p>
+    <p class="src-note">2023년 7월 1일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid023qGMnuZwLBBegctLBdW7XoknRTqN1X6qqZXzCLC7n7z7E2tm5XDhbpMWTeM46hE3l" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #샤모니 #브래망전망대 #에귀디미디 #케이블카</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 3일차] 고래파니를 떠나 타다파니로 — 노기섭의 글 모음</title>
+<meta name="description" content="오늘의 최종 목적지는 추힐레였지만, 숙소는 뷰가 좋은 타다파니에서.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-15</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 3일차] 고래파니를 떠나 타다파니로</h1>
+    <p class="entry-sub">고래파니 → 데우라리 2,880m → 반탄티 → 타다파니</p>
+  </header>
+
+  <article>
+    <p>고래파니에서 출발해 H2,880m의 데우라리를 거쳐 반탄티에서 점심. 오후에는 타다파니를 거쳐 오늘의 최종 목적지 추힐레에 도착 예정.</p>
+    <p>하지만 오늘 숙소 롯지는 뷰가 좋은 타다파니에서.</p>
+    <p class="src-note">2022년 12월 15일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02CRGFP5AEhHiRnHi8YTFkasVxc59eHHCHE6sz4j7PNn4X8jNPfVUBHrooWa7v1uTSl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #3일차 #데우라리 #반탄티 #타다파니</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

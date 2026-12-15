@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑 9일차] 발므고개, 뇌우 속에서 몽블랑을 후회하다 — 노기섭의 글 모음</title>
+<meta name="description" content="천둥, 번개가 치더니 빗방울이 굵어진다. 솔직히 몽블랑 트레킹을 후회할 정도였다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-06-30</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑 9일차] 발므고개, 뇌우 속에서 몽블랑을 후회하다</h1>
+    <p class="entry-sub">샹펙스 → 보빈산장 → 발므고개 → 샤모니</p>
+  </header>
+
+  <article>
+    <p>알프스의 빙하물이 녹아 만들어진 호수가 샹펙스호수이다. 트래커들이 수영을 하며 휴식을 취하는 곳이기도 하다.</p>
+    <p>호수가 있는 샹펙스 당오의 글라시에호텔에서 하루를 묵고 7시 30분에 출발한다. 2개의 코스가 있지만 안전을 위해 12시간 걸리는 코스로 잡았다.</p>
+    <p>오늘의 최대 고비는 스위스와 프랑스의 국경인 발므고개다. 우선 보빈목장이 있는 보빈산장까지이다. 내리막의 깊이만큼 오르막의 높이가 있다. 3시간. 보빈목장에서 밀크커피 한 잔하고 뢰푀티마을을 가기 전 포르클라즈 고개 근처에서 점심을 먹는다.</p>
+    <p>이제 발므고개이다. 일기예보에는 뇌우라고 나온다. 발므고개를 오르기 1시간 정도 지나자 천둥, 번개가 치더니 빗방울이 굵어진다. 판초우를 덮고 발므고개를 넘는다. 몸이 막바지라 그런지 천근만근이다. 솔직히 몽블랑 트레킹을 후회할 정도였다. 10시간 가까이를 걷고 마지막 2시간 가까이 비를 맞으며 걸었다. 판초우를 가져오길 정말 잘했다.</p>
+    <p>발므고개에 있는 발므산장에서 커피 한잔하며 몸을 녹인다. 그리고 1시간 정도 걸어 내려와 마을에서 2번 버스를 타고 샤모니에 있는 나의 숙소 '알펜로제'로.</p>
+    <p>그리고 내일 아침을 먹고 다시 몽블랑 트레킹 완주를 위해 샤라미용산장 근처로 2번 버스를 타고 다시 올라가 첫 출발지점인 레우슈까지 트레킹해야 한다. 근데 내일 하루 종일 비가 온단다. 하루 종일 쌓인 피로를 풀기 위해 뒹굴뒹굴할 생각이다.</p>
+    <p class="src-note">2023년 6월 30일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02v4E7LfcZjXrCiBpM8RTh1q5SfKbtZnyw6ip222yngvfKmyMrFPBCwkhUy2xnbCzel" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #9일차 #발므고개 #보빈산장 #뇌우</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

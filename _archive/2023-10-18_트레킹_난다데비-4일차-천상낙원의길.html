@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[난다데비 4일차] 천상낙원의 길을 걷는 기분 — 노기섭의 글 모음</title>
+<meta name="description" content="코스도 완만하고 경치는 이루 말을 할 수 없이 훌륭하다. 와이프도 어쩜 걸을 수 있겠다는 생각을 잠시 했다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-10-18</span>
+      <span class="badge sub">인도 난다데비 · 산닥푸</span>
+    </p>
+    <h1>[난다데비 4일차] 천상낙원의 길을 걷는 기분</h1>
+    <p class="entry-sub">마르톨리 → 강하르</p>
+  </header>
+
+  <article>
+    <p>마르톨리에서 7시 티타임, 7시 30분 아침. 08시에 출발했다. 뒤쪽 언덕에 힌두교 사원이 있다. 아무도 없다. 비수기가 되면 하산을 한다고 가이드가 알려준다. 저 멀리 난다데비가 보인다. 절이나 사원이 경치 좋은 곳에 자리를 잡는 것은 우리나라랑 비슷한 것 같다.</p>
+    <p>오늘 트래킹코스는 천상낙원의 길을 걷는 기분이다. 코스도 완만하고 경치는 이루 말을 할 수 없이 훌륭하다. 와이프도 어쩜 걸을 수 있겠다는 생각을 잠시 했다.</p>
+    <p>오후에는 어머니와 딸 모녀가 일하는 집이 보였다. 그곳에서 차(tea)의 하나인 짜이를 마셨다. 소녀의 웃음이 부끄러움과 해맑음이 눈에 들어온다.</p>
+    <p>오늘 트래킹이 일찍 끝났다. 강하르에 도착했다. 3시. 다들 밀린 빨래를 하며 휴식을 취한다.</p>
+    <p>가이드와 스텝들은 오늘 양을 한 마리 잡는다. 양은 3일 동안 우리랑 동행했다. 죽을 줄 모르고 힘든 길을 걸어왔다. 이상한 기분이 드는 것은 어쩔 수 없다. 그럼에도 저녁에는 단백질 섭취 차원에서 맛있게 먹었다.</p>
+    <p>점점 난다데비가 다가온다.</p>
+    <p class="src-note">2023년 10월 18일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0rDL6WF6iMuowoJ68VjWNeb71B91j5QrAJ5CBPcu4qHv5eRnTXpCMYJq385NPfDGxl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#난다데비 #4일차 #강하르 #짜이 #양</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

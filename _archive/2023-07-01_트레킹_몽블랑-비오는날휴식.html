@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑] 비 오는 샤모니에서의 하루 — 노기섭의 글 모음</title>
+<meta name="description" content="샤모니에는 오전에는 무척 흐리다가 오후에는 계속 비가 왔다. 울산 두 형님이 돼지고기 목살을 사서 숙소로 찾아오셨다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-07-01</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑] 비 오는 샤모니에서의 하루</h1>
+    <p class="entry-sub">트레킹 후 휴식</p>
+  </header>
+
+  <article>
+    <p>오늘 샤모니에는 오전에는 무척 흐리다가 오후에는 계속 비가 왔다.</p>
+    <p>울산 두 형님께서 돼지고기 목살 부위를 구매해서 내 숙소 '알펜로제'로 찾아오셨다. 같이 밥을 하고 김치찌개를 끓여 맛있게 먹고 샤모니 시내로 갔다.</p>
+    <p>시내 구경. 주로 아웃도어 가게, 기념품, 와인 가게를 둘러보았다. 비만 오지 않았으면 에귀디미디 전망대를 올라 내가 트레킹한 구간들을 보며 흐뭇한 미소를 지었을 것이다.</p>
+    <p>저녁은 알펜로제에서 직접 밥을 해 슈퍼마켓에서 사 온 음식과 선배가 준 열무김치 그리고 소주 반병을 반주로 맛있게 먹었다.</p>
+    <p>샤워를 하고 20시에 잘 준비를 하며 하루를 마무리한다.</p>
+    <p class="src-note">2023년 7월 1일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0cyoQifBXwUrtzjx5mDjDn77HsRmicR7xeM7SV6Q3SXfffyTUMX4qmm4JsjbYUmi4l" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #샤모니 #휴식 #김치찌개</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

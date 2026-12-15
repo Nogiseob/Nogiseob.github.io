@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑] 알펜로제의 아침 — 구름 사이로 몽블랑이 보인다 — 노기섭의 글 모음</title>
+<meta name="description" content="설거지하고 우연히 몽블랑을 쳐다보니 구름 사이로 몽블랑이 보인다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-07-01</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑] 알펜로제의 아침 — 구름 사이로 몽블랑이 보인다</h1>
+    <p class="entry-sub">샤모니 · 열무김치 아침</p>
+  </header>
+
+  <article>
+    <p>밥을 해서 선배가 주신 열무김치로 아침을 해결했다. 설거지하고 우연히 몽블랑을 쳐다보니 구름 사이로 몽블랑이 보인다.</p>
+    <p>오늘 구름이 없으면 에귀디미디(르)를 다녀올 생각이었는데 내일로 미루고 오늘은 마지막 몽블랑 종주 구간을 트레킹할 생각이다.</p>
+    <p class="src-note">2023년 7월 1일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02JZWLewTyCLkHPBj3mVCnXk7xphAs9cVyW7g1EvhqojtQpbJTqzBH8R4q4rJB61mCl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #샤모니 #알펜로제 #아침</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

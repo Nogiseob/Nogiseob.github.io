@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑] 두근거림과 설레임을 안고 출발합니다 — 노기섭의 글 모음</title>
+<meta name="description" content="두근거림과 설레임을 안고 19시 30분 김해공항에서 출발합니다. 6월 22일 드디어 몽블랑 트레킹 첫날이 시작됩니다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-06-20</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑] 두근거림과 설레임을 안고 출발합니다</h1>
+    <p class="entry-sub">김해 → 김포 → 인천 → 두바이 → 제네바 → 샤모니</p>
+  </header>
+
+  <article>
+    <p>두근거림과 설레임을 안고 19시 30분 김해공항에서 출발합니다.</p>
+    <p>20시 30분 김포공항 도착. 다시 공항철도를 타고 인천공항으로. 23시 55분 인천 출발. (터미널 No 1)</p>
+    <p>○ 21일 04:25 두바이 도착, 터미널 No 3. 9시간 30분 비행</p>
+    <p>○ 두바이에서 4시간 5분 공항에서 대기하고 21일(수) 08:30 두바이 출발로 합니다. (터미널 No 3)</p>
+    <p>○ 21일(수) 13:15 스위스 제네바 코인트린 국제공항 도착. (터미널 No 1) 6시간 45분 비행.</p>
+    <p>○ 다시 프랑스 샤모니로 버스로 1시간 이동.</p>
+    <p>○ 6월 22일 드디어 몽블랑 트레킹 첫날이 시작됩니다.</p>
+    <p>조심하고 건강히 다녀오겠습니다.</p>
+    <p class="src-note">2023년 6월 20일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02ECuNEAmFstJbJ5yhKvu1PZdJ6SiZ2aJeEdZjMpX4RRmyexj6ywASMe3sicH7cu3bl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #출발 #두바이 #제네바 #샤모니</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑 8일차] 가장 가벼운 마음으로 걸은 샹펙스호수 — 노기섭의 글 모음</title>
+<meta name="description" content="몽블랑 트레킹 중 가장 가벼운 마음으로 걸어갈 수 있는 구간은 확실하다. 7시간, 샹펙스호수 도착.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-06-29</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑 8일차] 가장 가벼운 마음으로 걸은 샹펙스호수</h1>
+    <p class="entry-sub">라폴리 → 프라즈 드 포르 → 샹펙스호수</p>
+  </header>
+
+  <article>
+    <p>오늘이 벌써 몽블랑 트레킹 8일차다. 빠르다. 이틀 동안 너무 힘들어 앞으로 가야 할 트레킹이 깜깜했지만 어느덧 막바지에 이르고 있다.</p>
+    <p>오늘은 라폴리의 글라쎄 캠핑장에서 출발해 스위스의 작은 마을들을 거쳐 해발 2,000m에 있는 샹펙스호수까지 걸어왔다. 소요시간은 7시간 정도.</p>
+    <p>가이드북에는 완만한 내리막길로 한참 오다가 완만하게 오르막이 이어진다고 되어 있다. 하지만 마지막 산허리 부분에 공사가 있어 한참을 내려갔다가 다시 올라왔다. 공사만 아니었으면 제주도 올레길처럼 아주 가벼운 트레킹 코스가 되지 않았을까.</p>
+    <p>하여튼 몽블랑 트레킹 중 가장 가벼운 마음으로 걸어갈 수 있는 구간은 확실하다. 아침도 느긋하게 먹고 점심도 차가 지나는 샹펙스 도로에서 초코파이 2개, 영양갱 하나, 초코사탕 하나로 때웠다.</p>
+    <p>프라즈 드 포르, 이세르마을을 거쳐 샹펙스호수에 도착. 이곳에는 호텔도 많다. 차가 올라오는 곳이니 주말이면 몹시 붐빌 것 같다.</p>
+    <p>울산 형님들이랑 논의하여 3인실 호텔에서 자기로 했다. 내일의 힘든 일정을 감안한 결정이다. 호텔 'La Table du Glacier'. 1인실은 130스위스프랑쯤이고 3인실은 210스위스프랑이다.</p>
+    <p>오늘은 푹 쉬고 내일 10시간 이상을 걸어 프랑스로 넘어간다. 저녁은 처음 시작 지점인 알펜로제에서.</p>
+    <p class="src-note">2023년 6월 29일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0GDS2asc3ih2Yn8iANeTvBdo27Pwny7MeG32xvqygdZ7QDjyQFTk6yrcHvYpVXZ5Yl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #8일차 #샹펙스호수 #라폴리 #호텔</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

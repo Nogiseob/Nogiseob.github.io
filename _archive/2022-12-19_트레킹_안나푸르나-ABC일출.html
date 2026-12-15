@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 7일차] ABC 일출을 보고 하루 만에 내려오다 — 노기섭의 글 모음</title>
+<meta name="description" content="이틀에 걸쳐 올라간 길을 하루 만에 내려왔다. 오늘 ABC로 올라오는 한국 트래커 5팀을 만났다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-19</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 7일차] ABC 일출을 보고 하루 만에 내려오다</h1>
+    <p class="entry-sub">ABC → MBC → 데우랄리 → 도반 → 시누와</p>
+  </header>
+
+  <article>
+    <figure class="entry-figure"><img src="images/annapurna_abc_2022-12-19.jpg" alt="안나푸르나베이스캠프에서" loading="lazy"></figure>
+    <p>안나푸르나베이스캠프(ABC)에서 아침 일출을 보고 08시에 출발. 마차푸차레베이스캠프(MBC), 데우랄리, 히말라야 롯지, 도반, 반부를 거쳐 시누와에 도착.</p>
+    <p>이틀에 걸쳐 올라간 길을 하루 만에 내려왔다.</p>
+    <p>오늘 ABC로 올라오는 한국 트래커분들을 5팀 만났다. 지금 시누와 롯지에도 창원에서 오신 분들이 있다.</p>
+    <p>오늘 저녁은 백숙이다. 7,500루피. 한화로 75,000원. 주인장께서 직접 닭을 잡으신다.</p>
+    <p>내일이면 포카라에 도착. 트래킹은 마무리된다. 한국의 모든 것이 그립다.</p>
+    <p class="src-note">2022년 12월 19일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02wbLnGoqZSbZsbSLm7zDUXe5sxBmTLt9uvzny7ejuHrZz7NwWgn7NJh4oBaFxPEQTl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #ABC #일출 #하산 #백숙</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

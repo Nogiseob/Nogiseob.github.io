@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[산닥푸] 히말라야보다 힘든 귀갓길, 가덕도신공항이 필요합니다 — 노기섭의 글 모음</title>
+<meta name="description" content="에고에고 힘들다. 히말라야 트래킹보다 더 힘드네. 동남권에도 세계 곳곳으로 날아가는 국제공항이 필요합니다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-10-28</span>
+      <span class="badge sub">인도 난다데비 · 산닥푸</span>
+    </p>
+    <h1>[산닥푸] 히말라야보다 힘든 귀갓길, 가덕도신공항이 필요합니다</h1>
+    <p class="entry-sub">인천 → 서울역 → 부산역 → 만덕</p>
+  </header>
+
+  <article>
+    <p>인도 북부에 있는 난다데비, 산닥푸 트래킹을 마치고 인천국제공항으로 귀국하였습니다.</p>
+    <p>비행기표가 없어 인천국제공항에서 부산으로 KTX를 타고 가기 위해 서울역으로 공항열차로 1시간 이상 걸려 도착하였습니다. 서울역에서 다시 부산역으로. 2시간 30분 걸립니다. 다시 부산역에서 만덕까지 지하철로 1시간.</p>
+    <p>에고에고 힘들다. 히말라야 트래킹보다 더 힘드네.^^~</p>
+    <p>동남권에도 세계 곳곳으로 날아가는 국제공항이 필요합니다. 시간과 돈이 너무너무 많이 듭니다. 수도권만 국민인가. 부산울산경남에도 대한민국 국민이 살고 있습니다.</p>
+    <p class="src-note">2023년 10월 28일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0GCT293p5NFuV5THSArcrCoHNkwmP6sdFZTw6CjBtG86S8NQfZe1NpEUZ5V8GjNPjl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#산닥푸 #귀국 #가덕도신공항 #부산</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

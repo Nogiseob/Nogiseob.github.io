@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[난다데비에서 산닥푸로] 2박 3일의 이동, 몸은 전혀 새롭지 않다 — 노기섭의 글 모음</title>
+<meta name="description" content="새로운 트래킹이다. 근데 몸은 전혀 새롭지 않다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-10-19</span>
+      <span class="badge sub">인도 난다데비 · 산닥푸</span>
+    </p>
+    <h1>[난다데비에서 산닥푸로] 2박 3일의 이동, 몸은 전혀 새롭지 않다</h1>
+    <p class="entry-sub">문시야리 → 카트고담 → 델리</p>
+  </header>
+
+  <article>
+    <p>문시야리에서 13시간 버스를 타고 카트고담으로. 카트고담에서 1박을 하고 다시 기차로 8시간에 걸쳐 델리로 왔다. 델리공항 근처에서 다시 1박을 하고 지금은 산닥푸 트래킹을 위해 델리공항에 와 있다.</p>
+    <p>새로운 트래킹이다. 근데 몸은 전혀 새롭지 않다.</p>
+    <p>난다데비는 인도의 북북서이며 파키스탄과 네팔 사이에 있다. 산닥푸는 네팔과 부탄 사이에 있다. 북북동이라 할 수 있다. 난다데비와 산닥푸 중간에 네팔이 있는 셈이다. 문시야리에서 산닥푸로 이동하는데 걸리는 시간이 자그마치 2박 3일이다. 그동안 오른쪽 무릎 통증이 나아지고 있다.</p>
+    <p>카트고담에서 델리로 오는 기차여행은 즐거웠다. 델리기차역은 발 디딜 틈이 없고 10년 전에 간 중국 정저우 기차역의 인산인해를 연상시킨다.</p>
+    <p class="src-note">2023년 10월 19일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02nv6rJv25WxuBzS2j5PUX5dkBK2doaJUoSprNXvwjRk9J5BuhVxEuZWyA9mEJQygul" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#난다데비 #산닥푸 #이동 #기차 #델리</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

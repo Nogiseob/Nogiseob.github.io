@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 5일차] 오전에 걷고, 오후엔 추위를 피한다 — 노기섭의 글 모음</title>
+<meta name="description" content="낮에는 걷기 좋고 오후 5시부터는 기온이 급격히 떨어진다. 그래서 오전에 걷는 거리가 오후보다 1시간 이상 더 많다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-17</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 5일차] 오전에 걷고, 오후엔 추위를 피한다</h1>
+    <p class="entry-sub">시누와 → 밤부 → 도반 → 히말라야 → 데우랄리</p>
+  </header>
+
+  <article>
+    <p>날씨는 트래킹 기간 동안 맑다. 낮에는 걷기 좋고 오후 5시부터는 기온이 급격히 떨어진다. 그래서 오전에 걷는 거리가 오후보다 1시간 이상 더 많이 걷는다. 오늘도 7시 30분부터 시작이다.</p>
+    <p>오늘 아침은 '구릉빵(Gurung Bread)'이다. 담백한 빵이다. 그리고 한국에서 가져온 수프.</p>
+    <p>트래킹 5일차 일정은 시누와 → 밤부 → 도반 → 히말라야 → 데우랄리. 안나푸르나 트래킹은 오르고 내려가고 다시 오르고 내려가면 하루 일정이 끝난다. 다만, 내려가면 계곡 끝까지 내려가고 정상까지 올라간다는 것.</p>
+    <p>아래 시누와의 롯지는 우리나라 사람들이 많이 머무르는 롯지이다. 많은 산악회의 흔적이 보인다.</p>
+    <p class="src-note">2022년 12월 17일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02y79U3keMrNKoUZmTEj6AEvkSpnUGrVLw3aSqdkM6P2436tRryney2rnLRYH2PM1El" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #5일차 #시누와 #구릉빵 #일정</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

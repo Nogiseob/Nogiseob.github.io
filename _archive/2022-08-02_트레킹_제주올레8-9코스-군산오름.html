@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[제주 올레 8·9코스] 지루한 코스의 반전은 군산오름에 있었다 — 노기섭의 글 모음</title>
+<meta name="description" content="군산오름까지 너무 지루한 코스. 반전은 군산오름에 있었습니다. 서귀포가 훤히 내려다 보였습니다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-08-02</span>
+      <span class="badge sub">제주 올레길 · 한라산</span>
+    </p>
+    <h1>[제주 올레 8·9코스] 지루한 코스의 반전은 군산오름에 있었다</h1>
+    <p class="entry-sub">올레 8코스 완주 · 9코스 중간</p>
+  </header>
+
+  <article>
+    <p>올레8코스를 완주하고 바로 올레길 9코스 시작하였습니다. 서귀포 숙소로 가도 딱히 할 일도 없고 중간 정도 가니 버스정류장이 있으니 내일 버스 타고 와서 이어서 걸을 계획이었습니다.</p>
+    <p>군산오름까지 너무 지루한 코스. 반전은 군산오름에 있었습니다. 서귀포가 훤히 내려다 보였습니다. 꼭 보시길.</p>
+    <p>군산오름 정상에 중간 지점 올레길 스탬프가 있는데 휴대폰 배터리가 다 되어 사진을 하나도 못 찍고 올레패스도 못 찍고 내려왔습니다. 오프라인 올레패스포트에만 중간 도장 찍었습니다. 내일 군산오름부터 다시 시작하겠습니다. 멋진 풍경 사진도 보여드리겠습니다.</p>
+    <p class="src-note">2022년 8월 2일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/permalink.php?story_fbid=5437062556337147&amp;id=100001003702063" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#제주올레길 #올레8코스 #올레9코스 #군산오름 #2022올레</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

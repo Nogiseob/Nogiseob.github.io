@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 2일차] 침대에 누우니 바로 옆이 안나푸르나 — 노기섭의 글 모음</title>
+<meta name="description" content="침대에 누우니 바로 옆이 안나푸르나. 숙박에 음식까지 포함해도 투룸이 2,000루피, 우리 돈 20,000원이다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-14</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 2일차] 침대에 누우니 바로 옆이 안나푸르나</h1>
+    <p class="entry-sub">울레리 → 랑게타티 → 고래파니</p>
+  </header>
+
+  <article>
+    <p>낮에 트레킹하기에는 덥고 반팔 입어도 좋다. 하지만 밤에는 급격히 추워진다. 아직은 견딜 만하다.</p>
+    <p>오전 트레킹은 울레리에서 랑게타티의 'LALI GURAS GUEST HOUSE'. 8시에 출발해 천천히 걸어 4시간이 걸렸다. 오후에는 고래파니까지 트레킹. 빠른 걸음으로는 1시간 30분, 천천히 걸으면 2시간.</p>
+    <p>코스가 험하지는 않지만 고산병 때문에 천천히 트레킹한다. 조금씩 머리가 아파온다. 계속 스스로에게 주문한다. 슬로슬로.</p>
+    <p>15시. 드디어 고래파니 도착. 오늘 묵을 롯지에 올라오니 히말라야 전체가 시야에 들어온다. 카메라로 다 담을 수가 없다. 침대에 누우니 바로 옆이 안나푸르나. 전체가 시야에 들어온다. 숙박에 음식까지 포함해도 투룸이 2,000루피. 우리 돈으로 20,000원이다.</p>
+    <p>잠시 뒤 푼힐 전망대에서 석양을 보고 내일 아침에는 일출을 볼 예정이다. 내년에도 꼭 와야겠다.</p>
+    <p class="src-note">2022년 12월 14일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02N7FyJ12U5wt13CkYNxLHiJffviTv83brJATEvaSJ2rzCnfQsfuzKUAf6bniskXpEl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #2일차 #고래파니 #푼힐 #고산병</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

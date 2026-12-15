@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[난다데비 3일차] 15km, 낙석에 미끄러질 뻔한 하루 — 노기섭의 글 모음</title>
+<meta name="description" content="숨이 차서 죽겠고 경치가 좋아 죽겠다. 마지막 1시간은 감동이다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-10-17</span>
+      <span class="badge sub">인도 난다데비 · 산닥푸</span>
+    </p>
+    <h1>[난다데비 3일차] 15km, 낙석에 미끄러질 뻔한 하루</h1>
+    <p class="entry-sub">고도 3,500m · 마르톨리 야영</p>
+  </header>
+
+  <article>
+    <p>오늘은 계곡을 끼고 15km를 걸었다. 꼬불꼬불한 길을 가로질러 가려다 일행 중 한 명이 돌과 함께 미끄러져 뒤따라 올라오던 트래커들도 큰 사고를 당할 뻔했다. 다행히 중간에 풀이 받아줘서 큰 사고는 면했다. 안전이 제일이다.</p>
+    <p>2022년 10월에 네팔의 안나푸르나 트래킹을 다녀왔다. 북인도 난다데비와 거리가 멀지 않다. 같은 히말라야 산맥이다. 이곳은 ABC와 비슷하면서도 다르다. 그리고 올 7월 초에 몽블랑 트래킹을 다녀왔는데 몽블랑하고도 비슷하면서도 다르다. 설산과 경치의 아름다움 그리고 자생하는 식물들이 비슷하다. 코스도 오르락내리락 힘들게 하는 게 비슷하다.</p>
+    <p>고산 트래킹에서는 거리도 중요하지만 고도가 중요하다. 베이스캠프에 도착하려면 매일 고도를 조금씩 높여야 한다. 어제보다 고도를 500m 더 높여 3,500m이다. 머리가 조금씩 아파온다. 코스는 트래킹하기 좋다. 가끔 훅 고도를 높여 숨이 차서 문제이지만.</p>
+    <p>숨이 차서 죽겠고 경치가 좋아 죽겠다. 마지막 1시간은 감동이다.</p>
+    <p>힘들게 야영지 마르톨리에 도착했다. 여름 성수기에는 사람이 살다가 10월이 되면 문시야리로 내려간다. 겨울엔 눈도 많이 내리고 무지 추워서 사람이 살 수 없다고 한다. 저 멀리 트리츄리가 보인다. 이제 조금씩 설산이 모습을 드러낸다.</p>
+    <p>내일 새벽에는 쏟아지는 별을 찍을 예정이다.</p>
+    <p class="src-note">2023년 10월 17일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02LBRmJUBFSBWVRbceE9JUNYHXVV83ixh3EgnrUuoa7xzYQNwwSvYTvQL7R7ZFgoggl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#난다데비 #3일차 #안전 #고도 #마르톨리</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

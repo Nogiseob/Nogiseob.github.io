@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[제주 올레 1·2코스] 5만 보, 인생에서 가장 많이 걸은 하루 — 노기섭의 글 모음</title>
+<meta name="description" content="올레1코스와 2코스, 5만 보가 넘었다. 군대생활을 제외하면 인생에서 최고로 많이 걸어다닌 하루였다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-07-27</span>
+      <span class="badge sub">제주 올레길 · 한라산</span>
+    </p>
+    <h1>[제주 올레 1·2코스] 5만 보, 인생에서 가장 많이 걸은 하루</h1>
+    <p class="entry-sub">올레 1코스 15.1km · 2코스 15.2km</p>
+  </header>
+
+  <article>
+    <figure class="entry-figure"><img src="images/jeju_olle_2022-07-27.jpg" alt="5만 644걸음을 기록한 손목시계" loading="lazy"></figure>
+    <p>제주도에 와 있습니다. 올레길 완주가 목표입니다. 오늘 올레1코스(15.1km)와 올레2코스(15.2km)를 걸었습니다. 5만 보가 넘었습니다. 군대생활을 제외하면 인생에서 최고로 많이 걸어다닌 하루였습니다. 다리가 후들후들 거리며 말을 듣지 않습니다.</p>
+    <p>20km 넘어가니 '이 힘든 것 왜 시작했지'라며 포기할 거리를 찾게 되더군요. 하지만 돌아갈 수도 없고 혼자 온 여행이라 저녁에 할 일도, 기다리는 사람도 없으니 시간이 남아돌아 아주 천천히 걸었습니다.</p>
+    <p>마치 정치와 비슷하다는 생각이 들었습니다. 저에게는 정치는 무척 힘듭니다. 주민과 주민 간의 관계, 주민과 기관(단체)과의 관계, 기관(단체)와 기관(단체) 간의 관계 등등. 『메르켈의 리더십 — 합의에 이르는 힘』을 읽고 있는데 외교는 국가(역사) 간의 관계까지 고려해야 하니 더 어려운 것 같습니다.</p>
+    <p>이 어려운 걸 왜 시작했는지 모르겠습니다. 돌아갈 수도 없고, 시간은 많은 것 같으면서도 없는 것 같기도 하고. 올레길 완주하면 생각이 정리될까요?</p>
+    <p class="src-note">2022년 7월 27일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/permalink.php?story_fbid=5421941094515960&amp;id=100001003702063" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#제주올레길 #올레1코스 #올레2코스 #5만보 #2022올레</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나] 자가담바를 타고 9시간, 포카라에 닿다 — 노기섭의 글 모음</title>
+<meta name="description" content="카트만두에서 7시에 자가담바를 타고 9시간 걸려 포카라에 도착하였다. 너무 힘들다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-12</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나] 자가담바를 타고 9시간, 포카라에 닿다</h1>
+    <p class="entry-sub">카트만두 → 포카라 · 자가담바 2,000루피</p>
+  </header>
+
+  <article>
+    <p>카트만두에서 7시에 자가담바(2,000루피, 20,000원)를 타고 9시간 걸려 포카라에 도착하였다. 너무 힘들다. 슬로슬로, 천천히 천천히를 좋아하신다면 강추.</p>
+    <p>포카라행 '고속도로'라 하지만 공사로 인해 시간이 너무 걸렸다. 카트만두로 돌아갈 때는 비행기로. '자가담바'는 한 번으로 족하다. 요즘은 '자가담바'를 타지 않는다고 한다. 비짓네팔이라나 뭐라나. 최신 정보 부족.</p>
+    <p>드디어 가이드 푸르나를 만나다. 포카라 숙소 windfall에 도착. 사장님께서 잘해 주신다.</p>
+    <p>드디어 트래킹의 대장정에 오른다.</p>
+    <p class="src-note">2022년 12월 12일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0fxnm5ggYUeFRtzyXCuD9oETHKSDSaGt9orKBDC9w7vwk5BCYFcsPgqN7qHV1U9qql" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #포카라 #자가담바 #가이드푸르나</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

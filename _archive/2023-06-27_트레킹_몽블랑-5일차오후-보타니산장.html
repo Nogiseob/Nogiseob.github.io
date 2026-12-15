@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑 5일차 오후] 예약이 없어도 하룻밤은 얻어진다 — 노기섭의 글 모음</title>
+<meta name="description" content="예약자 명단에 없다. 난감하다. 그래도 겨우 도미토리 한 자리를 구했다. 예약 없이 무작정 떠나기에는 혼자가 최고다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-06-27</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑 5일차 오후] 예약이 없어도 하룻밤은 얻어진다</h1>
+    <p class="entry-sub">베르토네산장 → 보타니산장</p>
+  </header>
+
+  <article>
+    <p>베르토네 산장에서 점심을 먹고 삭스언덕길을 따라 몽블랑과 산군들을 옆에 끼고 걸었다. 오늘 숙소는 보타니산장. 이정표에는 베르토네 산장에서 보타니산장까지 2시간 15분 걸린다고 한다.</p>
+    <p>울산 두 형님과는 보타니산장에서 만나 저녁을 먹으며 맥주 한잔 하기로 하고 먼저 출발했다. 계곡 빙하물에 발을 담그기도 하고 전망 좋은 곳에서 멍때리기도 하였다. 오늘은 아주 여유 있게 걸었다. 왜냐면 보타니산장은 예약을 했으니.</p>
+    <p>3시간 넘게 걸려 보타니산장에 도착했다. 그런데 예약자 명단에 없다. 난감하다. 울산 두 형님도 예약 잡아주기로 했는데 Pool이다.</p>
+    <p>겨우 나는 도미토리 한 자리를 구했다. 하지만 울산 형님들은 어쩌나. 엘레나산장까지도 한참 걸리지만 거기도 만석이란다.</p>
+    <p>예약 없이 무작정 떠나기에는 혼자가 최고다. 우짜든지 비비면 한 자리는 구해지니깐.</p>
+    <p>이곳 보타니산장에는 트레커가 많을 수밖에 없다. 전망도 좋다. 이탈리아의 위대한 등반가 월터 보타니(Walter Bonatti)를 기리기 위해 후배 산악인들이 2,025m에 산장을 멋지게 지었다.</p>
+    <p>예약이 안 된 상황에서 하룻밤을 묵을 수 있으니 65유로의 영광이다.</p>
+    <p class="src-note">2023년 6월 27일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02RRuUZWNujPAg9z57Zoij1Vdak4zNg1qoPiQFAzpxwoWBuu9gYHAkFxTFzkbwHaDZl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #5일차 #보타니산장 #월터보타니 #예약</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

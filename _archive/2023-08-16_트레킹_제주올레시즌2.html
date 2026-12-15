@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[제주 올레 시즌2] 4박 5일, 5개 코스를 걸으며 — 노기섭의 글 모음</title>
+<meta name="description" content="작년 여름에 이어 올해에도 4박5일 짧은 일정으로 제주도 올레길 시즌2를 하였습니다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-08-16</span>
+      <span class="badge sub">제주 올레길 · 한라산</span>
+    </p>
+    <h1>[제주 올레 시즌2] 4박 5일, 5개 코스를 걸으며</h1>
+    <p class="entry-sub">10 · 11 · 13 · 14 · 15-B · 10코스</p>
+  </header>
+
+  <article>
+    <figure class="entry-figure"><img src="images/jeju_olle_2023-08-16.jpg" alt="해질녘 제주 포구의 어선" loading="lazy"></figure>
+    <p>작년 여름에 이어 올해에도 4박5일 짧은 일정으로 제주도 올레길 시즌2를 하였습니다. 10, 11, 13, 14, 15-B코스를 완주하였습니다.</p>
+    <p>11일 첫날 14코스를 6시 50분에 시작하여 한 번도 쉬지 않고 한 끼도 먹지 않고 생수 두 병으로 4시간 만에 완주하였습니다. 새벽 일찍 길을 나선 이유는 더위 때문이고, 한 끼도 먹지 않은 이유는 식당이 문을 연 곳이 없어서이며, 한 번도 쉬지 않은 것은 시간을 절약하여 오후에 비양도로 가기 위해서 서둘렀습니다.</p>
+    <p>비양도의 '고사리'식당의 맛있는 해산물과 회를 먹기 위해 비양도로 배를 타고 들어갔습니다. 하지만 아침 일찍 길을 나선 보람이 없었습니다. '고사리2020'이 문을 닫았습니다. 당분간 멸치잡이로 바쁘답니다. 헉. 하지만 고사리는 없어도 보말이 있었습니다. '보말이야기'는 고사리를 충분히 대신하였습니다.</p>
+    <p>둘째 날과 셋째 날은 1.5코스씩 걸었습니다. 원래 계획은 16일 오후에 부산으로 오는 것이었지만 너무 더워 일정을 단축하였습니다.</p>
+    <p>마지막 날에는 아껴둔 송학산 10코스를 완주하였습니다. 여전히 발가락에 물집이 잡히지만 행복한 트레킹이었습니다. 이제는 한여름을 피해 올레길 트레킹을 하여야 할 것 같습니다. 내년에는 꼭 올레길 완주를 하고 싶습니다.</p>
+    <p class="src-note">2023년 8월 16일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid02v7q7Y7t2XfbaV2qPgBZT6UgKrX8t3Sm4mSXoZ3rHrPD8YwndjzRspUUEYuHAPHi8l" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#제주올레길 #올레시즌2 #비양도 #협재 #2023올레</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

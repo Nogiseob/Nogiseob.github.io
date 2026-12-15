@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 7일차] 드디어 ABC, 안개가 내려앉다 — 노기섭의 글 모음</title>
+<meta name="description" content="눈앞에 ABC가 보이지만 자꾸만 뒤에 있는 마차푸차레만 쳐다보게 된다. 오후 1시 30분, ABC 도착.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-12-18</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 7일차] 드디어 ABC, 안개가 내려앉다</h1>
+    <p class="entry-sub">데우랄리 → MBC → 안나푸르나베이스캠프</p>
+  </header>
+
+  <article>
+    <p>데우랄리에서 08시 출발. 마차푸차레베이스캠프(MBC)에서 마차푸차레를 뒷배경으로 밀크티 한잔.</p>
+    <p>MBC에서 ABC 가는 길은 계단은 없지만, 고도가 높아 조금만 움직여도 숨이 차다. 한걸음 한걸음이 천근만근. 눈앞에 ABC가 보이지만 자꾸만 뒤에 있는 마차푸차레만 쳐다보게 된다.</p>
+    <p>드디어 오후 1시 30분에 안나푸르나베이스캠프에 도착. 1시간도 되지 않아 안개가 주위를 덮쳐버린다.</p>
+    <p>시간은 많다. 내일 아침까지 안나푸르나 베이스캠프에 있다. 안개가 사라지길 기다리며. 사진보다는 눈에 담고 싶다.</p>
+    <p class="src-note">2022년 12월 18일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/videos/487116603490233/" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #7일차 #ABC #MBC #밀크티</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

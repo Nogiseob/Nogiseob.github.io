@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑 5일차] 쿠마르예르에서 울산 형님들을 만나다 — 노기섭의 글 모음</title>
+<meta name="description" content="국어를 못 해 안달이 났는데 실컷 하고 나니 힘이 난다. 해발 2,000m 베르토네언덕.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-06-26</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑 5일차] 쿠마르예르에서 울산 형님들을 만나다</h1>
+    <p class="entry-sub">메종비에유산장 → 쿠마르예르 → 베르토네산장</p>
+  </header>
+
+  <article>
+    <p>오전 07시 40분 메종비에유산장을 출발. 돌로네마을, 쿠마르예르 소도시까지 꾸불꾸불 내리막길을 1시간 내려왔다. 이만큼 내려오면 또 올라가야 하는데 안 해도 될 걱정을 하며 내려온다.</p>
+    <p>소도시 쿠마르예르를 지나는 강을 다리로 지나 베르토네 언덕을 오른다.</p>
+    <p>드디어 만나다. 한국 그것도 울산에서 온 60대 형님 두 분을 만났다. 국어를 못 해 안달이 났는데 실컷 하고 나니 힘이 난다.</p>
+    <p>해발 2,000m 베르토네언덕. 언덕에 자리 잡은 베르토네산장. 시원한 맥주가 생각난다. 이곳에서 점심으로 라면을 끓여 먹을 생각이다.</p>
+    <p>근데 울산에서 온 띠동갑 두 형님은 어쩔라나 모르겠다. 휴식을 취하며 기다리고 있다.</p>
+    <p class="src-note">2023년 6월 26일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0iYWxLn4f7Zpv9prAsKwdsfkJWXk1VFMsgg1HYesk3D9YsqajppD4HgT2vy9XiNb4l" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #5일차 #쿠마르예르 #베르토네산장 #울산</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

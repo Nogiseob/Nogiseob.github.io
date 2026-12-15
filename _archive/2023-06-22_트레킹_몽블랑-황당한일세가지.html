@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[몽블랑] 샤모니 첫날, 황당한 일 세 가지와 좋은 일 세 가지 — 노기섭의 글 모음</title>
+<meta name="description" content="배낭 어깨 선이 반쯤 떨어지고, 예약한 버스가 35분째 안 오고, 숙소는 7인실 도미토리. 그래도 좋은 일이 셋 있었다.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2023-06-22</span>
+      <span class="badge sub">뚜르 드 몽블랑</span>
+    </p>
+    <h1>[몽블랑] 샤모니 첫날, 황당한 일 세 가지와 좋은 일 세 가지</h1>
+    <p class="entry-sub">7시간 차이 · 첫날의 우여곡절</p>
+  </header>
+
+  <article>
+    <p>한국은 새벽 5시 30분쯤. 이곳은 10시 30분. 7시간 차이.</p>
+    <p>〈황당한 일 세 가지〉</p>
+    <p>1. 50리터 배낭을 인터넷으로 구매했는데 어깨 선이 반쯤 떨어짐. 우리나라 것 아니고 옆집 나라 것.</p>
+    <p>2. 제네바공항 앞에서 14시에 예약한 알피버스가 35분이 지나도 안 옴. 알프스 시계 고장 난 줄.</p>
+    <p>3. 샤모니에 도착하니 도미토리 숙소가 걸어서 35분 거리에 있음. 방에 들어가니 7인실. 건장한 유럽 청년 6명이 있음. 대화도 안 되니. 쩝쩝.</p>
+    <p>〈좋은 일 세 가지〉</p>
+    <p>1. 새로 구매한 배낭 어깨선이 반은 남아 있음.</p>
+    <p>2. 블라블라카 버스기사님이 커피 한잔(2.5유로쯤)으로 태워 줌. 샤모니에서 둘이서 커피 한잔. 대화가 안 되니 매우 어색.</p>
+    <p>3. 45분 걸어서 한인민박 알펜로제에 오니 2인실이 하나 있음. 제대로 샤워하고 라면 2개에 누룽지 그리고 눈 덮인 알프스를 보며 야외에서 한국에서 가져온 김치에 대선까지.</p>
+    <p>내일부터 시작이니 일찍 자고 일찍 출발하겠습니다.</p>
+    <p>참고로 몽블랑 트레킹 오실 분들은 한인민박 '알펜로제'부터 예약하고 움직이시길. 참고로 사장님께서 바빠서 전화를 잘 안 받음. 한국에서 여러 번 시도. 방도 없다고 나옴. 참고만.</p>
+    <p>※ 택시는 500m 정도 가면 10유로 정도. 비싸도 너무 비쌈. 근데 버스는 공짜. 샤모니에서는 2번 버스 이용하기. 오늘 7번 정도 이용. ㅋㅋㅋㅋ 기사님과 눈인사하는 사이 됨.</p>
+    <p class="src-note">2023년 6월 22일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0Q11s3fo2gx1GMaSVhakExVc8QoHFWGk8Smu1wrsMuETBKdUMDWVok8WWXk4ddodPl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#몽블랑 #샤모니 #도미토리 #알펜로제 #첫날</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

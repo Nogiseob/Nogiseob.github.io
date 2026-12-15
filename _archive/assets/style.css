@@ -111,6 +111,34 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   gap: 1rem;
 }
 
+/* 프로필 사진 — 둥근 에디토리얼 액자 */
+.hero-id {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  min-width: 0;
+}
+.portrait {
+  flex: 0 0 auto;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border: 1px solid var(--line-strong);
+  outline: 1px solid var(--line);
+  outline-offset: 3px;
+  background: var(--navy-wash);
+  box-shadow: var(--shadow);
+}
+.byline {
+  margin: 0.4rem 0 0;
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+}
+
 .kicker {
   margin: 0;
   font-family: var(--serif);
@@ -223,6 +251,7 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 .corner:nth-child(2) { border-top-color: var(--terra); }
 .corner:nth-child(3) { border-top-color: var(--terra); }
 .corner:nth-child(4) { border-top-color: var(--navy); }
+.corner:nth-child(5) { border-top-color: var(--navy); }
 
 .corner:hover,
 .corner:focus-visible {
@@ -474,6 +503,19 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 }
 .post .badge.sub { color: var(--ink-soft); }
 
+/* 카드 썸네일 */
+.post .thumb {
+  display: block;
+  float: right;
+  width: 7.6rem;
+  height: 5.7rem;
+  margin: 0.1rem 0 0.6rem 1rem;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: var(--navy-wash);
+}
+.post > div:last-child::after { content: ""; display: block; clear: both; }
+
 .post h3 {
   margin: 0;
   font-family: var(--serif);
@@ -634,6 +676,29 @@ article blockquote {
 article hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 article img { max-width: 100%; height: auto; }
 
+.entry-figure {
+  margin: 0 0 1.9rem;
+  text-align: center;
+}
+.entry-figure img {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  max-height: 34rem;
+  height: auto;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.src-note {
+  margin-top: 1.7rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.src-note a { color: var(--navy); }
+
 .signature {
   font-family: var(--serif);
   font-size: 0.98rem;
@@ -672,6 +737,7 @@ article .tags {
 /* ── 넓은 화면 ──────────────────────────── */
 @media (min-width: 560px) {
   .corners { grid-template-columns: 1fr 1fr; }
+  .corner:nth-child(5) { grid-column: 1 / -1; }
   .post { grid-template-columns: 6.4rem 1fr; gap: 0 1.1rem; padding: 1.25rem 0.2rem 1.2rem; }
   .post .meta { flex-direction: column; align-items: flex-start; gap: 0.25rem; padding-top: 0.3rem; }
   .post h3 { font-size: 1.16rem; }

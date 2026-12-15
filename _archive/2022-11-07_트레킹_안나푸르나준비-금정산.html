@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[안나푸르나 준비] 뒷산 금정산에 오르는 이유가 생겼다 — 노기섭의 글 모음</title>
+<meta name="description" content="지인들께서 저에게 묻습니다. 산 트레킹을 하는 이유. 최근에 이유가 생겼습니다. 안나푸르나.">
+<meta name="author" content="노기섭">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">노기섭의 트레킹</span>
+      <span>2022-11-07</span>
+      <span class="badge sub">히말라야 안나푸르나</span>
+    </p>
+    <h1>[안나푸르나 준비] 뒷산 금정산에 오르는 이유가 생겼다</h1>
+    <p class="entry-sub">부산 금정산 · 백양산</p>
+  </header>
+
+  <article>
+    <p>오늘도 뒷산 금정산에 오릅니다. 앞에 만덕동이 보이고 건너편에는 백양산이 보입니다. 이번 주나 다음 주가 금정산과 백양산 단풍이 가을의 멋을 선사할 것 같습니다.</p>
+    <p>지인들께서 저에게 묻습니다. 산 트레킹을 하는 이유. 최근에 이유가 생겼습니다. 안나푸르나.</p>
+    <p>시간 말고는 다른 모든 여건이 되지 않지만 자신을 돌아보고 새로운 자신감을 얻고자 합니다.</p>
+    <p>걷다가 잠시 쉬는 시간이 '자유시간', '연양갱'처럼 달콤합니다. 지금 쉬는 시간이 달콤한 시간이길 바라봅니다. 다시 시작해야지요~</p>
+    <p class="src-note">2022년 11월 7일 페이스북에 올린 글을 다듬었습니다. <a href="https://www.facebook.com/nohgiseob/posts/pfbid0PE2CmQUz3LhcDZs8oiyaHoQR6FLJHq5V1hYRpHCDMR9LDWaXo8bVCH6NxtnSqF8wl" rel="noopener">원문 보기</a></p>
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#안나푸르나 #준비 #금정산 #백양산 #단풍</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#trekking">← 노기섭의 트레킹 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
