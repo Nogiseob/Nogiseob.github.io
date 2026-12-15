@@ -768,3 +768,112 @@ article .tags {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ── 노기섭TV (여섯 번째 코너) ───────────────
+   영상 7편 + 감동진 칼럼 78편을 한 코너에서 본다. */
+.corner:nth-child(6) { border-top-color: var(--terra); }
+
+.channel-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.95rem 0.55rem;
+  border: 1px solid var(--line-strong);
+  background: var(--card);
+  font-size: 0.84rem;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  transition: transform .15s ease, border-color .15s ease, color .15s ease;
+}
+.masthead .channel-cta { margin-top: 1.15rem; }
+.channel-cta:hover,
+.channel-cta:focus-visible { border-color: var(--terra); color: var(--terra); transform: translateY(-1px); }
+.channel-cta .play { color: var(--terra); font-size: 0.78em; }
+
+/* 코너 안에서 보기 — 영상 / 감동진 칼럼 */
+.subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.7rem 0 0;
+}
+.subtabs[hidden] { display: none; }
+.subtab {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 0.3rem 0.7rem 0.34rem;
+  font-size: 0.79rem;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: color .15s ease, border-color .15s ease, background .15s ease;
+}
+.subtab .n { font-size: 0.72em; margin-left: 0.3em; opacity: .85; font-variant-numeric: tabular-nums; }
+.subtab:hover { color: var(--ink); border-color: var(--ink-soft); }
+.subtab[aria-selected="true"] {
+  color: var(--card);
+  background: var(--terra);
+  border-color: var(--terra);
+}
+.subtab[aria-selected="true"] .n { color: var(--card); opacity: .9; }
+.subtab:focus-visible { outline: 2px solid var(--terra); outline-offset: 2px; }
+
+/* 반응형 유튜브 임베드 */
+.video-frame {
+  position: relative;
+  margin: 0 0 1.1rem;
+  padding-top: 56.25%;
+  background: #000;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* 썸네일 + 유튜브에서 보기 */
+.video-linkcard {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0 0 1.7rem;
+  padding: 0.55rem;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+}
+.video-linkcard img {
+  flex: 0 0 auto;
+  width: 8.6rem;
+  height: 4.85rem;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: var(--navy-wash);
+}
+.video-linkcard .vc-body { display: block; min-width: 0; }
+.video-linkcard strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.video-linkcard .vc-meta {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.video-linkcard:hover strong { color: var(--terra); }
+article:not(.post) a.video-linkcard { text-decoration: none; color: var(--ink); }
+
+@media (min-width: 560px) {
+  .corner:nth-child(6) { grid-column: 1 / -1; }
+}
