@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청년 정책은 시혜가 아닌 권리입니다 — 노기섭의 글 모음</title>
+<meta name="description" content="오늘 선출직 청년최고위원제가 무산되었다는 소식을 접하고 아쉬움을 느꼈습니다.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 칼럼</span>
+      <span>2026-07-14</span>
+    </p>
+    <h1>청년 정책은 시혜가 아닌 권리입니다</h1>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>오늘 선출직 청년최고위원제가 무산되었다는 소식을 접하고 아쉬움을 느꼈습니다.</p>
+
+    <p>청년 정책은 특정 주체가 일방적으로 제공하는 것이 아니라, 청년이 직접 참여하고 책임지는 구조 속에서 수립되어야 한다고 생각합니다.</p>
+
+    <p>중요한 것은 단순히 청년 한 명을 최고위원으로 두는 것이 아니라, 당 전체가 청년의 목소리를 진지하게 경청하고 이를 정책과 방향에 반영하는 것입니다.</p>
+
+    <p>민주당 최고위원 모두가 청년의 미래를 고민하고, 당이 청년의 현실과 요구를 충실히 반영하는 정당으로 변화하는 것이 더욱 중요하다고 봅니다.</p>
+
+    <p>실망을 이유로 청년이 민주당을 떠나는 것이 해결책이라고는 생각하지 않습니다.</p>
+
+    <p>오히려 더 많은 청년이 당에 참여하여 내부에서 변화를 이끌고, 청년의 목소리가 자연스럽게 중심이 되는 구조를 만들어야 합니다.</p>
+
+    <p>청년의 대표성은 호의가 아니라 당연한 권리입니다. 제도와 문화, 정치 전반이 이를 반영하도록 개선되어야 합니다.</p>
+
+    <p>2026년 전당대회는 청년이 형식적인 존재가 아니라 실질적인 주체로 참여하는 자리가 되기를 기대합니다. 청년이 미래라는 선언에 그치지 않고, 청년이 직접 미래를 만들어가는 민주당이 되기를 바랍니다.</p>
+
+    <p>저 또한 그 변화의 과정에 함께하겠습니다.</p>
+
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#선출직청년최고위원 #청년의민주당 #김민석 #정민철</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#column">← 감동진 칼럼 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

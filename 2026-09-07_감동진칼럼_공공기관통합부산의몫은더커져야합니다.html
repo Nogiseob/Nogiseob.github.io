@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공공기관 통합, 부산의 몫은 더 커져야 합니다! — 노기섭의 글 모음</title>
+<meta name="description" content="정부·여당이 공공기관 운영 효율과 재정 지속가능성을 높이기 위한 통폐합을 추진하고 있습니다.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 칼럼</span>
+      <span>2026-09-07</span>
+    </p>
+    <h1>공공기관 통합, 부산의 몫은 더 커져야 합니다! — 항만은 부산을 중심으로, 에너지는 부산의 기능을 더 강하게!</h1>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>공공기관 통폐합, 부산에는 ‘기회’가 되어야 합니다</p>
+
+    <p>정부·여당이 공공기관 운영 효율과 재정 지속가능성을 높이기 위한 통폐합을 추진하고 있습니다.</p>
+
+    <p>KTX-SRT 통합에 이어 발전 5사, 석유·가스공사, 그리고 부산·인천·울산·여수광양 4개 항만공사의 통합도 추진 과제로 제시됐습니다.</p>
+
+    <p>부산의 입장에서 특히 주목해야 할 것은 항만공사 통합입니다.</p>
+
+    <p>부산항은 대한민국을 대표하는 항만이자 세계적인 환적항입니다. 항만공사 통합이 기관 하나를 줄이는 수준에 머물러서는 안 됩니다. 북극항로 시대와 글로벌 물류 경쟁에 대비해 부산항을 대한민국 해양물류의 중심으로 더욱 키우는 방향이어야 합니다.</p>
+
+    <p>또 하나는 발전공기업 통합입니다. 부산에는 한국남부발전 본사가 있습니다. 통합 과정에서 부산이 가진 에너지산업의 기반과 지역 일자리가 약화되어서는 안 되며, 오히려 통합 에너지 공기업의 핵심 기능을 부산에 강화하는 계기로 만들어야 합니다.</p>
+
+    <p>저는 공공기관 통폐합의 방향에 공감합니다. 그러나 효율화가 곧 수도권 집중이어서는 안 됩니다.</p>
+
+    <p>통합은 하되, 지역은 더 강하게. 공공기관 혁신이 부산의 해양·물류·에너지 산업을 키우는 새로운 기회가 되어야 합니다.</p>
+
+    <p>부산의 공공기관은 지키는 것을 넘어, 더 큰 기능과 역할을 부산으로 가져와야 합니다.</p>
+
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#column">← 감동진 칼럼 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

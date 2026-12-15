@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>580페이지 책 이영달의 『혁신패권』을 마무리하며 — 노기섭의 글 모음</title>
+<meta name="description" content="이영달의 『혁신패권』을 다 읽고 나니 에필로그의 첫 질문이 오래 남습니다. 책을 펼칠 때는 누가 혁신을 주도하는지가 궁금했습니다. 마지막 장을 덮으면서는 그 혁신이 누구의 삶을 어떻게 바꾸는지 생각하게 됩니다.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 독서</span>
+      <span>2026-12-03</span>
+    </p>
+    <h1>580페이지 책 이영달의 『혁신패권』을 마무리하며</h1>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>“무엇을 위한 혁신인가?”</p>
+
+    <p>이영달의 『혁신패권』을 다 읽고 나니 에필로그의 첫 질문이 오래 남습니다. 책을 펼칠 때는 누가 혁신을 주도하는지가 궁금했습니다. 마지막 장을 덮으면서는 그 혁신이 누구의 삶을 어떻게 바꾸는지 생각하게 됩니다.</p>
+
+    <p>속도와 효율을 연구해 온 저자가 끝에 가서 꺼낸 말은 ‘생명’입니다. 사람과 조직이 위기를 겪고도 서로에게 배우며 다시 일어서는 힘. 저는 저자가 말하는 ‘생명적 혁신’을 저는 그렇게 읽었습니다.</p>
+
+    <p>부산항을 떠올려 봅니다. 항만에 새 기술을 들일 때, 현장을 지켜온 노동자는 더 안전하게 일할 수 있을까. 그분들이 평생 쌓은 경험을 다음 세대도 배울 수 있을까. 제게는 이것이 “무엇을 위한 혁신인가?”라는 질문의 구체적인 모습입니다.</p>
+
+    <p>이렇게 『혁신패권』 책거리를 합니다.</p>
+
+    <p>다음 책은 2026년 10월 발간된 박태웅의 『AI SOCIETY』입니다. AI가 우리 일터와 동네에 들어올 때, 그 변화를 살아갈 사람들에게 어떤 목소리가 주어질지 생각하며 첫 장을 펼칩니다.</p>
+
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <p class="tags">#이영달 #혁신패권 #박태웅 #AI_SOCIETY</p>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#reading">← 감동진 독서 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

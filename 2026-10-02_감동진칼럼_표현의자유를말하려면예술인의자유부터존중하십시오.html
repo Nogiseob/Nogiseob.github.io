@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>표현의 자유를 말하려면, 예술인의 자유부터 존중하십시오 — 노기섭의 글 모음</title>
+<meta name="description" content="주진우 의원이 배우 유해진 씨에게 ‘북한상’이라는 댓글을 달고, 비판이 제기되자 표현의 자유라고 주장했습니다. 영화를 보지 않았다고 하면서도 출연 배우에게 “다칠 각오”를 언급했습니다.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 칼럼</span>
+      <span>2026-10-02</span>
+    </p>
+    <h1>표현의 자유를 말하려면, 예술인의 자유부터 존중하십시오</h1>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>주진우 의원이 배우 유해진 씨에게 ‘북한상’이라는 댓글을 달고, 비판이 제기되자 표현의 자유라고 주장했습니다. 영화를 보지 않았다고 하면서도 출연 배우에게 “다칠 각오”를 언급했습니다.</p>
+
+    <p>부산 시민으로서, 이런 말을 하는 사람이 부산의 국회의원이라는 게 부끄럽습니다. 시민을 대표하는 자리에서 내놓아야 할 것은 품격 있는 비판이지, 배우를 향한 조롱과 압박이 아닙니다.</p>
+
+    <p>국회의원의 말에는 무게가 있습니다. 배우의 외모에 정치적 낙인을 찍고, 출연을 이유로 불이익을 감수하라는 말을 하는 것이 국민을 대표하는 정치인의 자세입니까.</p>
+
+    <p>저도 영화 『암살자(들)』을 보았습니다. 작품의 역사 해석에 동의하지 않을 수 있습니다. 문제라고 생각하는 장면이 있다면 근거를 들어 비판하고 토론하면 됩니다. 배우의 얼굴을 조롱한다고 주장의 근거가 생기지는 않습니다.</p>
+
+    <p>자신의 발언에는 표현의 자유를 내세우면서, 다른 사람의 창작과 출연에는 압박을 가하는 태도를 납득하기 어렵습니다.</p>
+
+    <p>정치권의 이런 언행은 예술인들에게 ‘권력의 눈치를 보라’는 신호가 될 수 있습니다. 우리가 문화계 블랙리스트 사태를 통해 경계했던 것도 바로 그런 위축과 배제입니다.</p>
+
+    <p>국민이 국회의원에게 맡긴 권한은 마음에 들지 않는 배우를 공격하라는 권한이 아닙니다. 국민의 권리와 자유를 지키라는 책임입니다.</p>
+
+    <p>주진우 의원은 유해진 배우에게 사과하십시오. 부산 시민의 자부심을 훼손하는 언행도 멈추십시오. 표현의 자유를 주장하는 만큼, 예술인의 표현과 직업의 자유도 존중하십시오.</p>
+
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#column">← 감동진 칼럼 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

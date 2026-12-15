@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기차 안에서 읽은 『AI강의 2026』 — 노기섭의 글 모음</title>
+<meta name="description" content="기차 안에서 박태웅의 《AI 강의 2026》을 읽습니다. 책에 소개된 제프리 힌턴과 샌더스의 대담 가운데 한 대목이 오래 남습니다.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 독서</span>
+      <span>2026-09-14</span>
+    </p>
+    <h1>기차 안에서 읽은 『AI강의 2026』 — 일자리는 어디로 가는가</h1>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>기차 안에서 박태웅의 《AI 강의 2026》을 읽습니다. 책에 소개된 제프리 힌턴과 샌더스의 대담 가운데 한 대목이 오래 남습니다.</p>
+
+    <p>AI로 인해 일자리는 계속 줄어들 수밖에 없다는 이야기입니다.</p>
+
+    <p>세탁기가 빨래하는 수고를 덜기 위해 만들어졌고, 식기세척기가 설거지하는 수고를 덜기 위해 만들어졌듯이, AI 역시 결국 인간의 ‘일’을 줄이기 위해 만들어진 기술이라는 설명입니다.</p>
+
+    <p>기술이 사람의 수고를 덜어주는 것은 분명 좋은 일입니다. 하지만 그만큼 우리는 다시 질문해야 합니다.</p>
+
+    <p>줄어든 일의 자리에 무엇이 남을 것인가. 사람의 삶은 더 나아질 것인가.</p>
+
+    <p>잠시 책을 덮고, 오늘 회의에서 이야기했던 ‘한줄편지’를 AI와 함께 만들어봤습니다.</p>
+
+    <p>“하루하루 애써온 당신, 추석만큼은 몸도 마음도 편히 쉬세요.”</p>
+
+    <p>AI 시대의 홍보도 결국 사람의 마음을 향해야 한다고 생각합니다.</p>
+
+    <p>더 빠른 기술보다, 더 화려한 문구보다 지친 하루를 살아가는 사람에게 잠시라도 위로가 되는 한마디. 그런 한줄편지를 만들고 싶습니다.</p>
+
+    <p>구포로 내려가는 기차 안에서, 올 추석만큼은 정말 많은 분들이 몸도 마음도 조금 편히 쉬셨으면 좋겠다는 생각을 해봅니다.</p>
+
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#reading">← 감동진 독서 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

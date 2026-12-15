@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영화는 근거로 비판하십시오 — 노기섭의 글 모음</title>
+<meta name="description" content="저도 영화 《암살자(들)》을 봤습니다. 영화는 시작부터 실제 사건을 바탕으로 영화적 상상력을 더한 작품이라는 취지를 관객에게 알립니다. 저 역시 그 전제를 알고 보았습니다. 영화가 던지는 의문을 그대로 역사적 결론으로 받아들이지는 않았습니다.">
+<meta name="author" content="노기섭">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="entry-head">
+    <p class="kicker"><a href="index.html">노기섭의 글 모음</a></p>
+    <p class="entry-meta">
+      <span class="badge">감동진 칼럼</span>
+      <span>2026-09-29</span>
+    </p>
+    <h1>영화는 근거로 비판하십시오</h1>
+  </header>
+
+  <p class="notice">이 글의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~).</p>
+
+  <article>
+    <p>저도 영화 《암살자(들)》을 봤습니다. 영화는 시작부터 실제 사건을 바탕으로 영화적 상상력을 더한 작품이라는 취지를 관객에게 알립니다. 저 역시 그 전제를 알고 보았습니다. 영화가 던지는 의문을 그대로 역사적 결론으로 받아들이지는 않았습니다.</p>
+
+    <p>오히려 오래 남은 것은 질문을 멈추지 않는 인물들이었습니다. 현장을 지켰던 형사 철구, 사건을 파고드는 사회부장 재환과 신입 기자 영일. 특히 영화 후반 동아일보 기자들의 자유언론실천선언을 보며 생각했습니다. 권력 앞에서도 언론인답게 질문하고 말하려 했던 그 시대의 기자들. 지금의 언론은 얼마나 독립적으로 질문하고 있는가.</p>
+
+    <p>물론 실제 비극을 소재로 한 영화인 만큼 상상과 확인된 사실은 구분해야 합니다. 유족의 아픔도 존중해야 합니다. 영화 속 장면에 이견이 있다면 어떤 기록과 어떻게 다른지 근거를 제시해 비판하면 됩니다. 그 또한 시민의 자유입니다.</p>
+
+    <p>그러나 국민의힘에서는 제작사 압수수색, 감독의 국정감사 출석, 제작진의 사죄와 상영 중단까지 거론합니다. 범죄 혐의에 대한 설명 없이 압수수색부터 말하는 것은 영화에 대한 반론이 아니라 정치적 압박으로 들립니다.</p>
+
+    <p>장동혁 대표가 청년들의 불매를 ‘좌파의 공습에 대한 저항’으로 규정한 것도 부적절합니다. 청년들은 정치권이 앞세울 진영의 병력이 아닙니다. 직접 보고, 사실을 찾아보고, 비판하거나 보지 않기로 결정할 권리가 있습니다.</p>
+
+    <p>영화 속 기자들이 지키려 했던 질문의 자유는 지금도 중요합니다. 영화가 틀렸다고 생각한다면 근거로 반박하십시오. 수사와 압박이 아니라, 자유로운 토론으로 답해야 합니다.</p>
+
+    <p class="signature">— 감동진 나루에서, 노기섭</p>
+  </article>
+  <footer class="site-footer">
+    <p>이 아카이브의 필자(노기섭)는 더불어민주당 중앙당 홍보위원회 직속 한줄편지위원회 부단장직을 맡고 있습니다(2026년 9월~). 정당 소속 인사나 정당 간 사안을 다루는 글에는 본문 앞머리에 이를 별도로 밝힙니다.</p>
+    <p><a class="back" href="index.html#column">← 감동진 칼럼 목록으로</a></p>
+  </footer>
+</div>
+
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="밝게/어둡게 보기 전환" title="밝게/어둡게 보기 전환">◐</button>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('theme-toggle'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+  btn.addEventListener('click', function () {
+    var isDark = root.getAttribute('data-theme') === 'dark' ||
+      (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
