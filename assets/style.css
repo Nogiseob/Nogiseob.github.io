@@ -188,6 +188,22 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   word-break: keep-all;
 }
 
+/* 서재 이름의 유래 — ‘감동진(甘同津)’은 부산 구포의 옛 지명 */
+.name-origin {
+  margin: 0.95rem 0 0;
+  max-width: 33em;
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.name-origin strong {
+  font-weight: 600;
+  color: var(--terra);
+  letter-spacing: 0.01em;
+}
+
 .masthead-meta {
   display: flex;
   flex-wrap: wrap;
@@ -252,6 +268,7 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 .corner:nth-child(3) { border-top-color: var(--terra); }
 .corner:nth-child(4) { border-top-color: var(--navy); }
 .corner:nth-child(5) { border-top-color: var(--navy); }
+.corner:nth-child(6) { border-top-color: var(--navy); }
 
 .corner:hover,
 .corner:focus-visible {
@@ -760,7 +777,6 @@ article .tags {
 /* ── 넓은 화면 ──────────────────────────── */
 @media (min-width: 560px) {
   .corners { grid-template-columns: 1fr 1fr; }
-  .corner:nth-child(5) { grid-column: 1 / -1; }
   .post { grid-template-columns: 6.4rem 1fr; gap: 0 1.1rem; padding: 1.25rem 0.2rem 1.2rem; }
   .post .meta { flex-direction: column; align-items: flex-start; gap: 0.25rem; padding-top: 0.3rem; }
   .post h3 { font-size: 1.16rem; }
@@ -792,9 +808,9 @@ article .tags {
   * { transition: none !important; }
 }
 
-/* ── 노기섭TV (여섯 번째 코너) ───────────────
-   영상 7편 + 감동진 칼럼 78편을 한 코너에서 본다. */
-.corner:nth-child(6) { border-top-color: var(--terra); }
+/* ── 노기섭TV (일곱 번째 코너) ───────────────
+   영상과 감동진 칼럼을 한 코너에서 본다. */
+.corner:nth-child(7) { border-top-color: var(--terra); }
 
 .channel-cta {
   display: inline-flex;
@@ -965,5 +981,5 @@ article video { display: block; margin: 0 0 1.1rem; }
 .src-banner[hidden] { display: none; }
 
 @media (min-width: 560px) {
-  .corner:nth-child(6) { grid-column: 1 / -1; }
+  .corner:nth-child(7) { grid-column: 1 / -1; }
 }
