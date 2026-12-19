@@ -980,6 +980,34 @@ article video { display: block; margin: 0 0 1.1rem; }
 }
 .src-banner[hidden] { display: none; }
 
+/* 부산단골집 — 가게 안내 블록 */
+.place-info {
+  margin: 2.2rem 0 0.6rem;
+  padding: 1rem 1.1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--terra);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.place-info .place-title {
+  margin: 0 0 0.55rem;
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.place-info dl {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.3rem 0.8rem;
+  margin: 0;
+}
+.place-info dt { margin: 0; color: var(--ink-soft); letter-spacing: 0.04em; }
+.place-info dd { margin: 0; word-break: keep-all; }
+.place-info a { word-break: break-all; }
+
 @media (min-width: 560px) {
   .corner:nth-child(7) { grid-column: 1 / -1; }
 }
