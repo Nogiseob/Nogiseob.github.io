@@ -729,6 +729,13 @@ article img { max-width: 100%; height: auto; }
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
 }
+.entry-figure figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  text-align: center;
+}
 .src-note {
   margin-top: 1.7rem;
   padding-top: 0.85rem;
