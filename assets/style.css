@@ -923,6 +923,8 @@ article:not(.post) a.video-linkcard { text-decoration: none; color: var(--ink); 
 /* ── 인스타그램·부산광역시의회 영상 페이지 ─────────────── */
 .entry-figure.sq { margin-bottom: 1.4rem; }
 .entry-figure.sq img { max-width: 24rem; }
+/* 사진 본래의 비율을 그대로 두는 그림 — 세로 사진·가로 배너 */
+.entry-figure.natural img { aspect-ratio: auto; object-fit: contain; }
 .ig-lead {
   margin: 0 0 0.4rem;
   font-size: 0.86rem;
