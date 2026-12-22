@@ -1009,11 +1009,11 @@ article video { display: block; margin: 0 0 1.1rem; }
 }
 .place-info dl {
   display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 0.3rem 0.8rem;
   margin: 0;
 }
-.place-info dt { margin: 0; color: var(--ink-soft); letter-spacing: 0.04em; }
+.place-info dt { margin: 0; color: var(--ink-soft); letter-spacing: 0.04em; white-space: nowrap; }
 .place-info dd { margin: 0; word-break: keep-all; }
 .place-info a { word-break: break-all; }
 
