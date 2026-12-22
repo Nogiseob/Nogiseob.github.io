@@ -519,6 +519,11 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   letter-spacing: 0.04em;
 }
 .post .badge.sub { color: var(--ink-soft); }
+.post .series {
+  font-family: var(--serif);
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
 
 /* 카드 썸네일 */
 .post .thumb {
@@ -648,6 +653,16 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   line-height: 1.6;
   color: var(--ink-soft);
 }
+.eyebrow {
+  margin: 0.9rem 0 0;
+  font-family: var(--serif);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  letter-spacing: 0.07em;
+  color: var(--terra);
+  word-break: keep-all;
+}
+.eyebrow + h1 { margin-top: 0.35rem; }
 .entry-meta {
   display: flex;
   flex-wrap: wrap;
