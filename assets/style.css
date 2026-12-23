@@ -860,12 +860,12 @@ article .tags {
   justify-content: center;
   gap: 0.6rem;
   width: 100%;
-  min-height: 64px;
-  padding: 1.15rem 1.35rem;
+  min-height: 76px;
+  padding: 1.35rem 1.4rem;
   border: 1px solid var(--cta-border);
   background: var(--cta-bg);
   color: var(--cta-ink);
-  font-size: 1.12rem;
+  font-size: 1.24rem;
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: 0.01em;
@@ -877,7 +877,7 @@ article .tags {
 .channel-cta:focus-visible { outline: 2px solid var(--cta-bg); outline-offset: 3px; }
 .channel-cta .play { color: inherit; font-size: 0.86em; }
 @media (min-width: 780px) {
-  .channel-cta { display: inline-flex; width: auto; min-width: 340px; min-height: 62px; padding: 1.15rem 1.9rem; font-size: 1.12rem; }
+  .channel-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 2.2rem; font-size: 1.24rem; }
 }
 
 /* 코너 안에서 보기 — 영상 / 감동진 칼럼 */
