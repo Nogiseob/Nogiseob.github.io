@@ -8,7 +8,7 @@
 - 글 목록: https://nogiseob.github.io/#library
 - 사이트맵: https://nogiseob.github.io/sitemap.xml
 - 페이스북: https://www.facebook.com/nohgiseob
-- 유튜브(노기섭TV): https://www.youtube.com/@%EB%85%B8%EA%B8%B0%EC%84%AD-h4t
+- 유튜브(노기섭TV): https://www.youtube.com/@%EB%85%B8%EA%B8%B0%EC%84%ADTV
 - 인스타그램: https://www.instagram.com/nogiseob/
 - 부산광역시의회 인터넷방송(노기섭TV 영상 출처): https://council.busan.go.kr/broadcast
 - 문의: 노기섭 페이스북 메시지
@@ -292,7 +292,7 @@
 
 ## 영상 출처
 
-- 유튜브: 노기섭 채널 https://www.youtube.com/@%EB%85%B8%EA%B8%B0%EC%84%AD-h4t
+- 유튜브: 노기섭 채널 https://www.youtube.com/@%EB%85%B8%EA%B8%B0%EC%84%ADTV
 - 인스타그램: @nogiseob https://www.instagram.com/nogiseob/
 - 부산광역시의회: 부산광역시의회 인터넷방송 https://council.busan.go.kr/broadcast — 노기섭TV의 부산시의회 영상은 이곳이 공개한 것으로, 공공누리 제4유형(출처표시 + 상업적 이용금지 + 변경금지) 조건에 따라 출처와 회기를 밝혀 소개하며 재생은 시의회 영상 서버에서 직접 불러온다.
 
