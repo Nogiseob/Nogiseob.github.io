@@ -14,6 +14,10 @@
   --navy-wash: #eef1f6;
   --terra: #9a4b2a;
   --terra-wash: #f6ebe4;
+  --cta-bg: #9a4b2a;
+  --cta-bg-hover: #7f3b1f;
+  --cta-ink: #ffffff;
+  --cta-shadow: 0 10px 22px -12px rgba(154, 75, 42, .8);
   --shadow: 0 1px 2px rgba(30, 32, 36, .04), 0 10px 26px -18px rgba(30, 32, 36, .28);
 
   --serif: "Noto Serif KR", "Hahmlet", "Nanum Myeongjo", Georgia, "Batang", serif;
@@ -32,6 +36,10 @@
     --navy-wash: #1f2530;
     --terra: #d5926f;
     --terra-wash: #2a211c;
+    --cta-bg: #d5926f;
+    --cta-bg-hover: #e4ab88;
+    --cta-ink: #17120e;
+    --cta-shadow: 0 10px 24px -12px rgba(0, 0, 0, .85);
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 14px 30px -20px rgba(0, 0, 0, .8);
   }
 }
@@ -47,6 +55,10 @@
   --navy-wash: #1f2530;
   --terra: #d5926f;
   --terra-wash: #2a211c;
+  --cta-bg: #d5926f;
+  --cta-bg-hover: #e4ab88;
+  --cta-ink: #17120e;
+  --cta-shadow: 0 10px 24px -12px rgba(0, 0, 0, .85);
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 14px 30px -20px rgba(0, 0, 0, .8);
 }
 
@@ -172,34 +184,36 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 
 .masthead h1 {
   font-family: var(--serif);
-  font-size: clamp(2.5rem, 9.5vw, 4.1rem);
-  line-height: 1.1;
+  font-size: clamp(1.72rem, 8.4vw, 4.1rem);
+  line-height: 1.12;
   font-weight: 700;
-  letter-spacing: -0.035em;
-  margin: 1.3rem 0 0;
+  letter-spacing: -0.04em;
+  word-break: keep-all;
+  margin: 1.15rem 0 0;
 }
 
+/* 소개글 — 문장은 그대로 두고 크기·줄간격·여백만 낮춰 시선이 제목과 버튼에 가게 한다 */
 .lede {
-  margin: 1.05rem 0 0;
-  max-width: 30em;
-  font-size: 0.98rem;
-  line-height: 1.85;
+  margin: 0.55rem 0 0;
+  max-width: 42em;
+  font-size: 0.84rem;
+  line-height: 1.62;
   color: var(--ink-soft);
   word-break: keep-all;
 }
 
 /* 서재 이름의 유래 — ‘감동진(甘同津)’은 부산 구포의 옛 지명 */
 .name-origin {
-  margin: 0.95rem 0 0;
-  max-width: 33em;
+  margin: 0.7rem 0 0;
+  max-width: 42em;
   font-family: var(--serif);
-  font-size: 0.95rem;
-  line-height: 1.85;
-  color: var(--ink);
+  font-size: 0.86rem;
+  line-height: 1.64;
+  color: var(--ink-soft);
   word-break: keep-all;
 }
 .name-origin strong {
-  font-weight: 600;
+  font-weight: 500;
   color: var(--terra);
   letter-spacing: 0.01em;
 }
@@ -208,10 +222,10 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
-  margin: 1.5rem 0 0;
-  font-size: 0.79rem;
-  letter-spacing: 0.06em;
+  gap: 0.3rem 0.45rem;
+  margin: 0.95rem 0 0;
+  font-size: 0.74rem;
+  letter-spacing: 0.03em;
   color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
 }
@@ -809,7 +823,8 @@ article .tags {
   .wrap { padding: 0 1.6rem; }
   .masthead { padding: 2.8rem 0 2.6rem; }
   .masthead h1 { font-size: clamp(3rem, 6.2vw, 4.1rem); }
-  .lede { font-size: 1.02rem; }
+  .name-origin { font-size: 0.94rem; }
+  .lede { font-size: 0.92rem; }
   .sec { padding-top: 3rem; }
   .feature-list { grid-template-columns: 1fr 1fr; column-gap: 2.2rem; }
   .feature-list li { border-bottom: 1px solid var(--line); }
@@ -834,23 +849,32 @@ article .tags {
    영상과 감동진 칼럼을 한 코너에서 본다. */
 .corner:nth-child(7) { border-top-color: var(--terra); }
 
+/* 노기섭TV 유튜브 바로가기 — 첫 화면의 메인 버튼 */
+.masthead .hero-cta { margin: 1.15rem 0 0; }
 .channel-cta {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.95rem 0.55rem;
-  border: 1px solid var(--line-strong);
-  background: var(--card);
-  font-size: 0.84rem;
+  justify-content: center;
+  gap: 0.55rem;
+  width: 100%;
+  padding: 0.95rem 1.2rem 1rem;
+  border: 1px solid transparent;
+  background: var(--cta-bg);
+  color: var(--cta-ink);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.25;
   letter-spacing: 0.01em;
-  color: var(--ink);
-  box-shadow: var(--shadow);
-  transition: transform .15s ease, border-color .15s ease, color .15s ease;
+  box-shadow: var(--cta-shadow);
+  transition: transform .15s ease, background-color .15s ease, box-shadow .15s ease;
 }
-.masthead .channel-cta { margin-top: 1.15rem; }
 .channel-cta:hover,
-.channel-cta:focus-visible { border-color: var(--terra); color: var(--terra); transform: translateY(-1px); }
-.channel-cta .play { color: var(--terra); font-size: 0.78em; }
+.channel-cta:focus-visible { background: var(--cta-bg-hover); color: var(--cta-ink); transform: translateY(-1px); }
+.channel-cta:focus-visible { outline: 2px solid var(--cta-bg); outline-offset: 3px; }
+.channel-cta .play { color: inherit; font-size: 0.86em; }
+@media (min-width: 780px) {
+  .channel-cta { display: inline-flex; width: auto; padding: 0.95rem 1.9rem 1rem; font-size: 1.06rem; }
+}
 
 /* 코너 안에서 보기 — 영상 / 감동진 칼럼 */
 .subtabs {
