@@ -1272,3 +1272,123 @@ article video { display: block; margin: 0 0 1.1rem; }
   .ax-card { padding: 0.75rem 0.72rem 0.8rem; }
   .ax-title { font-size: 0.9rem; }
 }
+
+/* ── 읽는 시간(약 N분) ─────────────────── */
+.reading-time {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+/* ── 처음 오셨다면 이 글부터 — 네 갈래 대표 글 4편 ── */
+.picks .pick-intro {
+  margin: -0.5rem 0 1rem;
+  font-family: var(--serif);
+  font-size: 0.92rem;
+  line-height: 1.68;
+  color: var(--ink-soft);
+  word-break: keep-all;
+}
+.pick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.pick-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.95rem 1.05rem 1rem;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--navy);
+  border-radius: 4px;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.pick-card:hover,
+.pick-card:focus-visible {
+  border-color: var(--navy);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+.pick-card:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.pick-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 0.6rem;
+}
+.pick-corner {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+}
+.pick-rt {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pick-title {
+  display: -webkit-box;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  word-break: keep-all;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.pick-card:hover .pick-title { color: var(--navy); }
+.pick-code {
+  margin-top: auto;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--navy);
+  opacity: 0.85;
+}
+.pick-code::before {
+  content: "↗";
+  margin-right: 0.3em;
+  color: var(--terra);
+  opacity: 0.9;
+}
+@media (max-width: 560px) {
+  .pick-grid { grid-template-columns: 1fr; }
+  .pick-card { padding: 0.9rem 1rem 0.95rem; }
+}
+
+/* ── 바닥글 RSS 링크 ─────────────────────── */
+.site-footer .feed-row { margin: 0.1rem 0 0; }
+.site-footer .feed-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.2rem 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-soft);
+}
+.site-footer .feed-link::before {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--terra);
+  opacity: 0.75;
+}
+.site-footer .feed-link:hover,
+.site-footer .feed-link:focus-visible { color: var(--terra); }
