@@ -5,8 +5,16 @@
     <link>https://nogiseob.github.io/</link>
     <description>‘감동진(甘同津)’은 부산 구포의 옛 지명입니다. 전 부산광역시의원 노기섭이 감동진 칼럼 · 부산에게 쓰는 편지 · 감동진 독서 · 노기섭의 트레킹 · 우표첩 · 부산단골집에 새로 올린 글을 전합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://nogiseob.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>답 이전에, 빛을 켜 두는 일</title>
+      <link>https://nogiseob.github.io/r2/</link>
+      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-26_%EA%B0%90%EB%8F%99%EC%A7%84%EB%8F%85%EC%84%9C_%EB%8B%B5%EC%9D%B4%EC%A0%84%EC%97%90%EB%B9%9B%EC%9D%84%EC%BC%9C%EB%91%90%EB%8A%94%EC%9D%BC.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>감동진 독서</category>
+      <description>고요엘의 『옥스브리지의 철학 수업』 프롤로그를 읽었다. “답만 찾고 있다면, 아무것도 안 하고 있는 것이다.” AI가 매끈한 답을 쏟아 내는 시대일수록 내 삶이 답할 질문을 찾는 일이 중요해진다.</description>
+    </item>
     <item>
       <title>국회에 보내는 편지 — 31일 밤이 지나기 전에</title>
       <link>https://nogiseob.github.io/l6/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
       <category>감동진 칼럼</category>
       <description>더불어민주당 부산시당 윤리심판원이 이호철 전 청와대 민정수석에 대한 징계 청원을 기각했다. 지난 6월 평택을 재선거에서 조국혁신당 조국 후보를 공개 지지하며 “나를 징계하라”고 했던 그 사건이다. 이 전 수석은 결정문 일부를 공개하며 “당원은 거수기가 아니다.</description>
-    </item>
-    <item>
-      <title>“그건 김 과장에게 물어봐야 한다”는 부산시에게</title>
-      <link>https://nogiseob.github.io/2026-12-04_%EA%B0%90%EB%8F%99%EC%A7%84%EB%8F%85%EC%84%9C_%EA%B7%B8%EA%B1%B4%EA%B9%80%EA%B3%BC%EC%9E%A5%EC%97%90%EA%B2%8C%EB%AC%BC%EC%96%B4%EB%B4%90%EC%95%BC%ED%95%9C%EB%8B%A4%EB%8A%94%EB%B6%80%EC%82%B0%EC%8B%9C%EC%97%90%EA%B2%8C.html</link>
-      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-04_%EA%B0%90%EB%8F%99%EC%A7%84%EB%8F%85%EC%84%9C_%EA%B7%B8%EA%B1%B4%EA%B9%80%EA%B3%BC%EC%9E%A5%EC%97%90%EA%B2%8C%EB%AC%BC%EC%96%B4%EB%B4%90%EC%95%BC%ED%95%9C%EB%8B%A4%EB%8A%94%EB%B6%80%EC%82%B0%EC%8B%9C%EC%97%90%EA%B2%8C.html</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <category>감동진 독서</category>
-      <description>박태웅 『AI SOCIETY』를 부산의 공무원과 의원, 정치를 꿈꾸는 이들에게 권합니다.</description>
     </item>
   </channel>
 </rss>
