@@ -435,12 +435,13 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 }
 .searchbar .clear:hover { color: var(--terra); }
 
-/* ── 코너 탭 ────────────────────────────── */
+/* ── 코너 탭 — 코너마다 고유 색 ──────────────
+   비선택: 은은한 테두리와 코너 색 점 / 선택: 코너 색을 채우고 대비 확보된 글자(--cat-on) */
 .tabs {
   display: flex;
-  gap: 1.15rem;
+  gap: 0.42rem;
   overflow-x: auto;
-  padding: 0.7rem 0 0;
+  padding: 0.7rem 0 0.6rem;
   margin: 0 0 0.2rem;
   border-bottom: 1px solid var(--line);
   scrollbar-width: none;
@@ -449,34 +450,46 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 
 .tab {
   flex: 0 0 auto;
-  position: relative;
-  border: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.36em;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
   background: transparent;
-  padding: 0.2rem 0 0.7rem;
+  padding: 0.3rem 0.72rem 0.34rem;
   font-size: 0.83rem;
+  line-height: 1.35;
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   cursor: pointer;
   white-space: nowrap;
-  transition: color .15s ease;
+  transition: color .15s ease, background-color .15s ease, border-color .15s ease;
+}
+.tab::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 0.46rem;
+  height: 0.46rem;
+  border-radius: 50%;
+  background: var(--cat-color, var(--ink-soft));
+  opacity: .85;
 }
 .tab .n {
   font-size: 0.7em;
-  margin-left: 0.32em;
-  color: var(--ink-soft);
-  opacity: .75;
+  color: inherit;
+  opacity: .78;
   font-variant-numeric: tabular-nums;
 }
-.tab:hover { color: var(--ink); }
-.tab[aria-selected="true"] { color: var(--ink); font-weight: 600; }
-.tab[aria-selected="true"] .n { color: var(--terra); opacity: 1; }
-.tab[aria-selected="true"]::after {
-  content: "";
-  position: absolute;
-  left: 0; right: 0; bottom: -1px;
-  height: 2px;
-  background: var(--terra);
+.tab:hover { color: var(--ink); border-color: var(--cat-color, var(--ink-soft)); }
+.tab[aria-selected="true"] {
+  background: var(--cat-color, var(--ink));
+  border-color: var(--cat-color, var(--ink));
+  color: var(--cat-on, var(--paper));
+  font-weight: 600;
 }
+.tab[aria-selected="true"] .n { opacity: .85; }
+.tab[aria-selected="true"]::before { background: currentColor; opacity: 1; }
+.tab:focus-visible { outline: 2px solid var(--cat-color, var(--navy)); outline-offset: 2px; }
 
 .corner-note {
   margin: 0;
@@ -1477,6 +1490,68 @@ article video { display: block; margin: 0 0 1.1rem; }
   .audio-card .audio-note { font-size: 0.62rem; }
 }
 
+/* ═══════════════════════════════════════════════════════════
+   일곱 코너 고유 색 — work_editorial/cats.py가 값을 만든다
+   (--cat-color · --cat-soft · --cat-on, 라이트·다크 둘 다 WCAG AA 4.5:1 이상)
+   코너 탭 · 코너 카드 · 대표 글 카드 · 글 목록 왼쪽 라인 · 글 머리말 배지에만 쓴다.
+   히어로 배너·배경 그라데이션·계절 모티프·노기섭TV 큰 버튼은 계절 테마 그대로 둔다.
+   ═══════════════════════════════════════════════════════════ */
+
+/* 일곱 개의 코너 카드 */
+.corner[data-cat] { border-top-color: var(--cat-color); }
+.corner[data-cat] .num { color: var(--cat-color); opacity: .13; }
+.corner[data-cat] .cnt { color: var(--cat-color); }
+.corner[data-cat] .go { color: var(--cat-color); }
+.corner[data-cat]:hover,
+.corner[data-cat]:focus-visible { border-top-color: var(--cat-color); }
+
+/* '처음 오셨다면 이 글부터' 대표 글 카드 — 왼쪽 액센트 바와 코너 라벨 */
+.pick-card[data-cat] {
+  border-left: 3px solid var(--cat-color);
+  border-top-color: var(--cat-color);
+}
+.pick-card[data-cat]:hover,
+.pick-card[data-cat]:focus-visible { border-color: var(--cat-color); }
+.pick-card[data-cat]:focus-visible { outline-color: var(--cat-color); }
+.pick-card[data-cat] .pick-corner,
+.pick-card[data-cat] .pick-code { color: var(--cat-color); }
+.pick-card[data-cat] .pick-code::before { color: var(--cat-color); }
+.pick-card[data-cat]:hover .pick-title { color: var(--cat-color); }
+
+/* 글 목록 카드 — 왼쪽 액센트 바와 코너 배지 색 */
+.post-list > li[data-cat] {
+  border-left: 3px solid var(--cat-color);
+  padding-left: 0.62rem;
+}
+.post-list > li[data-cat].is-feature { background: linear-gradient(90deg, var(--cat-soft), transparent 45%); }
+.post .badge { color: var(--cat-color, var(--terra)); }
+.post .thumb.typo .tnum { color: var(--cat-color, var(--navy)); }
+.post .thumb.typo .tkind { color: var(--cat-color, var(--terra)); }
+
+/* 노기섭TV 안에서 보기 — 선택한 서브탭은 노기섭TV 코너 색 */
+.subtabs[data-cat] .subtab:hover { border-color: var(--cat-color); }
+.subtabs[data-cat] .subtab[aria-selected="true"] {
+  background: var(--cat-color);
+  border-color: var(--cat-color);
+  color: var(--cat-on);
+}
+.subtabs[data-cat] .subtab[aria-selected="true"] .n { color: inherit; opacity: .85; }
+.subtabs[data-cat] .subtab:focus-visible { outline: 2px solid var(--cat-color); outline-offset: 2px; }
+
+/* 개별 글 머리말 — 위쪽 코너 색 포인트 바와 코너 배지(계절 패널 위에 얹는다) */
+body[data-cat] .entry-head { border-top: 4px solid var(--cat-color); }
+body[data-cat] .entry-head .entry-meta .badge:not(.sub) {
+  background: var(--cat-color);
+  border-color: var(--cat-color);
+  color: var(--cat-on);
+  font-weight: 600;
+  padding: 0.1rem 0.58rem 0.12rem;
+  border-radius: 3px;
+}
+body[data-cat] .seojae-end .ax-dir { color: var(--cat-color); }
+body[data-cat] .seojae-end .ax-card:hover,
+body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-color); }
+
 
 /* ═══ 12개월 자동 계절 테마 — work_editorial/season.py가 만든다 ═══ */
 :root{--season-hero:linear-gradient(135deg,#172843 0%,#27446b 55%,#456a8f 100%);--season-hero-ink:#ffffff;--season-hero-soft:rgba(255,255,255,.92);--season-hero-line:rgba(255,255,255,.34);--season-hero-chip:rgba(255,255,255,.14);--season-hero-accent:#cfe8ff;--season-hero-shadow:0 24px 46px -28px rgba(15,18,24,.55);--season-glow:linear-gradient(180deg,rgba(69,106,143,.20) 0%,rgba(69,106,143,0) 560px);--season-accent:#2b5a86;--season-accent-soft:#e6eef6;--season-cool:#1c3a60;--season-cool-soft:#e7eef5;--season-cta-bg:#1a365d;--season-cta-hover:#24497a;--season-cta-border:#3f6a99;--season-panel:linear-gradient(135deg,#e9f0f7 0%,#eef2f5 100%);--season-panel-border:#d6e0ea;--season-motif-ink:#cfe8ff;--season-motif-op:.22;--season-emoji:"❄️";--season-month-label:"12월";--season-line-text:"한 해를 차분히 정리하는 십이월";--season-emblem:"❄️";}
@@ -1610,3 +1685,29 @@ body { background-color: var(--paper); background-image: var(--season-glow);
 .season-chip[aria-pressed="true"] { background: var(--season-accent-soft); border-color: var(--season-accent);
   color: var(--ink); font-weight: 700; }
 .season-chip:focus-visible { outline: 2px solid var(--season-accent); outline-offset: 2px; }
+
+
+/* ═══ 일곱 코너 고유 색 — work_editorial/cats.py가 만든다 ═══ */
+[data-cat="column"]{--cat-color:#1a365d;--cat-soft:#eaedf0;--cat-on:#ffffff;}
+[data-cat="letter"]{--cat-color:#9b3b52;--cat-soft:#f6edef;--cat-on:#ffffff;}
+[data-cat="reading"]{--cat-color:#2c6e49;--cat-soft:#ecf2ef;--cat-on:#ffffff;}
+[data-cat="trekking"]{--cat-color:#8c5a2b;--cat-soft:#f5f0ec;--cat-on:#ffffff;}
+[data-cat="stamps"]{--cat-color:#5b4b8a;--cat-soft:#f0eff4;--cat-on:#ffffff;}
+[data-cat="dangol"]{--cat-color:#a85705;--cat-soft:#f7f0e8;--cat-on:#ffffff;}
+[data-cat="tv"]{--cat-color:#b03a2e;--cat-soft:#f8edec;--cat-on:#ffffff;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) [data-cat="column"]{--cat-color:#7aa2f7;--cat-soft:#252c3d;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="letter"]{--cat-color:#e08299;--cat-soft:#35272d;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="reading"]{--cat-color:#74c69d;--cat-soft:#24322e;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="trekking"]{--cat-color:#d9a066;--cat-soft:#342c25;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="stamps"]{--cat-color:#b19cd9;--cat-soft:#2e2b38;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="dangol"]{--cat-color:#f0a54b;--cat-soft:#382d21;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="tv"]{--cat-color:#ec7063;--cat-soft:#372425;--cat-on:#151619;}
+}
+:root[data-theme="dark"] [data-cat="column"]{--cat-color:#7aa2f7;--cat-soft:#252c3d;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="letter"]{--cat-color:#e08299;--cat-soft:#35272d;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="reading"]{--cat-color:#74c69d;--cat-soft:#24322e;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="trekking"]{--cat-color:#d9a066;--cat-soft:#342c25;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="stamps"]{--cat-color:#b19cd9;--cat-soft:#2e2b38;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="dangol"]{--cat-color:#f0a54b;--cat-soft:#382d21;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="tv"]{--cat-color:#ec7063;--cat-soft:#372425;--cat-on:#151619;}
