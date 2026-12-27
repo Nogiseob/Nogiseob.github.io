@@ -1512,7 +1512,7 @@ body { background-color: var(--paper); background-image: var(--season-glow);
 /* ── 히어로 배너 ── */
 .masthead, .hero {
   position: relative; margin-top: 1rem;
-  padding: 1.3rem clamp(0.85rem, 4vw, 1.5rem) 1.45rem;
+  padding: 1.3rem clamp(0.8rem, 3.8vw, 1.5rem) 1.45rem;
   border: 1px solid var(--season-hero-line); border-radius: 18px;
   background-color: var(--season-cool); background-image: var(--season-hero);
   color: var(--season-hero-ink); box-shadow: var(--season-hero-shadow);
@@ -1564,6 +1564,9 @@ body { background-color: var(--paper); background-image: var(--season-glow);
 .masthead .seal, .hero .seal { color: var(--season-hero-ink); border-color: var(--season-hero-line); outline-color: var(--season-hero-line); }
 .masthead .portrait, .hero .portrait { border-color: rgba(255,255,255,.78); outline-color: var(--season-hero-line); background: var(--season-hero-chip); }
 .masthead .channel-cta, .hero .channel-cta { box-shadow: var(--cta-shadow), 0 0 0 3px var(--season-hero-chip); }
+@media (max-width: 560px) {
+  .masthead .channel-cta, .hero .channel-cta { padding-left: 0.5rem; padding-right: 0.5rem; gap: 0.42rem; white-space: nowrap; }
+}
 .masthead .channel-cta:focus-visible, .hero .channel-cta:focus-visible { outline-color: var(--season-hero-ink); }
 
 /* ── 글 머리말: 계절빛 패널(본문은 그대로 한지 바탕) ── */
