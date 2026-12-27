@@ -1393,74 +1393,88 @@ article video { display: block; margin: 0 0 1.1rem; }
 .site-footer .feed-link:hover,
 .site-footer .feed-link:focus-visible { color: var(--terra); }
 
-/* ── 「오디오로 듣기」 미니 플레이어 (work_editorial/audio.py) ── */
+/* ── 「오디오로 듣기」 슬림 플레이어 (work_editorial/audio.py) ── */
 .audio-card {
-  margin: 0 0 1.9rem;
-  padding: 0.95rem 1.05rem 0.9rem;
+  margin: 0 0 1.25rem;
+  padding: 10px 12px;
   border: 1px solid var(--line-strong);
-  border-left: 4px solid var(--cta-bg);
-  border-radius: 8px;
+  border-left: 3px solid var(--season-accent, var(--cta-bg));
+  border-radius: 10px;
   background: var(--navy-wash);
-  box-shadow: var(--shadow);
   min-width: 0;
 }
-.audio-card .audio-head { margin: 0 0 0.6rem; min-width: 0; }
-.audio-card .audio-label {
+.audio-card .audio-head {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem 0.4rem;
-  margin: 0 0 0.22rem;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 5px;
+  min-width: 0;
+}
+.audio-card .audio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  margin: 0;
   font-family: var(--serif);
-  font-size: 1.02rem;
+  font-size: 0.92rem;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.3;
   letter-spacing: -0.01em;
   color: var(--ink);
+  white-space: nowrap;
+  min-width: 0;
 }
-.audio-card .audio-ico { font-size: 0.98em; line-height: 1; }
+.audio-card .audio-ico { font-size: 0.92em; line-height: 1; }
 .audio-card .audio-ai {
   display: inline-flex;
   align-items: center;
-  padding: 0.1em 0.56em 0.12em;
+  padding: 0.04em 0.5em 0.06em;
   border: 1px solid var(--cta-border);
   border-radius: 999px;
   background: var(--cta-bg);
   color: var(--cta-ink);
   font-family: var(--sans);
-  font-size: 0.64rem;
+  font-size: 0.58rem;
   font-weight: 700;
-  line-height: 1.5;
-  letter-spacing: 0.06em;
+  line-height: 1.45;
+  letter-spacing: 0.05em;
   white-space: nowrap;
 }
 .audio-card .audio-sub {
-  margin: 0;
-  font-size: 0.78rem;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: var(--ink-soft);
-  word-break: keep-all;
+  margin: 0 0 0 auto;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  color: var(--season-accent, var(--ink-soft));
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  flex: 0 0 auto;
 }
 .audio-card .audio-player {
   display: block;
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  height: 2.75rem;
-  margin: 0 0 0.55rem;
+  height: 34px;
+  margin: 0 0 4px;
   border-radius: 999px;
 }
 .audio-card .audio-note {
   margin: 0;
-  font-size: 0.72rem;
-  line-height: 1.6;
+  font-size: 0.64rem;
+  line-height: 1.4;
+  letter-spacing: 0.005em;
   color: var(--ink-soft);
   word-break: keep-all;
 }
 @media (max-width: 420px) {
-  .audio-card { padding: 0.85rem 0.85rem 0.8rem; }
-  .audio-card .audio-label { font-size: 0.98rem; }
+  .audio-card { padding: 9px 11px 8px; }
+  .audio-card .audio-label { font-size: 0.9rem; }
+  .audio-card .audio-sub { font-size: 0.68rem; }
+  .audio-card .audio-note { font-size: 0.62rem; }
 }
 
 
