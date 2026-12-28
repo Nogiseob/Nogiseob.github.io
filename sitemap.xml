@@ -2,9 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nogiseob.github.io/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://nogiseob.github.io/2026-12-28_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EC%84%B1%EC%A0%81%ED%91%9C%EB%8A%94%EA%BC%B4%EC%B0%8C%EC%9D%B8%EB%8D%B0%EC%B2%AD%EA%B5%AC%EC%84%9C%EB%8A%943%EC%9C%84%EB%A1%9C%EC%99%94%EB%8B%A4.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://nogiseob.github.io/2026-12-26_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EA%B8%B0%EC%9E%A5%EA%B5%B0%EC%97%90113%EC%96%B5%EC%9B%90%EC%9D%80%EB%8F%8C%EC%95%84%EC%99%94%EB%8B%A4.html</loc>
