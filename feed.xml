@@ -5,8 +5,16 @@
     <link>https://nogiseob.github.io/</link>
     <description>‘감동진(甘同津)’은 부산 구포의 옛 지명입니다. 전 부산광역시의원 노기섭이 감동진 칼럼 · 부산에게 쓰는 편지 · 감동진 독서 · 노기섭의 트레킹 · 우표첩 · 부산단골집에 새로 올린 글을 전합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://nogiseob.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>번호판은 777번으로 바뀌는데, 면허는 왜 아직 민간 것인가</title>
+      <link>https://nogiseob.github.io/c1229/</link>
+      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-29_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EB%B2%88%ED%98%B8%ED%8C%90%EC%9D%80777%EB%B2%88%EC%9C%BC%EB%A1%9C%EB%B0%94%EB%80%8C%EB%8A%94%EB%8D%B0%EB%A9%B4%ED%97%88%EB%8A%94%EC%99%9C%EC%95%84%EC%A7%81%EB%AF%BC%EA%B0%84%EA%B2%83%EC%9D%B8%EA%B0%80.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <category>감동진 칼럼</category>
+      <description>부산시가 내년 6월 태종대~신해운대역을 잇는 관광 특화 시내버스 777번을 띄운다. 앞서 3003번의 하루 승객은 280~430명, 대당 하루 수입은 7만 5,000원으로 146개 노선 중 142위였다. 재정지원은 두 배로 늘었다. 7년 전 질문은 그대로다. 면허와 노선권은 누구의 것인가.</description>
+    </item>
     <item>
       <title>[옥스브리지 No.01] 우리 안에 흐르는 작은 바다, 멈추지 않는 진화</title>
       <link>https://nogiseob.github.io/r3/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
       <category>감동진 독서</category>
       <description>김광석 교수의 『돈의 역류 2027년 경제전망』에서 ‘재정중독’ 대목을 읽었습니다.</description>
-    </item>
-    <item>
-      <title>7년 만에 열린 문, 임신중지 의약품 정식 허가를 환영합니다</title>
-      <link>https://nogiseob.github.io/2026-12-09_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_7%EB%85%84%EB%A7%8C%EC%97%90%EC%97%B4%EB%A6%B0%EB%AC%B8%EC%9E%84%EC%8B%A0%EC%A4%91%EC%A7%80%EC%9D%98%EC%95%BD%ED%92%88%EC%A0%95%EC%8B%9D%ED%97%88%EA%B0%80%EB%A5%BC%ED%99%98%EC%98%81%ED%95%A9%EB%8B%88%EB%8B%A4.html</link>
-      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-09_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_7%EB%85%84%EB%A7%8C%EC%97%90%EC%97%B4%EB%A6%B0%EB%AC%B8%EC%9E%84%EC%8B%A0%EC%A4%91%EC%A7%80%EC%9D%98%EC%95%BD%ED%92%88%EC%A0%95%EC%8B%9D%ED%97%88%EA%B0%80%EB%A5%BC%ED%99%98%EC%98%81%ED%95%A9%EB%8B%88%EB%8B%A4.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
-      <category>감동진 칼럼</category>
-      <description>오늘 임신중지 의약품이 식약처의 정식 허가를 받았습니다. 2019년 헌법재판소가 낙태죄에 헌법불합치 결정을 내린 지 7년 만입니다.</description>
     </item>
   </channel>
 </rss>
