@@ -1119,6 +1119,9 @@
     draw();
     window.addEventListener("resize", draw);
     window.addEventListener("load", draw);
+    if (window.ResizeObserver) {
+      try { new window.ResizeObserver(draw).observe(cta); } catch (e) {}
+    }
     cta.addEventListener("mouseenter", function () { setState("hover"); });
     cta.addEventListener("mouseleave", function () { setState("rest"); });
     cta.addEventListener("mousedown", function () { setState("active"); });
