@@ -1651,6 +1651,70 @@ article video { display: block; margin: 0 0 1.1rem; }
   .audio-card .audio-note { font-size: 0.62rem; }
 }
 
+/* ── 오디오 첫 터치 자동 재생 · 떠다니는 정지/재생 버튼 (work_editorial/audio_web.js) ──
+   오디오가 있는 글의 상단 카드 안내문 끝에 붙는 짧은 안내. 사용자가 꺼 두면 JS가 숨긴다. */
+.audio-card .audio-hint {
+  color: var(--season-accent, var(--ink-soft));
+  font-weight: 600;
+}
+
+/* 오른쪽 아래 고정 알약 버튼 — 테마 버튼(◐) 바로 위, 겹치지 않게.
+   바탕·글자색은 계절 테마 CTA 변수(--cta-bg / --cta-ink, 라이트·다크 모두 대비 4.5:1 이상)를 쓰고,
+   삼성 인터넷 강제 다크 모드가 색을 뒤집지 않도록 color-scheme: only light·forced-color-adjust: none. */
+.audio-fab {
+  position: fixed;
+  right: 0.85rem;
+  bottom: calc(0.85rem + 2.35rem + 0.55rem);
+  z-index: 25;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 2.4rem;
+  max-width: calc(100vw - 1.7rem);
+  padding: 0.5rem 0.95rem 0.52rem;
+  border: 1px solid var(--cta-border, #12294a);
+  border-radius: 999px;
+  background-color: var(--cta-bg, #1e3a5f);
+  color: var(--cta-ink, #ffffff);
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 8px 20px -10px rgba(15, 25, 45, .55), 0 1px 3px rgba(15, 25, 45, .25);
+  transition: background-color .15s ease, transform .12s ease, box-shadow .15s ease;
+  -webkit-tap-highlight-color: transparent;
+  color-scheme: light;
+  color-scheme: only light;
+  forced-color-adjust: none;
+  -webkit-forced-color-adjust: none;
+}
+.audio-fab .audio-fab-ico {
+  font-size: 0.86em;
+  line-height: 1;
+  letter-spacing: -0.08em;
+}
+.audio-fab:hover { background-color: var(--cta-bg-hover, #142c4c); }
+.audio-fab.is-playing {
+  background-color: var(--cta-bg-hover, #142c4c);
+  box-shadow: 0 0 0 3px var(--season-accent-soft, rgba(43, 90, 134, .2)),
+              0 8px 20px -10px rgba(15, 25, 45, .55);
+}
+.audio-fab.is-playing .audio-fab-ico { animation: audio-fab-pulse 1.4s ease-in-out infinite; }
+.audio-fab:focus-visible { outline: 3px solid var(--season-accent, #2b5a86); outline-offset: 3px; }
+.audio-fab:active { transform: translateY(1px); }
+@keyframes audio-fab-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .audio-fab { transition: none; }
+  .audio-fab.is-playing .audio-fab-ico { animation: none; }
+}
+
 /* ═══════════════════════════════════════════════════════════
    일곱 코너 고유 색 — work_editorial/cats.py가 값을 만든다
    (--cat-color · --cat-soft · --cat-on, 라이트·다크 둘 다 WCAG AA 4.5:1 이상)
