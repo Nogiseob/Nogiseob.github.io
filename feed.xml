@@ -5,8 +5,16 @@
     <link>https://nogiseob.github.io/</link>
     <description>‘감동진(甘同津)’은 부산 구포의 옛 지명입니다. 전 부산광역시의원 노기섭이 감동진 칼럼 · 부산에게 쓰는 편지 · 감동진 독서 · 노기섭의 트레킹 · 우표첩 · 부산단골집에 새로 올린 글을 전합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://nogiseob.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>강무길 부산시의회 의장님께 드리는 편지 — 방청석의 아이들에게, 어른의 의회를 돌려주십시오</title>
+      <link>https://nogiseob.github.io/l8/</link>
+      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-31_%EB%B6%80%EC%82%B0%EC%97%90%EA%B2%8C%EC%93%B0%EB%8A%94%ED%8E%B8%EC%A7%80_%EB%B0%A9%EC%B2%AD%EC%84%9D%EC%9D%98%EC%95%84%EC%9D%B4%EB%93%A4%EC%97%90%EA%B2%8C%EC%96%B4%EB%A5%B8%EC%9D%98%EC%9D%98%ED%9A%8C%EB%A5%BC%EB%8F%8C%EB%A0%A4%EC%A3%BC%EC%8B%AD%EC%8B%9C%EC%98%A4.html</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <category>부산에게 쓰는 편지</category>
+      <description>지난 12월 15일 부산시의회 본회의장 방청석에 앉았던 초등학교 6학년 아이들에게 ‘초등생 동원’이라는 말이 날아든 일. 징계요구서가 오가는 제10대 부산시의회에 보내는 여덟 번째 편지 — 학생 방청권 보호 매뉴얼과 따뜻한 사과 한마디를 청한다.</description>
+    </item>
     <item>
       <title>부산시에게 보내는 편지 — 월급에도, 흔들리지 않는 자(尺) 하나쯤은</title>
       <link>https://nogiseob.github.io/l7/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <category>감동진 칼럼</category>
       <description>부산시설공단에는 조례에 없는 상임감사가 3년 넘게 있었다. 정관만 바꾸고 조례는 그대로 둔 3년, 의회도 그 직함을 눈앞에서 보고도 문제 삼지 않았다. 정관은 조례를 이길 수 없다.</description>
-    </item>
-    <item>
-      <title>89%는 살리고, 청년예산은 29%만 살렸다</title>
-      <link>https://nogiseob.github.io/2026-12-10_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EC%B2%AD%EB%85%84%EC%98%88%EC%82%B029%ED%8D%BC%EC%84%BC%ED%8A%B8.html</link>
-      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-10_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EC%B2%AD%EB%85%84%EC%98%88%EC%82%B029%ED%8D%BC%EC%84%BC%ED%8A%B8.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
-      <category>감동진 칼럼</category>
-      <description>상임위가 깎은 3,125억 원 가운데 89%가 예결위에서 되살아났다. 그런데 청년 첫경력 예산은 29%만 돌아왔다. 349억 원 순삭감의 3분의 1이 청년의 첫 경력에서 나왔다.</description>
     </item>
   </channel>
 </rss>
