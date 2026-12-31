@@ -1547,6 +1547,95 @@ article video { display: block; margin: 0 0 1.1rem; }
   .pick-card { padding: 0.9rem 1rem 0.95rem; }
 }
 
+
+/* ── 새로 올라온 글 — 최신 글 4편 자동 표시 (2026-12-31) ──
+   build.py의 build_latest()가 첫 화면의 「새로 올라온 글」 섹션을 채운다. 카드의 data-cat으로 코너 색
+   변수(--cat-color·--cat-on, cats.py)를 받고, NEW 배지는 목록과 같은 data-new-badge
+   (한국시간 기준 최근 2일, views.js)를 쓴다. 새 이미지 파일 없이 HTML·CSS만으로 그린다. */
+.latest-more {
+  flex: 0 0 auto;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.latest-more:hover,
+.latest-more:focus-visible { color: var(--navy); text-decoration: underline; }
+.latest-more:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; border-radius: 2px; }
+.latest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.latest-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+  padding: 0.9rem 1rem 0.95rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--cat-color, var(--navy));
+  border-radius: 4px;
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.latest-card:hover,
+.latest-card:focus-visible {
+  border-color: var(--cat-color, var(--navy));
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+.latest-card:focus-visible { outline: 2px solid var(--cat-color, var(--navy)); outline-offset: 2px; }
+.latest-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.5rem;
+}
+.latest-badge {
+  display: inline-block;
+  padding: 0.1rem 0.5rem 0.12rem;
+  border-radius: 2px;
+  background: var(--cat-color, var(--navy));
+  color: var(--cat-on, #ffffff);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.latest-date {
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.latest-top .new-badge { margin-left: auto; }
+.latest-title {
+  display: block;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.latest-card:hover .latest-title,
+.latest-card:focus-visible .latest-title { color: var(--cat-color, var(--navy)); }
+@media (max-width: 560px) {
+  .latest-grid { grid-template-columns: 1fr; }
+  .latest-card { padding: 0.85rem 0.95rem 0.9rem; }
+}
+
 /* ── 바닥글 RSS 링크 ─────────────────────── */
 .site-footer .feed-row { margin: 0.1rem 0 0; }
 .site-footer .feed-link {
