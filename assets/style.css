@@ -1909,7 +1909,17 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
    테두리·오프셋 그림자로 노란 버튼과 짝을 맞춘다. 삼성 인터넷 강제 다크 반전은
    color-scheme: only light·forced-color-adjust: none과 자연 크기 SVG 타일, 그리고
    script가 <canvas class="ax-art">에 같은 그림을 그리는 3중 보호로 막는다(노란 CTA와
-   같은 방식). */
+   같은 방식).
+   2026-12-31 사용자 요청("양쪽 옆을 현대미술 감각으로 디자인해줘. 노기섭TV 유튜브
+   바로가기 처럼(비슷하게)") — 노란 CTA의 몬드리안 구조(3px 검정 분할선 + 모서리 색
+   블록)를 짝꿍으로 옮긴 비대칭 현대미술 블록을 양쪽 옆에 둔다. 왼쪽은 딥 틸(#0F766E,
+   AI AX노트 코너 색) 19×15 블록 + 흰 기둥(12) + 레몬(#FFF000) 19×16 블록, 오른쪽은
+   딥 네이비(#143B66) 21×14 블록 + 흰·레몬·흰 기둥(9, 54.3%·58.6%·74.3%·78.6% 경계) +
+   흰 블록 21×16. 타일은 padding-box(테두리 안쪽 299×70 · 374×68) 기준의 자연 크기
+   SVG라 늘리지 않는다(기둥만 preserveAspectRatio='none'으로 세로로 늘림). 블록이 안쪽으로
+   가장 깊게 들어오는 폭은 왼쪽 22px·오른쪽 24px이라, 글자는 좌우 28px·30px 패딩 안쪽
+   (안전 영역)에서만 가운데 정렬해 블록과 겹치지 않는다. canvas 그림도 같은 좌표·수치
+   (ART.safeL 22 · safeR 24)를 쓴다. */
 .ax-row { margin: 0.7rem 0 0; }
 .ax-cta {
   display: flex;
@@ -1918,10 +1928,16 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
   gap: 0.6rem;
   width: 100%;
   min-height: 76px;
-  padding: 1.35rem 1.4rem;
+  padding: 1.35rem 30px 1.35rem 28px;
   border: 3px solid #111111;
   border-radius: 0;
   --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFA040'/%3E%3Cstop%20offset='1'%20stop-color='%23FF8A1F'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
+  --ax-tile-tl: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='22'%20height='18'%20viewBox='0%200%2022%2018'%3E%3Crect%20width='19'%20height='15'%20fill='%230F766E'/%3E%3Crect%20x='19'%20width='3'%20height='18'%20fill='%23111111'/%3E%3Crect%20y='15'%20width='22'%20height='3'%20fill='%23111111'/%3E%3C/svg%3E");
+  --ax-tile-bl: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='22'%20height='19'%20viewBox='0%200%2022%2019'%3E%3Crect%20y='3'%20width='19'%20height='16'%20fill='%23FFF000'/%3E%3Crect%20width='22'%20height='3'%20fill='%23111111'/%3E%3Crect%20x='19'%20y='3'%20width='3'%20height='16'%20fill='%23111111'/%3E%3C/svg%3E");
+  --ax-tile-ls: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='15'%20height='10'%20viewBox='0%200%2015%2010'%20preserveAspectRatio='none'%3E%3Crect%20width='12'%20height='10'%20fill='%23FFFFFF'/%3E%3Crect%20x='12'%20width='3'%20height='10'%20fill='%23111111'/%3E%3C/svg%3E");
+  --ax-tile-tr: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='17'%20viewBox='0%200%2024%2017'%3E%3Crect%20x='3'%20width='21'%20height='14'%20fill='%23143B66'/%3E%3Crect%20width='3'%20height='17'%20fill='%23111111'/%3E%3Crect%20x='3'%20y='14'%20width='21'%20height='3'%20fill='%23111111'/%3E%3C/svg%3E");
+  --ax-tile-br: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='19'%20viewBox='0%200%2024%2019'%3E%3Crect%20x='3'%20y='3'%20width='21'%20height='16'%20fill='%23FFFFFF'/%3E%3Crect%20width='3'%20height='19'%20fill='%23111111'/%3E%3Crect%20x='3'%20width='21'%20height='3'%20fill='%23111111'/%3E%3C/svg%3E");
+  --ax-tile-rs: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='100'%20viewBox='0%200%2012%20100'%20preserveAspectRatio='none'%3E%3Crect%20width='3'%20height='100'%20fill='%23111111'/%3E%3Crect%20x='3'%20width='9'%20height='54.3'%20fill='%23FFFFFF'/%3E%3Crect%20x='3'%20y='54.3'%20width='9'%20height='4.3'%20fill='%23111111'/%3E%3Crect%20x='3'%20y='58.6'%20width='9'%20height='15.7'%20fill='%23FFF000'/%3E%3Crect%20x='3'%20y='74.3'%20width='9'%20height='4.3'%20fill='%23111111'/%3E%3Crect%20x='3'%20y='78.6'%20width='9'%20height='21.4'%20fill='%23FFFFFF'/%3E%3C/svg%3E");
   color-scheme: light;
   color-scheme: only light;
   forced-color-adjust: none;
@@ -1932,10 +1948,17 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
   isolation: isolate;
   overflow: hidden;
   background-color: #FF9429;
-  background-image: var(--ax-tile-orange);
-  background-repeat: repeat-x;
-  background-position: 0 0;
-  background-size: 12px 76px;
+  background-image:
+    var(--ax-tile-tl),
+    var(--ax-tile-bl),
+    var(--ax-tile-tr),
+    var(--ax-tile-br),
+    var(--ax-tile-ls),
+    var(--ax-tile-rs),
+    var(--ax-tile-orange);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-x;
+  background-position: left 0 top 0, left 0 bottom 0, right 0 top 0, right 0 bottom 0, left 0 center, right 0 center, 0 0;
+  background-size: 22px 18px, 22px 19px, 24px 17px, 24px 19px, 15px 100%, 12px 100%, 12px 76px;
   color: #111111;
   font-family: inherit;
   font-size: 1.24rem;
@@ -1983,7 +2006,7 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
      노란 버튼 상자 밑변에서 주황 버튼 윗변까지 실제 간격이 모바일(11.2px)과 같게 되도록
      윗 여백을 0.2rem으로 맞춘다. */
   .ax-row { margin-top: 0.2rem; }
-  .ax-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 2.2rem; font-size: 1.24rem; }
+  .ax-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 30px 1.3rem 28px; font-size: 1.24rem; }
 }
 /* script가 <canvas class="ax-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다. */
 .ax-cta.has-art {
