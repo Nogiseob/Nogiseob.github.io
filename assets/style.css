@@ -1983,6 +1983,14 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
   line-height: 1.65;
   color: var(--ink-soft);
 }
+.axn-note {
+  margin: 1.1rem 0 0;
+  padding-top: .7rem;
+  border-top: 1px solid var(--line);
+  font-size: .78rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
 @media (max-width: 420px) {
   .axn-card { padding: .95rem .85rem .9rem; }
   .axn-card .axn-title { font-size: 1.04rem; }

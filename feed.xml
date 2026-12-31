@@ -5,8 +5,16 @@
     <link>https://nogiseob.github.io/</link>
     <description>‘감동진(甘同津)’은 부산 구포의 옛 지명입니다. 전 부산광역시의원 노기섭이 감동진 칼럼 · 부산에게 쓰는 편지 · 감동진 독서 · 노기섭의 트레킹 · 우표첩 · 부산단골집에 새로 올린 글을 전합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://nogiseob.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[AI AX노트 #02] 2027년 첫날, AI 칩 규제 발효부터 3월 데이터센터 특별법까지</title>
+      <link>https://nogiseob.github.io/ax20270101/</link>
+      <guid isPermaLink="true">https://nogiseob.github.io/2027-01-01_AIAX%EB%85%B8%ED%8A%B8_2027%EB%85%84%EC%B2%AB%EB%82%A0AI%EC%B9%A9%EA%B7%9C%EC%A0%9C%EB%B0%9C%ED%9A%A8%EB%B6%80%ED%84%B03%EC%9B%94%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%ED%8A%B9%EB%B3%84%EB%B2%95%EA%B9%8C%EC%A7%80.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0900</pubDate>
+      <category>AI AX노트</category>
+      <description>2027년 1월 1일 새해 첫 아침입니다. 미 AI 칩 수출통제 강화법(S. 6088) 발효부터 엔비디아 오픈웨이트 Nemotron 4, 12월 빅3 모델의 속도-지능 최전선 독점, 3월 10일 시행 AI 데이터센터 특별법과 인권위 보완 권고, 배경훈 부총리 신년사까지 AI·AX 핵심 소식 5건을 두 묶음으로 정리했습니다.</description>
+    </item>
     <item>
       <title>[AI AX노트 #01] 2026년 12월 31일, 오늘의 AI·AX 핵심 소식</title>
       <link>https://nogiseob.github.io/ax20261231/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
       <category>감동진 칼럼</category>
       <description>부산시가 신창호 도시공사 사장에게 ‘유임 부적합’을 통보했다. 그러나 법과 계약서를 차례로 펼쳐 보면 시가 할 수 있었던 일은 ‘통보’가 아니라 ‘권고’였다. 2+1 책임제의 근거, 공개되지 않은 평가 점수, 그리고 그 제도를 만든 사람의 고백.</description>
-    </item>
-    <item>
-      <title>'유감' 두 글자에 돌아온 세 가지 요구</title>
-      <link>https://nogiseob.github.io/2026-12-12_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EC%9C%A0%EA%B0%90%EB%91%90%EA%B8%80%EC%9E%90%EC%97%90%EB%8F%8C%EC%95%84%EC%98%A8%EC%84%B8%EA%B0%80%EC%A7%80%EC%9A%94%EA%B5%AC.html</link>
-      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-12_%EA%B0%90%EB%8F%99%EC%A7%84%EC%B9%BC%EB%9F%BC_%EC%9C%A0%EA%B0%90%EB%91%90%EA%B8%80%EC%9E%90%EC%97%90%EB%8F%8C%EC%95%84%EC%98%A8%EC%84%B8%EA%B0%80%EC%A7%80%EC%9A%94%EA%B5%AC.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
-      <category>감동진 칼럼</category>
-      <description>18억 원짜리 삭감이 교육청 조직과 인사를 겨냥한 최후통첩으로 번졌다. 공개사과·대변인 교체·민주시민교육과 폐지, 세 요구의 성격은 전혀 다르다. 의회의 권한이 어디서 멈춰야 하는지를 짚는다.</description>
     </item>
   </channel>
 </rss>
