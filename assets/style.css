@@ -1901,133 +1901,115 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
   .axn-card a.axn-link { min-height: 3.15rem; padding: .8rem .9rem; }
 }
 
-/* ── AI AX노트 — 첫 화면 노란 CTA 버튼 바로 아래 전폭 카드 (딥 틸 #0F766E) ──────────
-   2026-12-31 사용자 요청("맨 밑 코너로 잡혀 있는데 노기섭TV 유튜브 바로가기 밑에
-   만들어줘"). 노란 CTA는 그대로 두고, 그 바로 아래에 딥 틸 카드 한 장만 놓는다.
-   삼성 인터넷 강제 다크가 딥 틸·흰 글자를 뒤집지 않도록 only light·forced-color-adjust. */
-.ax-hero {
-  margin: 0.8rem 0 0;
-  background: #0F766E;
-  color: #ffffff;
-  border: 1px solid #0a5a55;
-  border-left: 5px solid #99f6e4;
-  box-shadow: 0 1px 2px rgba(11, 79, 74, .18), 0 14px 28px -18px rgba(11, 79, 74, .7);
-  overflow: hidden;
+/* ── AI AX노트 — 노란 노기섭TV CTA 바로 아래, 같은 크기의 밝은 주황 버튼 ──────────
+   2026-12-31 사용자 요청("크기가 너무 큼. 앞의 노기섭TV 유튜브 바로가기랑 같은 크기로",
+   이어 "바탕색은 주황과 가깝게 밝은 색으로 해줘"). 큰 배지·소개글·최신 띠를 모두 걷어
+   내고, 노란 CTA(.channel-cta)와 같은 폭·높이·글자 크기의 한 줄 버튼으로 줄였다.
+   밝은 주황(#FFA040→#FF8A1F) 바탕에 진한 먹색(#111111) 글자(대비 약 8.5:1), 검정 3px
+   테두리·오프셋 그림자로 노란 버튼과 짝을 맞춘다. 삼성 인터넷 강제 다크 반전은
+   color-scheme: only light·forced-color-adjust: none과 자연 크기 SVG 타일, 그리고
+   script가 <canvas class="ax-art">에 같은 그림을 그리는 3중 보호로 막는다(노란 CTA와
+   같은 방식). */
+.ax-row { margin: 0.7rem 0 0; }
+.ax-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  min-height: 76px;
+  padding: 1.35rem 1.4rem;
+  border: 3px solid #111111;
+  border-radius: 0;
+  --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFA040'/%3E%3Cstop%20offset='1'%20stop-color='%23FF8A1F'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
+  color-scheme: light;
   color-scheme: only light;
   forced-color-adjust: none;
   -webkit-forced-color-adjust: none;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #FF9429;
+  background-image: var(--ax-tile-orange);
+  background-repeat: repeat-x;
+  background-position: 0 0;
+  background-size: 12px 76px;
+  color: #111111;
+  font-family: inherit;
+  font-size: 1.24rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: 5px 5px 0 #111111;
+  transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
 }
-.ax-hero-main {
-  display: grid;
-  grid-template-columns: 3.5rem minmax(0, 1fr);
-  column-gap: 0.9rem;
+.ax-cta:hover,
+.ax-cta:focus-visible {
+  --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFAE58'/%3E%3Cstop%20offset='1'%20stop-color='%23FF9A33'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
+  background-color: #FF9A33;
+  color: #111111;
+  transform: translate(-1px, -1px);
+  box-shadow: 7px 7px 0 #111111;
+}
+.ax-cta:active {
+  --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23F89433'/%3E%3Cstop%20offset='1'%20stop-color='%23F5841D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
+  background-color: #F5841D;
+  color: #111111;
+  transform: translate(4px, 4px);
+  box-shadow: 1px 1px 0 #111111;
+}
+.ax-cta:focus-visible { outline: 3px solid #111111; outline-offset: 3px; }
+.ax-label {
+  display: inline-flex;
   align-items: center;
-  width: 100%;
-  padding: 0.95rem 1.05rem 0.9rem;
-  border: 0;
-  background: transparent;
-  color: #ffffff;
-  font: inherit;
-  text-align: left;
-  text-decoration: none;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-  transition: background-color .15s ease;
+  justify-content: center;
+  gap: 0.6rem;
+  color-scheme: only light;
+  forced-color-adjust: none;
+  -webkit-forced-color-adjust: none;
+  filter: none !important;
 }
-.ax-hero-main:hover,
-.ax-hero-main:focus-visible { background: #0c665f; color: #ffffff; }
-.ax-hero-main:active { background: #0a5a55; }
-.ax-hero-main:focus-visible { outline: 3px solid #99f6e4; outline-offset: -3px; }
-.ax-hero .cphoto {
-  display: block;
-  width: 3.5rem;
-  height: 3.5rem;
-  border: 2px solid #99f6e4;
-  border-radius: 0.8rem;
-  background: #0F766E;
-  box-shadow: 0 0 0 3px rgba(153, 246, 228, .2);
-}
-.ax-hero-body { display: flex; flex-direction: column; min-width: 0; text-align: left; }
-.ax-hero-kicker { display: flex; align-items: center; gap: 0.5rem; line-height: 1.4; }
-.ax-hero-badge {
-  display: inline-block;
-  padding: 0.04rem 0.5rem 0.1rem;
-  border-radius: 999px;
-  background: #99f6e4;
-  color: #0b4f4a;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-}
-.ax-hero-cnt { font-size: 0.74rem; letter-spacing: 0.1em; color: #ccfbf1; font-variant-numeric: tabular-nums; }
-.ax-hero-title {
-  margin-top: 0.12rem;
-  font-family: var(--serif);
-  font-size: 1.22rem;
-  font-weight: 700;
-  line-height: 1.3;
-  letter-spacing: -0.01em;
-  color: #ffffff;
-}
-.ax-hero-desc {
-  margin-top: 0.08rem;
-  font-size: 0.83rem;
-  line-height: 1.6;
-  color: #d5f5ef;
-  word-break: keep-all;
-}
-.ax-hero-go {
-  margin-top: 0.28rem;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #99f6e4;
-}
-.ax-hero-latest {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.55rem;
-  width: 100%;
-  padding: 0.62rem 1.05rem 0.68rem;
-  border: 0;
-  border-top: 1px solid rgba(153, 246, 228, .3);
-  background: #0b6460;
-  color: #ffffff;
-  font: inherit;
-  font-size: 0.8rem;
-  line-height: 1.5;
-  text-align: left;
-  text-decoration: none;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-  transition: background-color .15s ease;
-}
-.ax-hero-latest:hover,
-.ax-hero-latest:focus-visible { background: #095955; color: #ffffff; }
-.ax-hero-latest:active { background: #084f4c; }
-.ax-hero-latest:focus-visible { outline: 3px solid #99f6e4; outline-offset: -3px; }
-.ax-hero-latest-tag {
-  flex: 0 0 auto;
-  margin-top: 0.1rem;
-  padding: 0.02rem 0.42rem 0.06rem;
-  border-radius: 999px;
-  background: #99f6e4;
-  color: #0b4f4a;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  line-height: 1.5;
-}
-.ax-hero-latest-title { flex: 1 1 auto; min-width: 0; font-weight: 600; word-break: keep-all; }
-.ax-hero-latest-arrow { flex: 0 0 auto; color: #99f6e4; font-weight: 700; }
+.ax-mark { font-size: 0.86em; }
+.ax-cta .ax-art { display: none; }
 @media (min-width: 780px) {
-  .ax-hero-main { grid-template-columns: 4.1rem minmax(0, 1fr); column-gap: 1.1rem; padding: 1.1rem 1.3rem 1.05rem; }
-  .ax-hero .cphoto { width: 4.1rem; height: 4.1rem; }
-  .ax-hero-latest { padding: 0.7rem 1.3rem 0.75rem; }
+  .ax-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 2.2rem; font-size: 1.24rem; }
+}
+/* script가 <canvas class="ax-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다. */
+.ax-cta.has-art {
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  background: transparent;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.ax-cta.has-art .ax-art {
+  display: block;
+  position: absolute;
+  left: -4px;
+  top: -4px;
+  width: calc(100% + 16px);
+  height: calc(100% + 16px);
+  pointer-events: none;
+}
+.ax-cta.has-art .ax-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 
