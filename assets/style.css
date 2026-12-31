@@ -1979,6 +1979,10 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
 .ax-mark { font-size: 0.86em; }
 .ax-cta .ax-art { display: none; }
 @media (min-width: 780px) {
+  /* 넓은 화면에서는 두 버튼 모두 inline-flex라 <p> 줄 상자의 아래 여유(약 8px)가 붙으므로,
+     노란 버튼 상자 밑변에서 주황 버튼 윗변까지 실제 간격이 모바일(11.2px)과 같게 되도록
+     윗 여백을 0.2rem으로 맞춘다. */
+  .ax-row { margin-top: 0.2rem; }
   .ax-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 2.2rem; font-size: 1.24rem; }
 }
 /* script가 <canvas class="ax-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다. */
