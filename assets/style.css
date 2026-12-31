@@ -14,9 +14,9 @@
   --navy-wash: #eef1f6;
   --terra: #9a4b2a;
   --terra-wash: #f6ebe4;
-  --new-bg: #1b365d;
-  --new-ink: #ffffff;
-  --new-border: #1b365d;
+  --new-bg: #D92D20;
+  --new-ink: #FFFFFF;
+  --new-border: #D92D20;
   --cta-bg: #1a365d;
   --cta-bg-hover: #142c4c;
   --cta-ink: #ffffff;
@@ -40,9 +40,9 @@
     --navy-wash: #1f2530;
     --terra: #d5926f;
     --terra-wash: #2a211c;
-    --new-bg: #244775;
-    --new-ink: #f5f8fc;
-    --new-border: #4d7fb8;
+    --new-bg: #EF4444;
+    --new-ink: #111111;
+    --new-border: #EF4444;
     --cta-bg: #244775;
     --cta-bg-hover: #285285;
     --cta-ink: #f5f8fc;
@@ -63,9 +63,9 @@
   --navy-wash: #1f2530;
   --terra: #d5926f;
   --terra-wash: #2a211c;
-  --new-bg: #244775;
-  --new-ink: #f5f8fc;
-  --new-border: #4d7fb8;
+  --new-bg: #EF4444;
+  --new-ink: #111111;
+  --new-border: #EF4444;
   --cta-bg: #244775;
   --cta-bg-hover: #285285;
   --cta-ink: #f5f8fc;
@@ -2131,7 +2131,7 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
 
 /* ═══ 12개월 자동 계절 테마 — work_editorial/season.py가 만든다 ═══ */
 :root{--season-hero:linear-gradient(135deg,#172843 0%,#27446b 55%,#456a8f 100%);--season-hero-ink:#ffffff;--season-hero-soft:rgba(255,255,255,.92);--season-hero-line:rgba(255,255,255,.34);--season-hero-chip:rgba(255,255,255,.14);--season-hero-accent:#cfe8ff;--season-hero-shadow:0 24px 46px -28px rgba(15,18,24,.55);--season-glow:linear-gradient(180deg,rgba(69,106,143,.20) 0%,rgba(69,106,143,0) 560px);--season-accent:#2b5a86;--season-accent-soft:#e6eef6;--season-cool:#1c3a60;--season-cool-soft:#e7eef5;--season-cta-bg:#1a365d;--season-cta-hover:#24497a;--season-cta-border:#3f6a99;--season-panel:linear-gradient(135deg,#e9f0f7 0%,#eef2f5 100%);--season-panel-border:#d6e0ea;--season-motif-ink:#cfe8ff;--season-motif-op:.22;--season-emoji:"❄️";--season-month-label:"12월";--season-line-text:"한 해를 차분히 정리하는 십이월";--season-emblem:"❄️";}
-:root[data-season]{--terra:var(--season-accent);--terra-wash:var(--season-accent-soft);--navy:var(--season-cool);--navy-wash:var(--season-cool-soft);--cta-bg:var(--season-cta-bg);--cta-bg-hover:var(--season-cta-hover);--cta-border:var(--season-cta-border);--new-bg:var(--season-cta-bg);--new-border:var(--season-cta-border);}
+:root[data-season]{--terra:var(--season-accent);--terra-wash:var(--season-accent-soft);--navy:var(--season-cool);--navy-wash:var(--season-cool-soft);--cta-bg:var(--season-cta-bg);--cta-bg-hover:var(--season-cta-hover);--cta-border:var(--season-cta-border);}
 :root[data-season="1"]{--season-hero:linear-gradient(135deg,#151821 0%,#2a3347 55%,#7d5c22 100%);--season-hero-ink:#ffffff;--season-hero-soft:rgba(255,255,255,.92);--season-hero-line:rgba(255,255,255,.34);--season-hero-chip:rgba(255,255,255,.14);--season-hero-accent:#ffd978;--season-hero-shadow:0 24px 46px -28px rgba(15,18,24,.55);--season-glow:linear-gradient(180deg,rgba(138,101,38,.20) 0%,rgba(138,101,38,0) 560px);--season-accent:#7d560e;--season-accent-soft:#f7efdd;--season-cool:#243450;--season-cool-soft:#edf0f7;--season-cta-bg:#1c1f2b;--season-cta-hover:#2a2f40;--season-cta-border:#3b4258;--season-panel:linear-gradient(135deg,#f6f0e0 0%,#edf0f6 100%);--season-panel-border:#dcd1bc;--season-motif-ink:#ffe2a6;--season-motif-op:.20;--season-motif:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='140'%20height='140'%20viewBox='0%200%20140%20140'%3E%3Cg%20fill='none'%20stroke='%23000'%20stroke-width='2.1'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M22%2072a16%2016%200%200%201%2032%200'/%3E%3Cpath%20d='M14%2078h48'/%3E%3Cpath%20d='M38%2042v-7M21%2050l-5-5M55%2050l5-5M17%2062h-6M59%2062h6'/%3E%3Cpath%20d='M70%20104c12-5%2024-5%2036%200'/%3E%3Cpath%20d='M96%2028l2.6%206.2%206.2%202.6-6.2%202.6L96%2045.6l-2.6-6.2L87.2%2036.8l6.2-2.6z'%20fill='%23000'%20stroke='none'/%3E%3Ccircle%20cx='110'%20cy='88'%20r='3.4'/%3E%3Cpath%20d='M110%2076v-5M110%20105v-5M97%2088h-5M128%2088h-5'/%3E%3Ccircle%20cx='28'%20cy='112'%20r='2.4'/%3E%3Ccircle%20cx='78'%20cy='32'%20r='2'/%3E%3C/g%3E%3C/svg%3E");--season-emoji:"🌅";--season-month-label:"1월";--season-line-text:"새해의 첫 아침, 감동진 서재";--season-emblem:"🌅";}
 @media (prefers-color-scheme: dark){:root[data-season="1"]:not([data-theme="light"]){--season-hero:linear-gradient(135deg,#0d1017 0%,#232a3a 55%,#5a4318 100%);--season-hero-ink:#fbf5e8;--season-hero-soft:rgba(251,245,232,.84);--season-hero-line:rgba(255,255,255,.26);--season-hero-chip:rgba(255,255,255,.10);--season-hero-accent:#ffd978;--season-hero-shadow:0 24px 48px -26px rgba(0,0,0,.85);--season-glow:linear-gradient(180deg,rgba(138,101,38,.20) 0%,rgba(138,101,38,0) 560px);--season-accent:#e3b45c;--season-accent-soft:#2a2418;--season-cool:#9db8e8;--season-cool-soft:#1b2230;--season-cta-bg:#4d3f1c;--season-cta-hover:#645226;--season-cta-border:#8a7438;--season-panel:linear-gradient(135deg,#1f2028 0%,#262520 100%);--season-panel-border:#5b4c30;--season-motif-ink:#ffe2a6;--season-motif-op:.15;--season-motif:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='140'%20height='140'%20viewBox='0%200%20140%20140'%3E%3Cg%20fill='none'%20stroke='%23000'%20stroke-width='2.1'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M22%2072a16%2016%200%200%201%2032%200'/%3E%3Cpath%20d='M14%2078h48'/%3E%3Cpath%20d='M38%2042v-7M21%2050l-5-5M55%2050l5-5M17%2062h-6M59%2062h6'/%3E%3Cpath%20d='M70%20104c12-5%2024-5%2036%200'/%3E%3Cpath%20d='M96%2028l2.6%206.2%206.2%202.6-6.2%202.6L96%2045.6l-2.6-6.2L87.2%2036.8l6.2-2.6z'%20fill='%23000'%20stroke='none'/%3E%3Ccircle%20cx='110'%20cy='88'%20r='3.4'/%3E%3Cpath%20d='M110%2076v-5M110%20105v-5M97%2088h-5M128%2088h-5'/%3E%3Ccircle%20cx='28'%20cy='112'%20r='2.4'/%3E%3Ccircle%20cx='78'%20cy='32'%20r='2'/%3E%3C/g%3E%3C/svg%3E");--season-emoji:"🌅";--season-month-label:"1월";--season-line-text:"새해의 첫 아침, 감동진 서재";--season-emblem:"🌅";}}
 :root[data-theme="dark"][data-season="1"]{--season-hero:linear-gradient(135deg,#0d1017 0%,#232a3a 55%,#5a4318 100%);--season-hero-ink:#fbf5e8;--season-hero-soft:rgba(251,245,232,.84);--season-hero-line:rgba(255,255,255,.26);--season-hero-chip:rgba(255,255,255,.10);--season-hero-accent:#ffd978;--season-hero-shadow:0 24px 48px -26px rgba(0,0,0,.85);--season-glow:linear-gradient(180deg,rgba(138,101,38,.20) 0%,rgba(138,101,38,0) 560px);--season-accent:#e3b45c;--season-accent-soft:#2a2418;--season-cool:#9db8e8;--season-cool-soft:#1b2230;--season-cta-bg:#4d3f1c;--season-cta-hover:#645226;--season-cta-border:#8a7438;--season-panel:linear-gradient(135deg,#1f2028 0%,#262520 100%);--season-panel-border:#5b4c30;--season-motif-ink:#ffe2a6;--season-motif-op:.15;--season-motif:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='140'%20height='140'%20viewBox='0%200%20140%20140'%3E%3Cg%20fill='none'%20stroke='%23000'%20stroke-width='2.1'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M22%2072a16%2016%200%200%201%2032%200'/%3E%3Cpath%20d='M14%2078h48'/%3E%3Cpath%20d='M38%2042v-7M21%2050l-5-5M55%2050l5-5M17%2062h-6M59%2062h6'/%3E%3Cpath%20d='M70%20104c12-5%2024-5%2036%200'/%3E%3Cpath%20d='M96%2028l2.6%206.2%206.2%202.6-6.2%202.6L96%2045.6l-2.6-6.2L87.2%2036.8l6.2-2.6z'%20fill='%23000'%20stroke='none'/%3E%3Ccircle%20cx='110'%20cy='88'%20r='3.4'/%3E%3Cpath%20d='M110%2076v-5M110%20105v-5M97%2088h-5M128%2088h-5'/%3E%3Ccircle%20cx='28'%20cy='112'%20r='2.4'/%3E%3Ccircle%20cx='78'%20cy='32'%20r='2'/%3E%3C/g%3E%3C/svg%3E");--season-emoji:"🌅";--season-month-label:"1월";--season-line-text:"새해의 첫 아침, 감동진 서재";--season-emblem:"🌅";}
