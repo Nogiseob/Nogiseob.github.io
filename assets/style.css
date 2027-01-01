@@ -938,9 +938,10 @@ article .tags {
   * { transition: none !important; }
 }
 
-/* ── 노기섭TV (일곱 번째 코너) ───────────────
-   영상과 감동진 칼럼을 한 코너에서 본다. */
-.corner:nth-child(7) { border-top-color: var(--terra); }
+/* ── 노기섭TV (여덟 번째 카드) ───────────────
+   영상과 감동진 칼럼을 한 코너에서 본다. 2027-01-02 「노기섭의 감동진 수필」이 앞에 들어와
+   그리드에서는 일곱 번째 「감동진 수필」, 여덟 번째 노기섭TV 순이다(색은 data-cat 코너 색이 우선). */
+.corner:nth-child(7) { border-top-color: #0A778C; }
 
 /* 노기섭TV 유튜브 바로가기 — 첫 화면의 메인 버튼 */
 .masthead .hero-cta { margin: 1.15rem 0 0; }
@@ -2137,6 +2138,236 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
 }
 
 
+/* ── 「노기섭의 감동진 수필」 — 첫 화면 맨 위, 노기섭TV 버튼(노란 CTA) 바로 위의 밝은 민트-아쿠아 버튼 ──
+   2027-01-02 사용자 지시로 「노기섭의 감동진 수필」 코너를 신설하며, 노란 노기섭TV CTA와
+   같은 규격(모바일 305×76px · 데스크톱 380×74px · 3px 검정 테두리 · 5px 그림자 · 좌우
+   현대미술 블록)의 CTA 버튼을 그 위에 두었다. 위에서부터 ① 감동진 수필 → ② 노기섭TV →
+   ③ AI AX노트 순서다. 바탕은 밝은 민트-아쿠아(#8CE9D4→#4FC3D8), 글자는 진한 먹색(#111111,
+   대비 약 9~13:1). 삼성 인터넷 강제 다크 반전은 노란·주황 버튼과 같은 3중 보호
+   (color-scheme: only light·forced-color-adjust: none · 자연 크기 SVG 타일 · canvas 그림)로 막는다.
+   좌우 현대미술 블록은 왼쪽이 흰 기둥 + 코랄(#FF5A4E) 19×15 + 딥 네이비(#143B66) 19×16,
+   오른쪽이 흰·레몬·흰 기둥(9, 54.3%·58.6%·74.3%·78.6% 경계) + 레몬(#FFF000) 21×14 + 흰 블록
+   21×16이다. 글자는 좌우 28px·30px 패딩 안쪽 안전 영역에만 가운데 정렬한다(canvas도 같은 수치
+   safeL 22 · safeR 24). */
+.essay-row { margin: 1.15rem 0 0; }
+.essay-row + .hero-cta { margin-top: 0.7rem; }
+.essay-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  min-height: 76px;
+  padding: 1.35rem 30px 1.35rem 28px;
+  border: 3px solid #111111;
+  border-radius: 0;
+  --es-tile-aqua: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2776%27%20viewBox%3D%270%200%2012%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%238CE9D4%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%234FC3D8%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2712%27%20height%3D%2776%27%20fill%3D%27url%28%23g%29%27%2F%3E%3C%2Fsvg%3E");
+  --es-tile-tl: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2722%27%20height%3D%2718%27%20viewBox%3D%270%200%2022%2018%27%3E%3Crect%20width%3D%2719%27%20height%3D%2715%27%20fill%3D%27%23FF5A4E%27%2F%3E%3Crect%20x%3D%2719%27%20width%3D%273%27%20height%3D%2718%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20y%3D%2715%27%20width%3D%2722%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
+  --es-tile-bl: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2722%27%20height%3D%2719%27%20viewBox%3D%270%200%2022%2019%27%3E%3Crect%20y%3D%273%27%20width%3D%2719%27%20height%3D%2716%27%20fill%3D%27%23143B66%27%2F%3E%3Crect%20width%3D%2722%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%2719%27%20y%3D%273%27%20width%3D%273%27%20height%3D%2716%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
+  --es-tile-ls: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2715%27%20height%3D%2710%27%20viewBox%3D%270%200%2015%2010%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%2712%27%20height%3D%2710%27%20fill%3D%27%23FFFFFF%27%2F%3E%3Crect%20x%3D%2712%27%20width%3D%273%27%20height%3D%2710%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
+  --es-tile-tr: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2717%27%20viewBox%3D%270%200%2024%2017%27%3E%3Crect%20x%3D%273%27%20width%3D%2721%27%20height%3D%2714%27%20fill%3D%27%23FFF000%27%2F%3E%3Crect%20width%3D%273%27%20height%3D%2717%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2714%27%20width%3D%2721%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
+  --es-tile-br: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2719%27%20viewBox%3D%270%200%2024%2019%27%3E%3Crect%20x%3D%273%27%20y%3D%273%27%20width%3D%2721%27%20height%3D%2716%27%20fill%3D%27%23FFFFFF%27%2F%3E%3Crect%20width%3D%273%27%20height%3D%2719%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20width%3D%2721%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
+  --es-tile-rs: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%27100%27%20viewBox%3D%270%200%2012%20100%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%273%27%20height%3D%27100%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20width%3D%279%27%20height%3D%2754.3%27%20fill%3D%27%23FFFFFF%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2754.3%27%20width%3D%279%27%20height%3D%274.3%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2758.6%27%20width%3D%279%27%20height%3D%2715.7%27%20fill%3D%27%23FFF000%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2774.3%27%20width%3D%279%27%20height%3D%274.3%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2778.6%27%20width%3D%279%27%20height%3D%2721.4%27%20fill%3D%27%23FFFFFF%27%2F%3E%3C%2Fsvg%3E");
+  color-scheme: light;
+  color-scheme: only light;
+  forced-color-adjust: none;
+  -webkit-forced-color-adjust: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #6FD4D4;
+  background-image:
+    var(--es-tile-tl),
+    var(--es-tile-bl),
+    var(--es-tile-tr),
+    var(--es-tile-br),
+    var(--es-tile-ls),
+    var(--es-tile-rs),
+    var(--es-tile-aqua);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-x;
+  background-position: left 0 top 0, left 0 bottom 0, right 0 top 0, right 0 bottom 0, left 0 center, right 0 center, 0 0;
+  background-size: 22px 18px, 22px 19px, 24px 17px, 24px 19px, 15px 100%, 12px 100%, 12px 76px;
+  color: #111111;
+  font-family: inherit;
+  font-size: 1.24rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: 5px 5px 0 #111111;
+  transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
+}
+.essay-cta:hover,
+.essay-cta:focus-visible {
+  --es-tile-aqua: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2776%27%20viewBox%3D%270%200%2012%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%239BEEDE%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2366D0E2%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2712%27%20height%3D%2776%27%20fill%3D%27url%28%23g%29%27%2F%3E%3C%2Fsvg%3E");
+  background-color: #66D0E2;
+  color: #111111;
+  transform: translate(-1px, -1px);
+  box-shadow: 7px 7px 0 #111111;
+}
+.essay-cta:active {
+  --es-tile-aqua: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2776%27%20viewBox%3D%270%200%2012%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%237FE0CB%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2345B8CC%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2712%27%20height%3D%2776%27%20fill%3D%27url%28%23g%29%27%2F%3E%3C%2Fsvg%3E");
+  background-color: #45B8CC;
+  color: #111111;
+  transform: translate(4px, 4px);
+  box-shadow: 1px 1px 0 #111111;
+}
+.essay-cta:focus-visible { outline: 3px solid #111111; outline-offset: 3px; }
+.essay-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  color-scheme: only light;
+  forced-color-adjust: none;
+  -webkit-forced-color-adjust: none;
+  filter: none !important;
+}
+.essay-mark { font-size: 0.86em; }
+.essay-cta .essay-art { display: none; }
+@media (min-width: 780px) {
+  /* 넓은 화면에서는 세 버튼 모두 inline-flex라 <p> 줄 상자의 여유(약 8px)가 붙으므로,
+     버튼 밑변에서 다음 버튼 윗변까지 실제 간격이 모바일(11.2px)과 같게 윗 여백을 0.2rem으로 맞춘다. */
+  .essay-row { margin-top: 0.2rem; }
+  .essay-row + .hero-cta { margin-top: 0.2rem; }
+  .essay-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 30px 1.3rem 28px; font-size: 1.24rem; }
+}
+/* script가 <canvas class="essay-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다. */
+.essay-cta.has-art {
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  background: transparent;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.essay-cta.has-art .essay-art {
+  display: block;
+  position: absolute;
+  left: -4px;
+  top: -4px;
+  width: calc(100% + 16px);
+  height: calc(100% + 16px);
+  pointer-events: none;
+}
+.essay-cta.has-art .essay-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── 「노기섭의 감동진 수필」 새해 소개 카드 — 코너 섹션 맨 위 ─────────────────── */
+.essay-intro {
+  position: relative;
+  margin: 0 0 1.35rem;
+  padding: 1.5rem 1.35rem 1.3rem 1.45rem;
+  background:
+    radial-gradient(circle at 100% 0, var(--cat-soft, #e9f5f7) 0, transparent 58%),
+    linear-gradient(160deg, var(--cat-soft, #e9f5f7) 0%, var(--card, #ffffff) 82%);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--cat-color, #0A778C);
+  border-left: 4px solid var(--cat-color, #0A778C);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.essay-intro::after {
+  content: "";
+  position: absolute;
+  right: -1.4rem;
+  bottom: -1.9rem;
+  width: 7.2rem;
+  height: 7.2rem;
+  border: 11px solid var(--cat-soft, #e9f5f7);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.essay-intro .essay-kicker {
+  margin: 0 0 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--cat-color, #0A778C);
+}
+.essay-intro .essay-name {
+  margin: 0 0 0.75rem;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 4.6vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.essay-intro .essay-lead {
+  margin: 0 0 0.55rem;
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.82;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.essay-intro .essay-sub {
+  margin: 0 0 1.05rem;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+  word-break: keep-all;
+}
+.essay-intro .essay-soon {
+  position: relative;
+  display: inline-block;
+  margin: 0 0 1.1rem;
+  padding: 0.34rem 0.9rem 0.36rem;
+  border: 1px solid var(--cat-color, #0A778C);
+  border-radius: 999px;
+  background: var(--card, #ffffff);
+  color: var(--cat-color, #0A778C);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+.essay-intro .essay-more {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.05rem;
+  border: 1px solid var(--cat-color, #0A778C);
+  border-radius: 0;
+  background: var(--cat-color, #0A778C);
+  color: var(--cat-on, #ffffff);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: opacity .15s ease, transform .12s ease;
+}
+.essay-intro .essay-more:hover,
+.essay-intro .essay-more:focus-visible { opacity: .9; }
+.essay-intro .essay-more:active { transform: translateY(1px); }
+.essay-intro .essay-more:focus-visible { outline: 2px solid var(--cat-color, #0A778C); outline-offset: 3px; }
+
+
 /* ═══ 12개월 자동 계절 테마 — work_editorial/season.py가 만든다 ═══ */
 :root{--season-hero:linear-gradient(135deg,#172843 0%,#27446b 55%,#456a8f 100%);--season-hero-ink:#ffffff;--season-hero-soft:rgba(255,255,255,.92);--season-hero-line:rgba(255,255,255,.34);--season-hero-chip:rgba(255,255,255,.14);--season-hero-accent:#cfe8ff;--season-hero-shadow:0 24px 46px -28px rgba(15,18,24,.55);--season-glow:linear-gradient(180deg,rgba(69,106,143,.20) 0%,rgba(69,106,143,0) 560px);--season-accent:#2b5a86;--season-accent-soft:#e6eef6;--season-cool:#1c3a60;--season-cool-soft:#e7eef5;--season-cta-bg:#1a365d;--season-cta-hover:#24497a;--season-cta-border:#3f6a99;--season-panel:linear-gradient(135deg,#e9f0f7 0%,#eef2f5 100%);--season-panel-border:#d6e0ea;--season-motif-ink:#cfe8ff;--season-motif-op:.22;--season-emoji:"❄️";--season-month-label:"12월";--season-line-text:"한 해를 차분히 정리하는 십이월";--season-emblem:"❄️";}
 :root[data-season]{--terra:var(--season-accent);--terra-wash:var(--season-accent-soft);--navy:var(--season-cool);--navy-wash:var(--season-cool-soft);--cta-bg:var(--season-cta-bg);--cta-bg-hover:var(--season-cta-hover);--cta-border:var(--season-cta-border);}
@@ -2271,13 +2502,14 @@ body { background-color: var(--paper); background-image: var(--season-glow);
 .season-chip:focus-visible { outline: 2px solid var(--season-accent); outline-offset: 2px; }
 
 
-/* ═══ 여덟 코너 고유 색 — work_editorial/cats.py가 만든다 ═══ */
+/* ═══ 아홉 코너 고유 색 — work_editorial/cats.py가 만든다 ═══ */
 [data-cat="column"]{--cat-color:#1a365d;--cat-soft:#eaedf0;--cat-on:#ffffff;}
 [data-cat="letter"]{--cat-color:#9b3b52;--cat-soft:#f6edef;--cat-on:#ffffff;}
 [data-cat="reading"]{--cat-color:#2c6e49;--cat-soft:#ecf2ef;--cat-on:#ffffff;}
 [data-cat="trekking"]{--cat-color:#8c5a2b;--cat-soft:#f5f0ec;--cat-on:#ffffff;}
 [data-cat="stamps"]{--cat-color:#5b4b8a;--cat-soft:#f0eff4;--cat-on:#ffffff;}
 [data-cat="dangol"]{--cat-color:#a85705;--cat-soft:#f7f0e8;--cat-on:#ffffff;}
+[data-cat="essay"]{--cat-color:#0A778C;--cat-soft:#e9f3f5;--cat-on:#ffffff;}
 [data-cat="tv"]{--cat-color:#b03a2e;--cat-soft:#f8edec;--cat-on:#ffffff;}
 [data-cat="ax"]{--cat-color:#0F766E;--cat-soft:#e9f3f2;--cat-on:#ffffff;}
 @media (prefers-color-scheme: dark){
@@ -2287,6 +2519,7 @@ body { background-color: var(--paper); background-image: var(--season-glow);
   :root:not([data-theme="light"]) [data-cat="trekking"]{--cat-color:#d9a066;--cat-soft:#342c25;--cat-on:#151619;}
   :root:not([data-theme="light"]) [data-cat="stamps"]{--cat-color:#b19cd9;--cat-soft:#2e2b38;--cat-on:#151619;}
   :root:not([data-theme="light"]) [data-cat="dangol"]{--cat-color:#f0a54b;--cat-soft:#382d21;--cat-on:#151619;}
+  :root:not([data-theme="light"]) [data-cat="essay"]{--cat-color:#67E8F9;--cat-soft:#22383d;--cat-on:#151619;}
   :root:not([data-theme="light"]) [data-cat="tv"]{--cat-color:#ec7063;--cat-soft:#372425;--cat-on:#151619;}
   :root:not([data-theme="light"]) [data-cat="ax"]{--cat-color:#5eead4;--cat-soft:#213837;--cat-on:#151619;}
 }
@@ -2296,5 +2529,6 @@ body { background-color: var(--paper); background-image: var(--season-glow);
 :root[data-theme="dark"] [data-cat="trekking"]{--cat-color:#d9a066;--cat-soft:#342c25;--cat-on:#151619;}
 :root[data-theme="dark"] [data-cat="stamps"]{--cat-color:#b19cd9;--cat-soft:#2e2b38;--cat-on:#151619;}
 :root[data-theme="dark"] [data-cat="dangol"]{--cat-color:#f0a54b;--cat-soft:#382d21;--cat-on:#151619;}
+:root[data-theme="dark"] [data-cat="essay"]{--cat-color:#67E8F9;--cat-soft:#22383d;--cat-on:#151619;}
 :root[data-theme="dark"] [data-cat="tv"]{--cat-color:#ec7063;--cat-soft:#372425;--cat-on:#151619;}
 :root[data-theme="dark"] [data-cat="ax"]{--cat-color:#5eead4;--cat-soft:#213837;--cat-on:#151619;}
