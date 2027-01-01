@@ -2336,11 +2336,20 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
   border-radius: 999px;
   background: var(--card, #ffffff);
   color: var(--cat-color, #0A778C);
+  font-family: inherit;
   font-size: 0.84rem;
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: 0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
 }
+/* 첫 수필이 실린 뒤의 「아내」 읽기 링크(a.essay-soon) */
+.essay-intro a.essay-soon:hover,
+.essay-intro a.essay-soon:focus-visible { opacity: .9; }
+.essay-intro a.essay-soon:focus-visible { outline: 2px solid var(--cat-color, #0A778C); outline-offset: 3px; }
 .essay-intro .essay-more {
   position: relative;
   display: inline-flex;
