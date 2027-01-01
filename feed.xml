@@ -5,8 +5,16 @@
     <link>https://nogiseob.github.io/</link>
     <description>‘감동진(甘同津)’은 부산 구포의 옛 지명입니다. 전 부산광역시의원 노기섭이 감동진 칼럼 · 부산에게 쓰는 편지 · 감동진 독서 · 노기섭의 트레킹 · 우표첩 · 부산단골집에 새로 올린 글을 전합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://nogiseob.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[AI AX노트 #03] 뉴욕주 AI 안전법 발효, HBM 40% 탈환전, 부산 AI 기업 22건 성과</title>
+      <link>https://nogiseob.github.io/ax20270102/</link>
+      <guid isPermaLink="true">https://nogiseob.github.io/2027-01-02_AIAX%EB%85%B8%ED%8A%B8_%EB%89%B4%EC%9A%95%EC%A3%BCAI%EC%95%88%EC%A0%84%EB%B2%95%EB%B0%9C%ED%9A%A8%EC%99%80HBM%ED%8C%90%EB%8F%84%EB%B3%80%ED%99%94%EB%B6%80%EC%82%B0AI%EC%84%B1%EA%B3%BC.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0900</pubDate>
+      <category>AI AX노트</category>
+      <description>2027년 1월 2일 새해 둘째 날 아침입니다. 뉴욕주 RAISE Act 발효, 빅테크 8사 외부 안전감사관 선임, 2027 HBM 점유율 삼성 40% 전망과 글로벌 AI 투자 45% 증가, 금융 AI 에이전트 표준화, 부산 AI 기업 22건 성과까지 핵심 소식 5건을 정리했습니다.</description>
+    </item>
     <item>
       <title>애월읍 금성리 남당수 — 처가 옛 기억이 고여 있는 올레 15-B코스</title>
       <link>https://nogiseob.github.io/t0101/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
       <category>감동진 칼럼</category>
       <description>12월 14일 저녁, 한동훈 의원의 페이스북에 ‘민주공화국을 지키는 서명운동’ 링크가 올라왔다. 서명서 첫 문장 앞에 가장 먼저 서야 할 사람은 누구인가.</description>
-    </item>
-    <item>
-      <title>[노기섭] 부산에게 쓰는 편지 — 코너를 시작하며</title>
-      <link>https://nogiseob.github.io/l1/</link>
-      <guid isPermaLink="true">https://nogiseob.github.io/2026-12-15_%EB%B6%80%EC%82%B0%EC%97%90%EA%B2%8C%EC%93%B0%EB%8A%94%ED%8E%B8%EC%A7%80_%EC%BD%94%EB%84%88%EB%A5%BC%EC%8B%9C%EC%9E%91%ED%95%98%EB%A9%B0.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
-      <category>부산에게 쓰는 편지</category>
-      <description>‘감동진 칼럼’에서 사실과 자료로 부산을 이야기해 왔다면, 이 코너는 노기섭 한 사람의 소신과 철학을 솔직하게 밝히는 자리입니다.</description>
     </item>
   </channel>
 </rss>
