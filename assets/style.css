@@ -1011,14 +1011,17 @@ article .tags {
 .essay-cta:active,
 .channel-cta:active,
 .ax-cta:active { transform: translateY(1px); box-shadow: 0 4px 10px -8px rgba(0,0,0,.5); }
-.essay-label,
-.cta-label,
-.ax-label {
+/* 글 끝 「함께 읽을 글」 머리말에도 .ax-label 이 쓰이므로(nav.py) 버튼 안쪽으로 범위를 좁혀
+   그 규칙(색 · 글꼴 · 여백)과 부딪히지 않게 한다. */
+.essay-cta .essay-label,
+.channel-cta .cta-label,
+.ax-cta .ax-label {
   display: inline-flex;
   align-items: center;
   gap: 0.52rem;
   width: 100%;
   min-width: 0;
+  margin: 0;
   color: inherit;
   font: inherit;
   letter-spacing: inherit;
