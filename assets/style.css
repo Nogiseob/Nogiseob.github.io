@@ -231,17 +231,17 @@ input[type="search"]::-webkit-search-decoration { -webkit-appearance: none; appe
 }
 
 .masthead-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3rem 0.45rem;
-  margin: 0.95rem 0 0;
-  font-size: 0.74rem;
-  letter-spacing: 0.03em;
+  display: block;
+  margin: 0.78rem 0 0;
+  font-size: 0.72rem;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
   color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
+  text-wrap: balance;
 }
-.masthead-meta .sep { color: var(--line-strong); }
+.masthead-meta > span { white-space: nowrap; }
+.masthead-meta .sep { color: var(--line-strong); margin: 0 0.16rem; }
 
 /* ── 섹션 머리 ──────────────────────────── */
 .sec {
@@ -943,165 +943,130 @@ article .tags {
    그리드에서는 일곱 번째 「감동진 수필」, 여덟 번째 노기섭TV 순이다(색은 data-cat 코너 색이 우선). */
 .corner:nth-child(7) { border-top-color: #0A778C; }
 
-/* 노기섭TV 유튜브 바로가기 — 첫 화면의 메인 버튼 */
-.masthead .hero-cta { margin: 1.15rem 0 0; }
-.channel-cta {
+/* ── 첫 화면 바로가기 세 버튼 — 수필 · 노기섭TV · AI AX노트 (2027-01-02 '문학 서재' 정돈) ──
+   2027-01-02 사용자 승인: 원색 팝아트 블록·두꺼운 검정 테두리·오프셋 그림자를 걷어내고,
+   히어로의 남색~일출 골드 배너 위에 어울리는 절제된 유리질 버튼 3개로 통일한다.
+   왼쪽 3px 포인트 선만 은은한 코너 색(수필 짙은 청록 #2f919c · 노기섭TV 차분한 앰버/골드
+   #c99a3a · AI AX노트 테라코타 #c0704c)으로 두고, 바탕·테두리·글자는 계절 히어로 토큰
+   (--season-hero-chip · --season-hero-line · --season-hero-ink)을 그대로 써서 12개월
+   계절 테마 어디에서나 차분하게 맞물린다. 데스크톱(780px 이상)은 가로 3열(수필 1.06 :
+   노기섭TV 1.34 : AI AX노트 1), 모바일은 슬림한 세로 한 줄(48px 높이)로 첫 화면을 압박하지
+   않는다. 링크·aria-label·data-corner·data-open 기능은 그대로 둔다. */
+.hero-links {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.42rem;
+  margin: 0.95rem 0 0;
+}
+.hero-links > p,
+.hero-links > .essay-row,
+.hero-links > .hero-cta,
+.hero-links > .ax-row { margin: 0; }
+.essay-cta,
+.channel-cta,
+.ax-cta {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
   width: 100%;
-  min-height: 76px;
-  padding: 1.35rem 1.4rem;
-  border: 1px solid var(--cta-border);
-  background: var(--cta-bg);
-  color: var(--cta-ink);
-  font-size: 1.24rem;
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: 0.01em;
-  box-shadow: var(--cta-shadow);
-  transition: transform .15s ease, background-color .15s ease, box-shadow .15s ease;
+  min-height: 48px;
+  padding: 0.6rem 0.85rem 0.6rem 0.9rem;
+  border: 1px solid var(--season-hero-line, rgba(255,255,255,.34));
+  border-left: 3px solid var(--hl-accent, #c99a3a);
+  border-radius: 8px;
+  background-color: var(--season-hero-chip, rgba(255,255,255,.12));
+  background-image: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.02));
+  color: var(--season-hero-ink, #ffffff);
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: 0 10px 22px -18px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.12);
+  transition: background-color .16s ease, border-color .16s ease, transform .16s ease, box-shadow .16s ease;
 }
+.essay-cta { --hl-accent: #2f919c; }
+.channel-cta { --hl-accent: #c99a3a; }
+.ax-cta { --hl-accent: #c0704c; }
+.essay-cta:hover,
+.essay-cta:focus-visible,
 .channel-cta:hover,
-.channel-cta:focus-visible { background: var(--cta-bg-hover); color: var(--cta-ink); transform: translateY(-1px); }
-.channel-cta:focus-visible { outline: 2px solid var(--cta-bg); outline-offset: 3px; }
-.channel-cta .play { color: inherit; font-size: 0.86em; }
-@media (min-width: 780px) {
-  .channel-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 2.2rem; font-size: 1.24rem; }
+.channel-cta:focus-visible,
+.ax-cta:hover,
+.ax-cta:focus-visible {
+  background-color: var(--season-hero-chip, rgba(255,255,255,.12));
+  background-image: linear-gradient(180deg, rgba(255,255,255,.24), rgba(255,255,255,.08));
+  border-color: var(--hl-accent);
+  color: var(--season-hero-ink, #ffffff);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 26px -16px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18);
 }
-
-/* ── 노기섭TV 유튜브 바로가기: 현대미술(몬드리안·바우하우스·팝아트) 레몬 옐로 CTA ──
-   2026-12-28 사용자 요청("밝은 노랑으로 해 줘. 칙칙해") — 칙칙한 #FFD600을 밝고 쨍한
-   레몬 옐로(#FFF94F→#FFF000 그라데이션)로 올리고, 왼쪽 몬드리안 색 띠와 모서리 기하학
-   블록도 밝은 코발트 블루(#1F6FEB)·선명한 팝 레드(#FF3B4E)로 톤 업. 글자는 딥 블랙
-   (#111)으로 대비 16:1 이상. 굵은 검정 테두리·오프셋 그림자 구조는 그대로.
-   삼성 인터넷 '어두운 화면 보기'(강제 다크)가 레몬 노랑을 올리브색으로, 검정 글자를 흰색으로
-   뒤집는 것을 막으려고 ① color-scheme: only light·forced-color-adjust: none으로 반전 거부를
-   선언하고 ② CSS 그라데이션을 늘리지 않는 작은 SVG 타일(자연 크기 이미지)로 깔았다.
-   웹 홈과 미니앱의 script가 같은 그림을 <canvas>에 한 번 더 그려(cta-art) 어떤 변환에서도
-   환한 노랑 바탕 + 선명한 검정 글자가 그대로 남게 한다. */
-.masthead .hero-cta .channel-cta,
-.hero .hero-cta .channel-cta {
-  --cta-tile-lemon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFF94F'/%3E%3Cstop%20offset='1'%20stop-color='%23FFF000'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
-  --cta-tile-blue: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='26'%20height='13'%20viewBox='0%200%2026%2013'%3E%3Crect%20width='26'%20height='13'%20fill='%231F6FEB'/%3E%3C/svg%3E");
-  --cta-tile-black-top: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='29'%20height='16'%20viewBox='0%200%2029%2016'%3E%3Crect%20width='29'%20height='16'%20fill='%23111111'/%3E%3C/svg%3E");
-  --cta-tile-red: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='11'%20viewBox='0%200%2018%2011'%3E%3Crect%20width='18'%20height='11'%20fill='%23FF3B4E'/%3E%3C/svg%3E");
-  --cta-tile-black-bottom: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='21'%20height='14'%20viewBox='0%200%2021%2014'%3E%3Crect%20width='21'%20height='14'%20fill='%23111111'/%3E%3C/svg%3E");
-  --cta-tile-strip: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='14'%20height='100'%20viewBox='0%200%2014%20100'%20preserveAspectRatio='none'%3E%3Crect%20width='14'%20height='32'%20fill='%23FF3B4E'/%3E%3Crect%20y='32'%20width='14'%20height='5'%20fill='%23111111'/%3E%3Crect%20y='37'%20width='14'%20height='19'%20fill='%23FFFFFF'/%3E%3Crect%20y='56'%20width='14'%20height='5'%20fill='%23111111'/%3E%3Crect%20y='61'%20width='14'%20height='39'%20fill='%231F6FEB'/%3E%3C/svg%3E");
-  color-scheme: light;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  border: 3px solid #111111;
-  border-radius: 0;
-  background-color: #FFF000;
-  background-image:
-    var(--cta-tile-blue),
-    var(--cta-tile-black-top),
-    var(--cta-tile-red),
-    var(--cta-tile-black-bottom),
-    var(--cta-tile-lemon);
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat-x;
-  background-position: right 0 top 0, right 0 top 0, right 0 bottom 0, right 0 bottom 0, 0 0;
-  background-size: 26px 13px, 29px 16px, 18px 11px, 21px 14px, 12px 76px;
-  color: #111111;
-  box-shadow: 5px 5px 0 #111111;
-  transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
-}
-.masthead .hero-cta .channel-cta .cta-label,
-.hero .hero-cta .channel-cta .cta-label {
+.essay-cta:focus-visible,
+.channel-cta:focus-visible,
+.ax-cta:focus-visible { outline: 2px solid var(--season-hero-accent, #ffd978); outline-offset: 2px; }
+.essay-cta:active,
+.channel-cta:active,
+.ax-cta:active { transform: translateY(1px); box-shadow: 0 4px 10px -8px rgba(0,0,0,.5); }
+.essay-label,
+.cta-label,
+.ax-label {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  filter: none !important;
-}
-.masthead .hero-cta .channel-cta .cta-art,
-.hero .hero-cta .channel-cta .cta-art { display: none; }
-.masthead .hero-cta .channel-cta::before,
-.hero .hero-cta .channel-cta::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 14px;
-  z-index: -1;
-  background: var(--cta-tile-strip) center / 14px 100% no-repeat;
-  border-right: 3px solid #111111;
-  pointer-events: none;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  filter: none !important;
-}
-.masthead .hero-cta .channel-cta:hover,
-.masthead .hero-cta .channel-cta:focus-visible,
-.hero .hero-cta .channel-cta:hover,
-.hero .hero-cta .channel-cta:focus-visible {
-  --cta-tile-lemon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFFB6E'/%3E%3Cstop%20offset='1'%20stop-color='%23FFFA5C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
-  background-color: #FFFA5C;
-  color: #111111;
-  transform: translate(-1px, -1px);
-  box-shadow: 7px 7px 0 #111111;
-}
-.masthead .hero-cta .channel-cta:focus-visible,
-.hero .hero-cta .channel-cta:focus-visible {
-  outline: 3px solid #111111;
-  outline-offset: 3px;
-}
-.masthead .hero-cta .channel-cta:active,
-.hero .hero-cta .channel-cta:active {
-  --cta-tile-lemon: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23F9EE00'/%3E%3Cstop%20offset='1'%20stop-color='%23F7EA00'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
-  background-color: #F7EA00;
-  color: #111111;
-  transform: translate(4px, 4px);
-  box-shadow: 1px 1px 0 #111111;
-}
-/* script가 <canvas class="cta-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다.
-   캔버스는 삼성 인터넷 강제 다크가 색을 바꾸지 않아 환한 노랑·검정 글자가 그대로 남는다. */
-.masthead .hero-cta .channel-cta.has-art,
-.hero .hero-cta .channel-cta.has-art {
-  padding: 0;
-  border: 0;
-  overflow: visible;
-  background: transparent;
-  box-shadow: none;
-  -webkit-tap-highlight-color: transparent;
-}
-.masthead .hero-cta .channel-cta.has-art::before,
-.hero .hero-cta .channel-cta.has-art::before { display: none; }
-.masthead .hero-cta .channel-cta.has-art .cta-art,
-.hero .hero-cta .channel-cta.has-art .cta-art {
-  display: block;
-  position: absolute;
-  left: -4px;
-  top: -4px;
-  width: calc(100% + 16px);
-  height: calc(100% + 16px);
-  pointer-events: none;
-}
-.masthead .hero-cta .channel-cta.has-art .cta-label,
-.hero .hero-cta .channel-cta.has-art .cta-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
+  gap: 0.52rem;
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
   white-space: nowrap;
-  border: 0;
+}
+.essay-mark,
+.ax-mark,
+.channel-cta .play { flex: 0 0 auto; color: var(--hl-accent, #c99a3a); font-size: 0.82em; }
+.essay-label > span:last-child,
+.cta-label > span:last-child,
+.ax-label > span:last-child {
+  margin-left: auto;
+  opacity: .72;
+  font-size: .9em;
+  transition: transform .16s ease, opacity .16s ease;
+}
+.essay-cta:hover .essay-label > span:last-child,
+.channel-cta:hover .cta-label > span:last-child,
+.ax-cta:hover .ax-label > span:last-child { transform: translate(2px, -2px); opacity: 1; }
+@media (min-width: 780px) {
+  .hero-links { grid-template-columns: 1.06fr 1.34fr 1fr; gap: 0.65rem; margin-top: 1.15rem; }
+  .essay-cta,
+  .channel-cta,
+  .ax-cta { min-height: 56px; padding: 0.8rem 1rem 0.8rem 1.05rem; font-size: 0.94rem; }
+}
+
+/* ── 히어로 모바일 리듬 정돈 (2027-01-02) — 브랜드·소개·세 버튼·글 시작이 첫 화면에 들어오게 ──
+   계절 테마 CSS가 뒤에 붙어 같은 특이도 규칙을 덮으므로, 자식 선택자로 특이도를 높여 둔다. */
+@media (max-width: 779px) {
+  .wrap > .masthead, .page > .hero { margin-top: 0.7rem; padding: 0.95rem 0.95rem 1rem; border-radius: 14px; }
+  .wrap > .masthead .season-tag, .page > .hero .season-tag { margin-bottom: 0.7rem; }
+  .wrap > .masthead h1, .page > .hero h1 { margin-top: 0.85rem; }
+  .wrap > .masthead .name-origin, .page > .hero .name-origin { margin-top: 0.5rem; font-size: 0.82rem; line-height: 1.58; }
+  .wrap > .masthead .lede, .page > .hero .lede { margin-top: 0.4rem; font-size: 0.8rem; line-height: 1.56; }
+}
+@media (min-width: 780px) {
+  .wrap > .masthead, .page > .hero { padding: 1.75rem 1.9rem 1.6rem; }
+}
+@media (max-width: 560px) {
+  .portrait { width: 4.5rem; height: 4.5rem; }
+  .hero-id { gap: 0.72rem; }
+  .hero-top { gap: 0.5rem; }
+  .kicker { font-size: 0.74rem; letter-spacing: 0.26em; }
+  .byline { margin-top: 0.28rem; font-size: 0.78rem; }
+  .seal { width: 2.55rem; height: 2.55rem; font-size: 0.6rem; outline-offset: 2px; }
+}
+@media (min-width: 361px) and (max-width: 560px) {
+  .wrap > .masthead .byline, .page > .hero .byline { white-space: nowrap; }
 }
 
 /* 코너 안에서 보기 — 영상 / 감동진 칼럼 */
@@ -1999,276 +1964,6 @@ body[data-cat] .seojae-end .ax-card:focus-visible { border-color: var(--cat-colo
   .axn-card a.axn-link { min-height: 3.15rem; padding: .8rem .9rem; }
 }
 
-/* ── AI AX노트 — 노란 노기섭TV CTA 바로 아래, 같은 크기의 밝은 주황 버튼 ──────────
-   2026-12-31 사용자 요청("크기가 너무 큼. 앞의 노기섭TV 유튜브 바로가기랑 같은 크기로",
-   이어 "바탕색은 주황과 가깝게 밝은 색으로 해줘"). 큰 배지·소개글·최신 띠를 모두 걷어
-   내고, 노란 CTA(.channel-cta)와 같은 폭·높이·글자 크기의 한 줄 버튼으로 줄였다.
-   밝은 주황(#FFA040→#FF8A1F) 바탕에 진한 먹색(#111111) 글자(대비 약 8.5:1), 검정 3px
-   테두리·오프셋 그림자로 노란 버튼과 짝을 맞춘다. 삼성 인터넷 강제 다크 반전은
-   color-scheme: only light·forced-color-adjust: none과 자연 크기 SVG 타일, 그리고
-   script가 <canvas class="ax-art">에 같은 그림을 그리는 3중 보호로 막는다(노란 CTA와
-   같은 방식).
-   2026-12-31 사용자 요청("양쪽 옆을 현대미술 감각으로 디자인해줘. 노기섭TV 유튜브
-   바로가기 처럼(비슷하게)") — 노란 CTA의 몬드리안 구조(3px 검정 분할선 + 모서리 색
-   블록)를 짝꿍으로 옮긴 비대칭 현대미술 블록을 양쪽 옆에 둔다. 왼쪽은 딥 틸(#0F766E,
-   AI AX노트 코너 색) 19×15 블록 + 흰 기둥(12) + 레몬(#FFF000) 19×16 블록, 오른쪽은
-   딥 네이비(#143B66) 21×14 블록 + 흰·레몬·흰 기둥(9, 54.3%·58.6%·74.3%·78.6% 경계) +
-   흰 블록 21×16. 타일은 padding-box(테두리 안쪽 299×70 · 374×68) 기준의 자연 크기
-   SVG라 늘리지 않는다(기둥만 preserveAspectRatio='none'으로 세로로 늘림). 블록이 안쪽으로
-   가장 깊게 들어오는 폭은 왼쪽 22px·오른쪽 24px이라, 글자는 좌우 28px·30px 패딩 안쪽
-   (안전 영역)에서만 가운데 정렬해 블록과 겹치지 않는다. canvas 그림도 같은 좌표·수치
-   (ART.safeL 22 · safeR 24)를 쓴다. */
-.ax-row { margin: 0.7rem 0 0; }
-.ax-cta {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  width: 100%;
-  min-height: 76px;
-  padding: 1.35rem 30px 1.35rem 28px;
-  border: 3px solid #111111;
-  border-radius: 0;
-  --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFA040'/%3E%3Cstop%20offset='1'%20stop-color='%23FF8A1F'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
-  --ax-tile-tl: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='22'%20height='18'%20viewBox='0%200%2022%2018'%3E%3Crect%20width='19'%20height='15'%20fill='%230F766E'/%3E%3Crect%20x='19'%20width='3'%20height='18'%20fill='%23111111'/%3E%3Crect%20y='15'%20width='22'%20height='3'%20fill='%23111111'/%3E%3C/svg%3E");
-  --ax-tile-bl: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='22'%20height='19'%20viewBox='0%200%2022%2019'%3E%3Crect%20y='3'%20width='19'%20height='16'%20fill='%23FFF000'/%3E%3Crect%20width='22'%20height='3'%20fill='%23111111'/%3E%3Crect%20x='19'%20y='3'%20width='3'%20height='16'%20fill='%23111111'/%3E%3C/svg%3E");
-  --ax-tile-ls: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='15'%20height='10'%20viewBox='0%200%2015%2010'%20preserveAspectRatio='none'%3E%3Crect%20width='12'%20height='10'%20fill='%23FFFFFF'/%3E%3Crect%20x='12'%20width='3'%20height='10'%20fill='%23111111'/%3E%3C/svg%3E");
-  --ax-tile-tr: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='17'%20viewBox='0%200%2024%2017'%3E%3Crect%20x='3'%20width='21'%20height='14'%20fill='%23143B66'/%3E%3Crect%20width='3'%20height='17'%20fill='%23111111'/%3E%3Crect%20x='3'%20y='14'%20width='21'%20height='3'%20fill='%23111111'/%3E%3C/svg%3E");
-  --ax-tile-br: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='19'%20viewBox='0%200%2024%2019'%3E%3Crect%20x='3'%20y='3'%20width='21'%20height='16'%20fill='%23FFFFFF'/%3E%3Crect%20width='3'%20height='19'%20fill='%23111111'/%3E%3Crect%20x='3'%20width='21'%20height='3'%20fill='%23111111'/%3E%3C/svg%3E");
-  --ax-tile-rs: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='100'%20viewBox='0%200%2012%20100'%20preserveAspectRatio='none'%3E%3Crect%20width='3'%20height='100'%20fill='%23111111'/%3E%3Crect%20x='3'%20width='9'%20height='54.3'%20fill='%23FFFFFF'/%3E%3Crect%20x='3'%20y='54.3'%20width='9'%20height='4.3'%20fill='%23111111'/%3E%3Crect%20x='3'%20y='58.6'%20width='9'%20height='15.7'%20fill='%23FFF000'/%3E%3Crect%20x='3'%20y='74.3'%20width='9'%20height='4.3'%20fill='%23111111'/%3E%3Crect%20x='3'%20y='78.6'%20width='9'%20height='21.4'%20fill='%23FFFFFF'/%3E%3C/svg%3E");
-  color-scheme: light;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background-color: #FF9429;
-  background-image:
-    var(--ax-tile-tl),
-    var(--ax-tile-bl),
-    var(--ax-tile-tr),
-    var(--ax-tile-br),
-    var(--ax-tile-ls),
-    var(--ax-tile-rs),
-    var(--ax-tile-orange);
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-x;
-  background-position: left 0 top 0, left 0 bottom 0, right 0 top 0, right 0 bottom 0, left 0 center, right 0 center, 0 0;
-  background-size: 22px 18px, 22px 19px, 24px 17px, 24px 19px, 15px 100%, 12px 100%, 12px 76px;
-  color: #111111;
-  font-family: inherit;
-  font-size: 1.24rem;
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: 0.01em;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-  box-shadow: 5px 5px 0 #111111;
-  transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
-}
-.ax-cta:hover,
-.ax-cta:focus-visible {
-  --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23FFAE58'/%3E%3Cstop%20offset='1'%20stop-color='%23FF9A33'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
-  background-color: #FF9A33;
-  color: #111111;
-  transform: translate(-1px, -1px);
-  box-shadow: 7px 7px 0 #111111;
-}
-.ax-cta:active {
-  --ax-tile-orange: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='76'%20viewBox='0%200%2012%2076'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='0'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23F89433'/%3E%3Cstop%20offset='1'%20stop-color='%23F5841D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='12'%20height='76'%20fill='url%28%23g%29'/%3E%3C/svg%3E");
-  background-color: #F5841D;
-  color: #111111;
-  transform: translate(4px, 4px);
-  box-shadow: 1px 1px 0 #111111;
-}
-.ax-cta:focus-visible { outline: 3px solid #111111; outline-offset: 3px; }
-.ax-label {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  filter: none !important;
-}
-.ax-mark { font-size: 0.86em; }
-.ax-cta .ax-art { display: none; }
-@media (min-width: 780px) {
-  /* 넓은 화면에서는 두 버튼 모두 inline-flex라 <p> 줄 상자의 아래 여유(약 8px)가 붙으므로,
-     노란 버튼 상자 밑변에서 주황 버튼 윗변까지 실제 간격이 모바일(11.2px)과 같게 되도록
-     윗 여백을 0.2rem으로 맞춘다. */
-  .ax-row { margin-top: 0.2rem; }
-  .ax-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 30px 1.3rem 28px; font-size: 1.24rem; }
-}
-/* script가 <canvas class="ax-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다. */
-.ax-cta.has-art {
-  padding: 0;
-  border: 0;
-  overflow: visible;
-  background: transparent;
-  box-shadow: none;
-  -webkit-tap-highlight-color: transparent;
-}
-.ax-cta.has-art .ax-art {
-  display: block;
-  position: absolute;
-  left: -4px;
-  top: -4px;
-  width: calc(100% + 16px);
-  height: calc(100% + 16px);
-  pointer-events: none;
-}
-.ax-cta.has-art .ax-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
-}
-
-
-/* ── 「노기섭의 감동진 수필」 — 첫 화면 맨 위, 노기섭TV 버튼(노란 CTA) 바로 위의 밝은 민트-아쿠아 버튼 ──
-   2027-01-02 사용자 지시로 「노기섭의 감동진 수필」 코너를 신설하며, 노란 노기섭TV CTA와
-   같은 규격(모바일 305×76px · 데스크톱 380×74px · 3px 검정 테두리 · 5px 그림자 · 좌우
-   현대미술 블록)의 CTA 버튼을 그 위에 두었다. 위에서부터 ① 감동진 수필 → ② 노기섭TV →
-   ③ AI AX노트 순서다. 바탕은 밝은 민트-아쿠아(#8CE9D4→#4FC3D8), 글자는 진한 먹색(#111111,
-   대비 약 9~13:1). 삼성 인터넷 강제 다크 반전은 노란·주황 버튼과 같은 3중 보호
-   (color-scheme: only light·forced-color-adjust: none · 자연 크기 SVG 타일 · canvas 그림)로 막는다.
-   좌우 현대미술 블록은 왼쪽이 흰 기둥 + 코랄(#FF5A4E) 19×15 + 딥 네이비(#143B66) 19×16,
-   오른쪽이 흰·레몬·흰 기둥(9, 54.3%·58.6%·74.3%·78.6% 경계) + 레몬(#FFF000) 21×14 + 흰 블록
-   21×16이다. 글자는 좌우 28px·30px 패딩 안쪽 안전 영역에만 가운데 정렬한다(canvas도 같은 수치
-   safeL 22 · safeR 24). */
-.essay-row { margin: 1.15rem 0 0; }
-.essay-row + .hero-cta { margin-top: 0.7rem; }
-.essay-cta {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  width: 100%;
-  min-height: 76px;
-  padding: 1.35rem 30px 1.35rem 28px;
-  border: 3px solid #111111;
-  border-radius: 0;
-  --es-tile-aqua: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2776%27%20viewBox%3D%270%200%2012%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%238CE9D4%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%234FC3D8%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2712%27%20height%3D%2776%27%20fill%3D%27url%28%23g%29%27%2F%3E%3C%2Fsvg%3E");
-  --es-tile-tl: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2722%27%20height%3D%2718%27%20viewBox%3D%270%200%2022%2018%27%3E%3Crect%20width%3D%2719%27%20height%3D%2715%27%20fill%3D%27%23FF5A4E%27%2F%3E%3Crect%20x%3D%2719%27%20width%3D%273%27%20height%3D%2718%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20y%3D%2715%27%20width%3D%2722%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
-  --es-tile-bl: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2722%27%20height%3D%2719%27%20viewBox%3D%270%200%2022%2019%27%3E%3Crect%20y%3D%273%27%20width%3D%2719%27%20height%3D%2716%27%20fill%3D%27%23143B66%27%2F%3E%3Crect%20width%3D%2722%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%2719%27%20y%3D%273%27%20width%3D%273%27%20height%3D%2716%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
-  --es-tile-ls: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2715%27%20height%3D%2710%27%20viewBox%3D%270%200%2015%2010%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%2712%27%20height%3D%2710%27%20fill%3D%27%23FFFFFF%27%2F%3E%3Crect%20x%3D%2712%27%20width%3D%273%27%20height%3D%2710%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
-  --es-tile-tr: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2717%27%20viewBox%3D%270%200%2024%2017%27%3E%3Crect%20x%3D%273%27%20width%3D%2721%27%20height%3D%2714%27%20fill%3D%27%23FFF000%27%2F%3E%3Crect%20width%3D%273%27%20height%3D%2717%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2714%27%20width%3D%2721%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
-  --es-tile-br: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2719%27%20viewBox%3D%270%200%2024%2019%27%3E%3Crect%20x%3D%273%27%20y%3D%273%27%20width%3D%2721%27%20height%3D%2716%27%20fill%3D%27%23FFFFFF%27%2F%3E%3Crect%20width%3D%273%27%20height%3D%2719%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20width%3D%2721%27%20height%3D%273%27%20fill%3D%27%23111111%27%2F%3E%3C%2Fsvg%3E");
-  --es-tile-rs: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%27100%27%20viewBox%3D%270%200%2012%20100%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%273%27%20height%3D%27100%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20width%3D%279%27%20height%3D%2754.3%27%20fill%3D%27%23FFFFFF%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2754.3%27%20width%3D%279%27%20height%3D%274.3%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2758.6%27%20width%3D%279%27%20height%3D%2715.7%27%20fill%3D%27%23FFF000%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2774.3%27%20width%3D%279%27%20height%3D%274.3%27%20fill%3D%27%23111111%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2778.6%27%20width%3D%279%27%20height%3D%2721.4%27%20fill%3D%27%23FFFFFF%27%2F%3E%3C%2Fsvg%3E");
-  color-scheme: light;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  -webkit-print-color-adjust: exact;
-  print-color-adjust: exact;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background-color: #6FD4D4;
-  background-image:
-    var(--es-tile-tl),
-    var(--es-tile-bl),
-    var(--es-tile-tr),
-    var(--es-tile-br),
-    var(--es-tile-ls),
-    var(--es-tile-rs),
-    var(--es-tile-aqua);
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat-x;
-  background-position: left 0 top 0, left 0 bottom 0, right 0 top 0, right 0 bottom 0, left 0 center, right 0 center, 0 0;
-  background-size: 22px 18px, 22px 19px, 24px 17px, 24px 19px, 15px 100%, 12px 100%, 12px 76px;
-  color: #111111;
-  font-family: inherit;
-  font-size: 1.24rem;
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: 0.01em;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-  box-shadow: 5px 5px 0 #111111;
-  transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
-}
-.essay-cta:hover,
-.essay-cta:focus-visible {
-  --es-tile-aqua: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2776%27%20viewBox%3D%270%200%2012%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%239BEEDE%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2366D0E2%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2712%27%20height%3D%2776%27%20fill%3D%27url%28%23g%29%27%2F%3E%3C%2Fsvg%3E");
-  background-color: #66D0E2;
-  color: #111111;
-  transform: translate(-1px, -1px);
-  box-shadow: 7px 7px 0 #111111;
-}
-.essay-cta:active {
-  --es-tile-aqua: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2712%27%20height%3D%2776%27%20viewBox%3D%270%200%2012%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%237FE0CB%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2345B8CC%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2712%27%20height%3D%2776%27%20fill%3D%27url%28%23g%29%27%2F%3E%3C%2Fsvg%3E");
-  background-color: #45B8CC;
-  color: #111111;
-  transform: translate(4px, 4px);
-  box-shadow: 1px 1px 0 #111111;
-}
-.essay-cta:focus-visible { outline: 3px solid #111111; outline-offset: 3px; }
-.essay-label {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  color-scheme: only light;
-  forced-color-adjust: none;
-  -webkit-forced-color-adjust: none;
-  filter: none !important;
-}
-.essay-mark { font-size: 0.86em; }
-.essay-cta .essay-art { display: none; }
-@media (min-width: 780px) {
-  /* 넓은 화면에서는 세 버튼 모두 inline-flex라 <p> 줄 상자의 여유(약 8px)가 붙으므로,
-     버튼 밑변에서 다음 버튼 윗변까지 실제 간격이 모바일(11.2px)과 같게 윗 여백을 0.2rem으로 맞춘다. */
-  .essay-row { margin-top: 0.2rem; }
-  .essay-row + .hero-cta { margin-top: 0.2rem; }
-  .essay-cta { display: inline-flex; width: auto; min-width: 380px; min-height: 74px; padding: 1.3rem 30px 1.3rem 28px; font-size: 1.24rem; }
-}
-/* script가 <canvas class="essay-art">에 같은 그림을 그리면(has-art) CSS 그림은 숨긴다. */
-.essay-cta.has-art {
-  padding: 0;
-  border: 0;
-  overflow: visible;
-  background: transparent;
-  box-shadow: none;
-  -webkit-tap-highlight-color: transparent;
-}
-.essay-cta.has-art .essay-art {
-  display: block;
-  position: absolute;
-  left: -4px;
-  top: -4px;
-  width: calc(100% + 16px);
-  height: calc(100% + 16px);
-  pointer-events: none;
-}
-.essay-cta.has-art .essay-label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
-  white-space: nowrap;
-  border: 0;
-}
-
 /* ── 「노기섭의 감동진 수필」 새해 소개 카드 — 코너 섹션 맨 위 ─────────────────── */
 .essay-intro {
   position: relative;
@@ -2477,11 +2172,8 @@ body { background-color: var(--paper); background-image: var(--season-glow);
 .masthead .site-views .num { color: var(--season-hero-ink); }
 .masthead .seal, .hero .seal { color: var(--season-hero-ink); border-color: var(--season-hero-line); outline-color: var(--season-hero-line); }
 .masthead .portrait, .hero .portrait { border-color: rgba(255,255,255,.78); outline-color: var(--season-hero-line); background: var(--season-hero-chip); }
-.masthead .channel-cta, .hero .channel-cta { box-shadow: var(--cta-shadow), 0 0 0 3px var(--season-hero-chip); }
-@media (max-width: 560px) {
-  .masthead .channel-cta, .hero .channel-cta { padding-left: 0.5rem; padding-right: 0.5rem; gap: 0.42rem; white-space: nowrap; }
-}
-.masthead .channel-cta:focus-visible, .hero .channel-cta:focus-visible { outline-color: var(--season-hero-ink); }
+/* 2027-01-02: 첫 화면 세 버튼(.essay-cta·.channel-cta·.ax-cta)은 유리질 .hero-links 양식을 쓰므로
+   계절 테마의 옛 노란 CTA 전용 덧칠(그림자 링·모바일 패딩·초점색)은 두지 않는다. */
 
 /* ── 글 머리말: 계절빛 패널(본문은 그대로 한지 바탕) ── */
 .entry-head { position: relative; margin-top: 1.15rem; padding: 1.55rem clamp(0.95rem, 4vw, 1.4rem) 1.3rem;
